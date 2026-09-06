@@ -149,8 +149,15 @@ app.add_middleware(
 @app.middleware("http")
 async def console_guard(request: Request, call_next):
     """Authenticate console traffic, limit API calls, and attach safe headers."""
-    if request.url.path == "/health":
-        return await call_next(request)
+    # Allow health checks and static web assets without basic auth challenge
+    if request.url.path == "/health" or request.url.path.endswith((".css", ".js", ".png", ".svg", ".ico", ".woff", ".woff2")):
+        response = await call_next(request)
+        if request.url.path.endswith((".css", ".js")):
+            response.headers["Cache-Control"] = "no-cache, no-store, must-revalidate"
+            response.headers["Pragma"] = "no-cache"
+            response.headers["Expires"] = "0"
+        return response
+
     webhook_request = request.url.path == "/v1/webhooks/razorpay"
     expected = f"{os.getenv('CONSOLE_USERNAME', 'demo')}:{os.getenv('CONSOLE_PASSWORD', 'demo')}"
     header = request.headers.get("authorization", "")
@@ -172,6 +179,10 @@ async def console_guard(request: Request, call_next):
     response.headers["X-Request-Id"] = request_id
     for name, value in SECURITY_HEADERS.items():
         response.headers.setdefault(name, value)
+    if request.url.path.endswith(".html") or request.url.path in {"/", "/console"}:
+        response.headers["Cache-Control"] = "no-cache, no-store, must-revalidate"
+        response.headers["Pragma"] = "no-cache"
+        response.headers["Expires"] = "0"
     return response
 
 

@@ -2,7 +2,24 @@
    ATRL Console — Application Logic
    ========================================================================== */
 
-const API_BASE = '';
+// Clean origin without embedded credentials so fetch() never throws in modern browsers
+const API_BASE = (function() {
+    try {
+        if (window.location.protocol === 'file:') return 'http://localhost:8000';
+        return window.location.origin;
+    } catch {
+        return '';
+    }
+})();
+
+// If URL has user:pass in location, safely strip it to prevent modern browser fetch TypeError
+try {
+    if (window.location.username || window.location.password) {
+        const clean = window.location.protocol + '//' + window.location.host + window.location.pathname + window.location.search + window.location.hash;
+        window.history.replaceState(null, '', clean);
+    }
+} catch {}
+
 let state = { transactions: [], value: {}, policy: {}, system: {} };
 let selectedId = null;
 let a6Running = false;
@@ -432,7 +449,7 @@ async function demoAction(targetType, targetId, action) {
     if (!confirm(`Apply "${action}" to ${targetId}? This is a local demo action — no Razorpay call will be made.`))
         return;
     try {
-        const r = await fetch('/api/demo/actions', {
+        const r = await fetch(`${API_BASE}/api/demo/actions`, {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({ target_type: targetType, target_id: targetId, action })
@@ -447,7 +464,7 @@ async function review(id, decision) {
     if (owner == null) return;
     const note = prompt('Note (recorded in audit log):') ?? '';
     try {
-        const r = await fetch(`/api/reviews/${encodeURIComponent(id)}`, {
+        const r = await fetch(`${API_BASE}/api/reviews/${encodeURIComponent(id)}`, {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({ decision, note: `owner=${owner}; ${note}` })
@@ -469,7 +486,7 @@ async function savePolicy(event) {
     const reason = prompt('Reason for this policy change:');
     if (reason === null) return;
     try {
-        const r = await fetch('/v1/policies/current', {
+        const r = await fetch(`${API_BASE}/v1/policies/current`, {
             method: 'PUT',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify(body),
@@ -482,7 +499,7 @@ async function savePolicy(event) {
 
 async function resetDemo() {
     if (!confirm('Reset the local demo state? Audit records are preserved.')) return;
-    const r = await fetch('/api/demo/reset', { method: 'POST' });
+    const r = await fetch(`${API_BASE}/api/demo/reset`, { method: 'POST' });
     if (!r.ok) return alert((await r.json()).detail);
     selectedId = null;
     // Reset stepper to initial state
