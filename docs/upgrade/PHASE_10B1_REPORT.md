@@ -1,0 +1,31 @@
+# Phase 10B.1 — frontend acceptance and scoped catalog completion
+
+## Implemented
+
+The existing lightweight workspace now offers an agent-only, read-only catalog selector at `GET /v1/local/agent/catalog-options`. It joins active signed v2 purchase authority, trusted merchant/product records, eligible beneficiary evidence and a bound purchase obligation within the authenticated tenant, principal and agent scope. The response is bounded and shows server-controlled SKU, price, currency, quantity, amount, authority and source revisions. The browser fills the existing proposal form from this choice; the financial kernel still rechecks scope, price, evidence freshness, approval, reservation and permit at proposal and dispatch. No new purchase executor, provider path, model or runtime dependency was added. The invoice workflow remains intact.
+
+## Actual Chrome and negative validation
+
+`scripts/phase10b_browser_check.py` used the installed Chrome, a temporary financial database and separate temporary legacy A6 state and audit stores. One run completed an invoice and a catalog purchase, each through separate agent proposal, principal contract approval, principal transaction approval, reservation and local simulated execution. It recorded **2 committed operations, 2 successful local effects and 0 external provider requests**. A duplicate invoice proposal was server-denied (403), as was an agent request to the principal queue (403) and a browser-submitted purchase outside its signed operation scope (403, `authorization_restrictive`). A synthetic browser transport loss before purchase execution displayed **“Write outcome unknown”**, left the same operation `PREPARED` and created no second effect; a deliberate retry of that same ID then committed once. This simulated transport loss does not prove every real network or provider uncertainty mode.
+
+An investigator opened a case, generated a versioned package and loaded its verification result in the browser. The original `/index.html` A6 control was run in isolation: Layer 1 and 2 passed, Layer 3 flagged intent divergence, and Layer 4 recommended escalation. A local simulated contest action was recorded only in temporary demo state and audit files. The original tracked demo-state and ignored audit-DB hashes were unchanged after the run. There were **0 browser exceptions/console errors, 0 unexpected application HTTP failures and no document-body overflow** at 1366×768, 1920×1080, 768×1024 or 390×844. Six external Google Font loads failed in the legacy console; its local fallback rendered. The compact 390 px view still requires table scrolling and long JSON details remain dense.
+
+Screenshots and machine result: [`phase10b1/browser/`](phase10b1/browser/) (catalog selector, purchase, approvals, investigation, evidence, A6 and four viewport sizes). The screenshot set contains no role secrets. Chrome used development Basic authentication and in-memory scoped identity, not production authentication.
+
+| Scenario | Verification |
+|---|---|
+| Signed scope denial, cross-role principal queue denial, duplicate invoice, transport-loss UI, invoice and purchase effects, A6 action | Browser plus server/database assertions |
+| Stale trusted evidence after approval, mismatched approval, cross-tenant references, investigator authorization, evidence package tamper detection, duplicate permit/effect | Focused API/kernel tests |
+| Real provider timeout, global operator reconciliation UI, keyboard-only and screen-reader audit | Not browser-verified in this phase |
+
+Identity switching clears browser-held scoped credentials and cached operation/case/approval arrays; browser code has no local/session storage or credential URL usage. The server independently rejected the tested wrong-role action. Investigator actions cannot release exposure through the case API; recovery remains a separately authorized, proven-undispatched mechanism. The browser shows read-only lifecycle state for uncertain outcomes and does not expose a broad operator reconciliation endpoint.
+
+## Verification and protected data
+
+Focused frontend, SDK, investigation, financial-kernel and evidence tests: **125 passed in 118.75 s**. The earlier Phase 10B focused timeout was retried under permitted loopback execution and had no outstanding test. One complete safe suite after implementation: **569 passed, 0 failed, 0 skipped, 2 existing joblib/NumPy deprecation warnings in 271.71 s**. Python compilation, JavaScript syntax and `git diff --check` passed. All **428** immutable paths in `docs/upgrade/phase10b/immutable_from_phase09c.sha256` matched after the full suite. The original 68-path manifest remains unavailable. The original mutable audit SQLite hash remains `e16601321eccba44ffa62948481ed894f9705fbad0e43ccdb07ff19aa9403bb7`; the original A6 state hash remains `c3fead8a1a52feebeb3bacebaa09c5d5616c2c394d2d6d78aac8e9b479e0f2cc`. Phase 10B's integrity check found an intact SQLite database and a valid **unkeyed** 10-entry chain, but the historical byte difference remains unexplained. An unkeyed chain is not proof of historical authenticity. Neither original store was repaired or rewritten.
+
+## Changed scope and readiness
+
+Changed in this phase: `execution_firewall/developer_api.py`, `console/razor.js`, `tests/test_phase10b_frontend.py`, `scripts/phase10b_browser_check.py`, this report, the user guide and new Phase 10B.1 browser evidence. All are local additions or edits to the existing Phase 10B tree; no install or model download occurred. Screenshots use approximately 1.2 MB. No historical dataset, model, threshold or evaluation output was intentionally changed. The repository was dirty at entry and remains dirty; no reset, stash, commit or push was performed.
+
+Phase 10B.1 is accepted for these **local simulated** invoice and purchase workflows. It does not establish production identity, independent financial-security assurance, external Razorpay interoperability, regulatory compliance or deployment readiness. A separately reviewed Phase 11 would need production authentication/CSRF, stronger shared tenant and audit controls, real provider operational testing and dedicated reconciliation authority before external execution could be considered.

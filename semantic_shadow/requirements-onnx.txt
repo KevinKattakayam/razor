@@ -1,0 +1,4 @@
+# Optional, approved CPU-only local semantic inference environment.
+# Model files are provisioned separately and verified against model_provision_manifest_v1.json.
+onnxruntime==1.32.0
+tokenizers==0.23.3

@@ -1,0 +1,235 @@
+{
+  "matrix_version": "razor-provider-capabilities-v1",
+  "documentation_access_date": "2026-12-10",
+  "external_provider_API_requests": 0,
+  "entries": [
+    {
+      "provider": "Razor local",
+      "product": "LOCAL_SIMULATOR",
+      "supported_razor_operation_types": [
+        "PURCHASE",
+        "SUPPLIER_INVOICE_PAYMENT"
+      ],
+      "authentication": "separate_local_roles_and_capabilities",
+      "required_provisioning": [
+        "trusted_local_provisioning"
+      ],
+      "test_mode_availability": "local_only",
+      "read_only_capabilities": [
+        "status"
+      ],
+      "state_changing_capabilities": [
+        "local_simulated_dispatch"
+      ],
+      "documented_idempotency": "persistent_application_operation_identity",
+      "lifecycle_states": [
+        "RESERVED",
+        "DISPATCH_PENDING",
+        "OUTCOME_UNKNOWN",
+        "COMMITTED",
+        "FAILED"
+      ],
+      "reconciliation": "local_persisted_state",
+      "webhook_availability": "not_required",
+      "implementation_status": "implemented_locally_tested",
+      "offline_validation": "focused_tests",
+      "external_verification": "NOT_PERFORMED",
+      "independent_security_review": "REQUIRED",
+      "source": "repository:execution_firewall/local.py",
+      "external_writes_enabled": false
+    },
+    {
+      "provider": "Razorpay",
+      "product": "RazorpayX Payouts",
+      "supported_razor_operation_types": [
+        "SUPPLIER_INVOICE_PAYMENT"
+      ],
+      "authentication": "documented_API_basic_auth_product_provisioning_required",
+      "required_provisioning": [
+        "RazorpayX_activation_KYC",
+        "source_account",
+        "contact",
+        "fund_account",
+        "IP_allowlisting",
+        "fees_and_product_entitlements_review"
+      ],
+      "test_mode_availability": "documented_separate_dummy_balance_and_records_actual_access_unverified",
+      "read_only_capabilities": [
+        "documented_fetch_payout_by_id"
+      ],
+      "state_changing_capabilities": [
+        "documented_create_payout_not_enabled"
+      ],
+      "documented_idempotency": {
+        "header": "X-Payout-Idempotency",
+        "key_length": [
+          4,
+          36
+        ],
+        "generated_key": "UUID_v4_36_characters",
+        "scope": "create_payout_and_composite_only",
+        "retry": "identical_body_and_key"
+      },
+      "lifecycle_states": [
+        "pending",
+        "queued",
+        "scheduled",
+        "processing",
+        "processed",
+        "failed",
+        "reversed",
+        "cancelled",
+        "rejected"
+      ],
+      "reconciliation": "offline_fixture_lookup_only",
+      "webhook_availability": "documented_payout_events_offline_validated",
+      "implementation_status": "offline_adapter_and_emulator_only",
+      "offline_validation": "focused_tests",
+      "external_verification": "NOT_PERFORMED",
+      "independent_security_review": "REQUIRED",
+      "source": "https://razorpay.com/docs/api/x/payout-idempotency/make-request",
+      "external_writes_enabled": false
+    },
+    {
+      "provider": "Razorpay",
+      "product": "Contacts and Fund Accounts",
+      "supported_razor_operation_types": [],
+      "authentication": "documented_API_basic_auth_product_provisioning_required",
+      "required_provisioning": [
+        "RazorpayX_provisioning",
+        "independent_beneficiary_mapping_verification"
+      ],
+      "test_mode_availability": "documented_or_product_specific_not_externally_verified",
+      "read_only_capabilities": [
+        "documented_fetch_list"
+      ],
+      "state_changing_capabilities": [
+        "documented_create_update_not_enabled"
+      ],
+      "documented_idempotency": "not_assumed_from_payout_contract",
+      "lifecycle_states": [],
+      "reconciliation": "not_integrated",
+      "webhook_availability": "not_implemented",
+      "implementation_status": "documented_not_implemented",
+      "offline_validation": "not_implemented_or_legacy_wrapper_only",
+      "external_verification": "NOT_PERFORMED",
+      "independent_security_review": "REQUIRED",
+      "source": "https://razorpay.com/docs/api/x/fund-accounts",
+      "external_writes_enabled": false
+    },
+    {
+      "provider": "Razorpay",
+      "product": "Payments and Orders",
+      "supported_razor_operation_types": [],
+      "authentication": "documented_API_basic_auth_product_provisioning_required",
+      "required_provisioning": [
+        "Payments_product_activation",
+        "appropriate_test_keys"
+      ],
+      "test_mode_availability": "documented_or_product_specific_not_externally_verified",
+      "read_only_capabilities": [
+        "documented_fetch_payments_orders"
+      ],
+      "state_changing_capabilities": [
+        "documented_capture_and_order_create_not_enabled"
+      ],
+      "documented_idempotency": "endpoint_specific_not_assumed",
+      "lifecycle_states": [
+        "created",
+        "authorized",
+        "captured",
+        "refunded",
+        "failed"
+      ],
+      "reconciliation": "not_integrated",
+      "webhook_availability": "payment_events_documented_not_payout_inbox",
+      "implementation_status": "documented_not_outgoing_payout",
+      "offline_validation": "not_implemented_or_legacy_wrapper_only",
+      "external_verification": "NOT_PERFORMED",
+      "independent_security_review": "REQUIRED",
+      "source": "https://razorpay.com/docs/api/payments",
+      "external_writes_enabled": false
+    },
+    {
+      "provider": "Razorpay",
+      "product": "TPAP UPI Mandates",
+      "supported_razor_operation_types": [],
+      "authentication": "documented_API_basic_auth_product_provisioning_required",
+      "required_provisioning": [
+        "specialized_TPAP_bank_and_device_provisioning",
+        "official_mandate_endpoints_review"
+      ],
+      "test_mode_availability": "documented_or_product_specific_not_externally_verified",
+      "read_only_capabilities": [
+        "legacy_mandate_fetch_wrapper"
+      ],
+      "state_changing_capabilities": [
+        "legacy_create_pause_resume_revoke_approve_reject_blocked"
+      ],
+      "documented_idempotency": "legacy_generic_header_not_verified_for_TPAP",
+      "lifecycle_states": [],
+      "reconciliation": "not_integrated",
+      "webhook_availability": "product_specific_unverified",
+      "implementation_status": "legacy_wrappers_blocked_device_headers_and_full_compatibility_unverified",
+      "offline_validation": "not_implemented_or_legacy_wrapper_only",
+      "external_verification": "NOT_PERFORMED",
+      "independent_security_review": "REQUIRED",
+      "source": "https://razorpay.com/docs/api/payments/tpap-pro/mandate-flow/",
+      "external_writes_enabled": false
+    },
+    {
+      "provider": "Razorpay",
+      "product": "Disputes",
+      "supported_razor_operation_types": [],
+      "authentication": "documented_API_basic_auth_product_provisioning_required",
+      "required_provisioning": [
+        "eligible_payments_dispute",
+        "test_dispute_provisioning"
+      ],
+      "test_mode_availability": "documented_or_product_specific_not_externally_verified",
+      "read_only_capabilities": [
+        "legacy_fetch_list_wrappers"
+      ],
+      "state_changing_capabilities": [
+        "legacy_accept_contest_document_upload_blocked"
+      ],
+      "documented_idempotency": "not_assumed_from_payout_contract",
+      "lifecycle_states": [],
+      "reconciliation": "not_integrated",
+      "webhook_availability": "product_specific_not_payout_reversal",
+      "implementation_status": "legacy_wrappers_external_validation_required",
+      "offline_validation": "not_implemented_or_legacy_wrapper_only",
+      "external_verification": "NOT_PERFORMED",
+      "independent_security_review": "REQUIRED",
+      "source": "https://razorpay.com/docs/api/disputes",
+      "external_writes_enabled": false
+    },
+    {
+      "provider": "Razorpay",
+      "product": "Refunds",
+      "supported_razor_operation_types": [],
+      "authentication": "documented_API_basic_auth_product_provisioning_required",
+      "required_provisioning": [
+        "captured_customer_payment",
+        "Payments_product_access"
+      ],
+      "test_mode_availability": "documented_or_product_specific_not_externally_verified",
+      "read_only_capabilities": [
+        "documented_fetch_refunds"
+      ],
+      "state_changing_capabilities": [
+        "documented_refund_captured_payment_not_enabled"
+      ],
+      "documented_idempotency": "endpoint_specific_unverified",
+      "lifecycle_states": [],
+      "reconciliation": "not_integrated",
+      "webhook_availability": "refund_events_require_separate_mapping",
+      "implementation_status": "documented_not_implemented",
+      "offline_validation": "not_implemented_or_legacy_wrapper_only",
+      "external_verification": "NOT_PERFORMED",
+      "independent_security_review": "REQUIRED",
+      "source": "https://razorpay.com/docs/api/refunds",
+      "external_writes_enabled": false
+    }
+  ]
+}

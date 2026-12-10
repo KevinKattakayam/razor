@@ -1,5 +1,6 @@
 # Environment & secrets
 .env
+.razor-demo/
 *.pem
 *.key
 
@@ -37,6 +38,7 @@ Thumbs.db
 *.pt
 *.onnx
 models/*.bin
+semantic_shadow/model_cache/
 
 # Results (track selectively)
 results/*.csv

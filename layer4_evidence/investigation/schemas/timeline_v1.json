@@ -1,0 +1,138 @@
+{
+  "$defs": {
+    "TimelineEntry": {
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "const": "razor-financial-timeline-entry-v1",
+          "default": "razor-financial-timeline-entry-v1",
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "evidence_id": {
+          "title": "Evidence Id",
+          "type": "integer"
+        },
+        "operation_id": {
+          "title": "Operation Id",
+          "type": "string"
+        },
+        "source_key": {
+          "title": "Source Key",
+          "type": "string"
+        },
+        "kind": {
+          "title": "Kind",
+          "type": "string"
+        },
+        "source_order": {
+          "title": "Source Order",
+          "type": "integer"
+        },
+        "occurred_at": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Occurred At"
+        },
+        "available_at": {
+          "format": "date-time",
+          "title": "Available At",
+          "type": "string"
+        },
+        "captured_at": {
+          "format": "date-time",
+          "title": "Captured At",
+          "type": "string"
+        },
+        "trust": {
+          "title": "Trust",
+          "type": "string"
+        },
+        "content_digest": {
+          "title": "Content Digest",
+          "type": "string"
+        },
+        "payload": {
+          "additionalProperties": true,
+          "title": "Payload",
+          "type": "object"
+        }
+      },
+      "required": [
+        "evidence_id",
+        "operation_id",
+        "source_key",
+        "kind",
+        "source_order",
+        "available_at",
+        "captured_at",
+        "trust",
+        "content_digest",
+        "payload"
+      ],
+      "title": "TimelineEntry",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "razor-case-timeline-v1",
+      "default": "razor-case-timeline-v1",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "entries": {
+      "items": {
+        "$ref": "#/$defs/TimelineEntry"
+      },
+      "title": "Entries",
+      "type": "array"
+    },
+    "cutoff_at": {
+      "format": "date-time",
+      "title": "Cutoff At",
+      "type": "string"
+    },
+    "watermark": {
+      "minimum": 0,
+      "title": "Watermark",
+      "type": "integer"
+    },
+    "next_offset": {
+      "anyOf": [
+        {
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Next Offset"
+    },
+    "gaps": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Gaps",
+      "type": "array"
+    }
+  },
+  "required": [
+    "entries",
+    "cutoff_at",
+    "watermark",
+    "gaps"
+  ],
+  "title": "TimelineResponse",
+  "type": "object"
+}

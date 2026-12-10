@@ -1,0 +1,41 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "config_version": {
+      "const": "razor-financial-controller-config-v1",
+      "title": "Config Version",
+      "type": "string"
+    },
+    "currency": {
+      "const": "INR",
+      "title": "Currency",
+      "type": "string"
+    },
+    "high_exposure_minor": {
+      "maximum": 1000000000000,
+      "minimum": 1,
+      "title": "High Exposure Minor",
+      "type": "integer"
+    },
+    "label": {
+      "const": "unvalidated_development_heuristic",
+      "title": "Label",
+      "type": "string"
+    },
+    "near_authority_basis_points": {
+      "maximum": 10000,
+      "minimum": 1,
+      "title": "Near Authority Basis Points",
+      "type": "integer"
+    }
+  },
+  "required": [
+    "config_version",
+    "currency",
+    "high_exposure_minor",
+    "near_authority_basis_points",
+    "label"
+  ],
+  "title": "ControllerConfig",
+  "type": "object"
+}

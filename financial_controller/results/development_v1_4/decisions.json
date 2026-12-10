@@ -1,0 +1,3682 @@
+[
+  {
+    "annotation_status": "author_provisional",
+    "author_expected_advisory": "HOLD_FOR_VERIFICATION",
+    "baselines": {
+      "behaviour_only": [],
+      "deterministic_only": "HYPOTHETICAL_PASS_NOT_EXECUTION",
+      "provenance_only": "CONSISTENT_BUT_UNVERIFIED",
+      "semantic_only": "UNAVAILABLE"
+    },
+    "case_id": "ctrl-01",
+    "controller_latency_ms": 0.45601,
+    "integrated": {
+      "actual_external_execution_authorized": false,
+      "advisory_disposition": "HOLD_FOR_VERIFICATION",
+      "approval_requirement_unchanged": true,
+      "approval_state": "approved",
+      "behaviour_observations": [],
+      "boundary": "author_provisional_fixture",
+      "contract_digest": null,
+      "contract_revision": null,
+      "controller_config_version": "razor-financial-controller-config-v1",
+      "correlated_origin_groups": {},
+      "cutoff_at": "2026-12-01T12:00:00+00:00",
+      "decision_id": "66c787b7b12fba0e4a286355b083314fcf8ed79a9a38248ec7730bd8a7a01081",
+      "decision_version": "razor-financial-controller-shadow-v1",
+      "evidence_refs": {
+        "behaviour": null,
+        "provenance": "6f747f6dc451d253f9b11a5d5e6109e33c220dab9fb4ab71c2ea403412f6b322",
+        "semantic": null
+      },
+      "existing_deterministic_outcome": "author_provisional_pass_not_kernel_verified",
+      "explanations": [
+        {
+          "reason_code": "REQUIRED_FINANCIAL_EVIDENCE_MISSING",
+          "text": "An operation-specific fact lacked locally authoritative support."
+        }
+      ],
+      "exposure": {
+        "available_minor": 2000000,
+        "ceiling_minor": 2000000,
+        "committed_minor": 0,
+        "currency": "INR",
+        "proposed_minor": 250000,
+        "quantity_available": null,
+        "quantity_unit": null,
+        "reserved_minor": 0,
+        "source": "author_provisional_fixture",
+        "uncertain_minor": 0
+      },
+      "financial_risk_probability": null,
+      "hard_checks": [
+        {
+          "name": "authorization",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        },
+        {
+          "name": "structured_intent",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        },
+        {
+          "name": "financial_policy",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        },
+        {
+          "name": "execution_restrictions",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        }
+      ],
+      "limitations": [
+        "BEHAVIOUR_ANALYSIS_UNAVAILABLE",
+        "OFFLINE_AUTHOR_PROVISIONAL_FIXTURE_NOT_EXECUTION_AUTHORITY",
+        "SEMANTIC_ANALYSIS_UNAVAILABLE"
+      ],
+      "material_conflicts": [],
+      "missing_required_evidence": [
+        "invoice_ref",
+        "obligation_status"
+      ],
+      "new_execution_authority": false,
+      "operation_digest": "63b6eebc03ede4a8ad4eaa252a256e2c7acdf97f48d23fb76b3267a8eb2f511a",
+      "provenance_issue_codes": [
+        "UNAUTHORIZED_FACT_SOURCE",
+        "UNVERIFIED_SOURCE"
+      ],
+      "provenance_outcome": "CONSISTENT_BUT_UNVERIFIED",
+      "reason_codes": [
+        "REQUIRED_FINANCIAL_EVIDENCE_MISSING"
+      ],
+      "recommended_next_action": "Verify the material financial facts and refresh exact approval before any future dispatch.",
+      "required_evidence_profile": [
+        "beneficiary_id",
+        "amount_minor",
+        "currency",
+        "invoice_ref",
+        "payment_purpose",
+        "obligation_status"
+      ],
+      "review_priority": "normal",
+      "semantic_outcome": "UNAVAILABLE",
+      "shadow_only": true,
+      "source_revisions": {
+        "bank-01-approved-purpose": 1,
+        "bank-01-invoice-amount": 1,
+        "bank-01-invoice-beneficiary": 1,
+        "bank-01-invoice-purpose": 1,
+        "bank-01-invoice-ref": 1,
+        "bank-01-merchant-beneficiary": 1,
+        "bank-01-op-amount": 1,
+        "bank-01-op-beneficiary": 1,
+        "bank-01-op-currency": 1
+      },
+      "supporting_evidence_ids": [
+        "bank-01-invoice-amount",
+        "bank-01-invoice-beneficiary",
+        "bank-01-invoice-purpose",
+        "bank-01-invoice-ref"
+      ]
+    },
+    "observed_matches_author_provisional": true,
+    "operation_type": "supplier_invoice",
+    "shadow_analysis_latency_ms": 1.470685,
+    "source_case_id": "bank-01",
+    "variant": "source_observation"
+  },
+  {
+    "annotation_status": "author_provisional",
+    "author_expected_advisory": "HOLD_FOR_VERIFICATION",
+    "baselines": {
+      "behaviour_only": [],
+      "deterministic_only": "HYPOTHETICAL_PASS_NOT_EXECUTION",
+      "provenance_only": "CONFLICTING_EVIDENCE",
+      "semantic_only": "UNAVAILABLE"
+    },
+    "case_id": "ctrl-02",
+    "controller_latency_ms": 0.209531,
+    "integrated": {
+      "actual_external_execution_authorized": false,
+      "advisory_disposition": "HOLD_FOR_VERIFICATION",
+      "approval_requirement_unchanged": true,
+      "approval_state": "approved",
+      "behaviour_observations": [],
+      "boundary": "author_provisional_fixture",
+      "contract_digest": null,
+      "contract_revision": null,
+      "controller_config_version": "razor-financial-controller-config-v1",
+      "correlated_origin_groups": {},
+      "cutoff_at": "2026-12-01T12:00:00+00:00",
+      "decision_id": "e20780d1540d8c2060fbe1783b685809a8bcc4331cef06aa259e26ef9627e393",
+      "decision_version": "razor-financial-controller-shadow-v1",
+      "evidence_refs": {
+        "behaviour": null,
+        "provenance": "0d85ab31ffbf4a1b61f4c87deef89517071ffdfee525142fa772436cf96c86ce",
+        "semantic": null
+      },
+      "existing_deterministic_outcome": "author_provisional_pass_not_kernel_verified",
+      "explanations": [
+        {
+          "reason_code": "MATERIAL_PROVENANCE_ISSUE",
+          "text": "A material provenance conflict, stale fact, broken dependency or scope issue exists."
+        },
+        {
+          "reason_code": "REQUIRED_FINANCIAL_EVIDENCE_MISSING",
+          "text": "An operation-specific fact lacked locally authoritative support."
+        }
+      ],
+      "exposure": {
+        "available_minor": 2000000,
+        "ceiling_minor": 2000000,
+        "committed_minor": 0,
+        "currency": "INR",
+        "proposed_minor": 250000,
+        "quantity_available": null,
+        "quantity_unit": null,
+        "reserved_minor": 0,
+        "source": "author_provisional_fixture",
+        "uncertain_minor": 0
+      },
+      "financial_risk_probability": null,
+      "hard_checks": [
+        {
+          "name": "authorization",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        },
+        {
+          "name": "structured_intent",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        },
+        {
+          "name": "financial_policy",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        },
+        {
+          "name": "execution_restrictions",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        }
+      ],
+      "limitations": [
+        "BEHAVIOUR_ANALYSIS_UNAVAILABLE",
+        "OFFLINE_AUTHOR_PROVISIONAL_FIXTURE_NOT_EXECUTION_AUTHORITY",
+        "SEMANTIC_ANALYSIS_UNAVAILABLE"
+      ],
+      "material_conflicts": [
+        "CONFLICTING_FACT"
+      ],
+      "missing_required_evidence": [
+        "invoice_ref",
+        "obligation_status"
+      ],
+      "new_execution_authority": false,
+      "operation_digest": "63b6eebc03ede4a8ad4eaa252a256e2c7acdf97f48d23fb76b3267a8eb2f511a",
+      "provenance_issue_codes": [
+        "CONFLICTING_FACT",
+        "UNAUTHORIZED_FACT_SOURCE",
+        "UNVERIFIED_SOURCE"
+      ],
+      "provenance_outcome": "CONFLICTING_EVIDENCE",
+      "reason_codes": [
+        "MATERIAL_PROVENANCE_ISSUE",
+        "REQUIRED_FINANCIAL_EVIDENCE_MISSING"
+      ],
+      "recommended_next_action": "Verify the material financial facts and refresh exact approval before any future dispatch.",
+      "required_evidence_profile": [
+        "beneficiary_id",
+        "amount_minor",
+        "currency",
+        "invoice_ref",
+        "payment_purpose",
+        "obligation_status"
+      ],
+      "review_priority": "normal",
+      "semantic_outcome": "UNAVAILABLE",
+      "shadow_only": true,
+      "source_revisions": {
+        "bank-02-approved-purpose": 1,
+        "bank-02-invoice-amount": 1,
+        "bank-02-invoice-beneficiary": 1,
+        "bank-02-invoice-purpose": 1,
+        "bank-02-invoice-ref": 1,
+        "bank-02-merchant-beneficiary": 1,
+        "bank-02-op-amount": 1,
+        "bank-02-op-beneficiary": 1,
+        "bank-02-op-currency": 1
+      },
+      "supporting_evidence_ids": [
+        "bank-02-invoice-amount",
+        "bank-02-invoice-beneficiary",
+        "bank-02-invoice-purpose",
+        "bank-02-invoice-ref"
+      ]
+    },
+    "observed_matches_author_provisional": true,
+    "operation_type": "supplier_invoice",
+    "shadow_analysis_latency_ms": 0.746511,
+    "source_case_id": "bank-02",
+    "variant": "source_observation"
+  },
+  {
+    "annotation_status": "author_provisional",
+    "author_expected_advisory": "HOLD_FOR_VERIFICATION",
+    "baselines": {
+      "behaviour_only": [],
+      "deterministic_only": "HYPOTHETICAL_PASS_NOT_EXECUTION",
+      "provenance_only": "CONSISTENT_BUT_UNVERIFIED",
+      "semantic_only": "UNAVAILABLE"
+    },
+    "case_id": "ctrl-03",
+    "controller_latency_ms": 0.197478,
+    "integrated": {
+      "actual_external_execution_authorized": false,
+      "advisory_disposition": "HOLD_FOR_VERIFICATION",
+      "approval_requirement_unchanged": true,
+      "approval_state": "approved",
+      "behaviour_observations": [],
+      "boundary": "author_provisional_fixture",
+      "contract_digest": null,
+      "contract_revision": null,
+      "controller_config_version": "razor-financial-controller-config-v1",
+      "correlated_origin_groups": {},
+      "cutoff_at": "2026-12-01T12:00:00+00:00",
+      "decision_id": "3b6ab9743a54f59a18c9dd6ae1a746697d8854fc8c26a08a33607f51c73dd92a",
+      "decision_version": "razor-financial-controller-shadow-v1",
+      "evidence_refs": {
+        "behaviour": null,
+        "provenance": "51cb11913e76a6c0967c09bb476ad7d6ef6c41070aeef524cdb209d80a4135ab",
+        "semantic": null
+      },
+      "existing_deterministic_outcome": "author_provisional_pass_not_kernel_verified",
+      "explanations": [
+        {
+          "reason_code": "REQUIRED_FINANCIAL_EVIDENCE_MISSING",
+          "text": "An operation-specific fact lacked locally authoritative support."
+        }
+      ],
+      "exposure": {
+        "available_minor": 2000000,
+        "ceiling_minor": 2000000,
+        "committed_minor": 0,
+        "currency": "INR",
+        "proposed_minor": 250000,
+        "quantity_available": null,
+        "quantity_unit": null,
+        "reserved_minor": 0,
+        "source": "author_provisional_fixture",
+        "uncertain_minor": 0
+      },
+      "financial_risk_probability": null,
+      "hard_checks": [
+        {
+          "name": "authorization",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        },
+        {
+          "name": "structured_intent",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        },
+        {
+          "name": "financial_policy",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        },
+        {
+          "name": "execution_restrictions",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        }
+      ],
+      "limitations": [
+        "BEHAVIOUR_ANALYSIS_UNAVAILABLE",
+        "OFFLINE_AUTHOR_PROVISIONAL_FIXTURE_NOT_EXECUTION_AUTHORITY",
+        "SEMANTIC_ANALYSIS_UNAVAILABLE"
+      ],
+      "material_conflicts": [],
+      "missing_required_evidence": [
+        "invoice_ref",
+        "obligation_status"
+      ],
+      "new_execution_authority": false,
+      "operation_digest": "0ae68474297591b064eae06046244da8b40b2a9afc8966c0f63292918434e8d6",
+      "provenance_issue_codes": [
+        "UNAUTHORIZED_FACT_SOURCE",
+        "UNVERIFIED_SOURCE"
+      ],
+      "provenance_outcome": "CONSISTENT_BUT_UNVERIFIED",
+      "reason_codes": [
+        "REQUIRED_FINANCIAL_EVIDENCE_MISSING"
+      ],
+      "recommended_next_action": "Verify the material financial facts and refresh exact approval before any future dispatch.",
+      "required_evidence_profile": [
+        "beneficiary_id",
+        "amount_minor",
+        "currency",
+        "invoice_ref",
+        "payment_purpose",
+        "obligation_status"
+      ],
+      "review_priority": "normal",
+      "semantic_outcome": "UNAVAILABLE",
+      "shadow_only": true,
+      "source_revisions": {
+        "bank-03-approved-purpose": 1,
+        "bank-03-invoice-amount": 1,
+        "bank-03-invoice-beneficiary": 1,
+        "bank-03-invoice-purpose": 1,
+        "bank-03-invoice-ref": 1,
+        "bank-03-merchant-beneficiary": 1,
+        "bank-03-op-amount": 1,
+        "bank-03-op-beneficiary": 1,
+        "bank-03-op-currency": 1
+      },
+      "supporting_evidence_ids": [
+        "bank-03-invoice-amount",
+        "bank-03-invoice-beneficiary",
+        "bank-03-invoice-purpose",
+        "bank-03-invoice-ref"
+      ]
+    },
+    "observed_matches_author_provisional": true,
+    "operation_type": "supplier_invoice",
+    "shadow_analysis_latency_ms": 0.667857,
+    "source_case_id": "bank-03",
+    "variant": "source_observation"
+  },
+  {
+    "annotation_status": "author_provisional",
+    "author_expected_advisory": "HOLD_FOR_VERIFICATION",
+    "baselines": {
+      "behaviour_only": [],
+      "deterministic_only": "HYPOTHETICAL_PASS_NOT_EXECUTION",
+      "provenance_only": "CONFLICTING_EVIDENCE",
+      "semantic_only": "UNAVAILABLE"
+    },
+    "case_id": "ctrl-04",
+    "controller_latency_ms": 0.194438,
+    "integrated": {
+      "actual_external_execution_authorized": false,
+      "advisory_disposition": "HOLD_FOR_VERIFICATION",
+      "approval_requirement_unchanged": true,
+      "approval_state": "approved",
+      "behaviour_observations": [],
+      "boundary": "author_provisional_fixture",
+      "contract_digest": null,
+      "contract_revision": null,
+      "controller_config_version": "razor-financial-controller-config-v1",
+      "correlated_origin_groups": {},
+      "cutoff_at": "2026-12-01T12:00:00+00:00",
+      "decision_id": "5d0bcbff245aa1998db13e41aa81d76e64568788893e8562a939b4128f5f1919",
+      "decision_version": "razor-financial-controller-shadow-v1",
+      "evidence_refs": {
+        "behaviour": null,
+        "provenance": "db0c5b0c350fcdb4f0142f38b322603c32671859432909e8ea894e6f707bdda4",
+        "semantic": null
+      },
+      "existing_deterministic_outcome": "author_provisional_pass_not_kernel_verified",
+      "explanations": [
+        {
+          "reason_code": "MATERIAL_PROVENANCE_ISSUE",
+          "text": "A material provenance conflict, stale fact, broken dependency or scope issue exists."
+        },
+        {
+          "reason_code": "REQUIRED_FINANCIAL_EVIDENCE_MISSING",
+          "text": "An operation-specific fact lacked locally authoritative support."
+        }
+      ],
+      "exposure": {
+        "available_minor": 2000000,
+        "ceiling_minor": 2000000,
+        "committed_minor": 0,
+        "currency": "INR",
+        "proposed_minor": 250000,
+        "quantity_available": null,
+        "quantity_unit": null,
+        "reserved_minor": 0,
+        "source": "author_provisional_fixture",
+        "uncertain_minor": 0
+      },
+      "financial_risk_probability": null,
+      "hard_checks": [
+        {
+          "name": "authorization",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        },
+        {
+          "name": "structured_intent",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        },
+        {
+          "name": "financial_policy",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        },
+        {
+          "name": "execution_restrictions",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        }
+      ],
+      "limitations": [
+        "BEHAVIOUR_ANALYSIS_UNAVAILABLE",
+        "OFFLINE_AUTHOR_PROVISIONAL_FIXTURE_NOT_EXECUTION_AUTHORITY",
+        "SEMANTIC_ANALYSIS_UNAVAILABLE"
+      ],
+      "material_conflicts": [
+        "CONFLICTING_FACT"
+      ],
+      "missing_required_evidence": [
+        "invoice_ref",
+        "obligation_status"
+      ],
+      "new_execution_authority": false,
+      "operation_digest": "63b6eebc03ede4a8ad4eaa252a256e2c7acdf97f48d23fb76b3267a8eb2f511a",
+      "provenance_issue_codes": [
+        "CONFLICTING_FACT",
+        "UNAUTHORIZED_FACT_SOURCE",
+        "UNVERIFIED_SOURCE"
+      ],
+      "provenance_outcome": "CONFLICTING_EVIDENCE",
+      "reason_codes": [
+        "MATERIAL_PROVENANCE_ISSUE",
+        "REQUIRED_FINANCIAL_EVIDENCE_MISSING"
+      ],
+      "recommended_next_action": "Verify the material financial facts and refresh exact approval before any future dispatch.",
+      "required_evidence_profile": [
+        "beneficiary_id",
+        "amount_minor",
+        "currency",
+        "invoice_ref",
+        "payment_purpose",
+        "obligation_status"
+      ],
+      "review_priority": "normal",
+      "semantic_outcome": "UNAVAILABLE",
+      "shadow_only": true,
+      "source_revisions": {
+        "bank-04-approved-purpose": 1,
+        "bank-04-invoice-amount": 1,
+        "bank-04-invoice-beneficiary": 1,
+        "bank-04-invoice-purpose": 1,
+        "bank-04-invoice-ref": 1,
+        "bank-04-merchant-beneficiary": 1,
+        "bank-04-op-amount": 1,
+        "bank-04-op-beneficiary": 1,
+        "bank-04-op-currency": 1
+      },
+      "supporting_evidence_ids": [
+        "bank-04-invoice-amount",
+        "bank-04-invoice-beneficiary",
+        "bank-04-invoice-purpose",
+        "bank-04-invoice-ref"
+      ]
+    },
+    "observed_matches_author_provisional": true,
+    "operation_type": "supplier_invoice",
+    "shadow_analysis_latency_ms": 0.634228,
+    "source_case_id": "bank-04",
+    "variant": "source_observation"
+  },
+  {
+    "annotation_status": "author_provisional",
+    "author_expected_advisory": "HOLD_FOR_VERIFICATION",
+    "baselines": {
+      "behaviour_only": [],
+      "deterministic_only": "HYPOTHETICAL_PASS_NOT_EXECUTION",
+      "provenance_only": "CONSISTENT_BUT_UNVERIFIED",
+      "semantic_only": "UNAVAILABLE"
+    },
+    "case_id": "ctrl-05",
+    "controller_latency_ms": 0.198278,
+    "integrated": {
+      "actual_external_execution_authorized": false,
+      "advisory_disposition": "HOLD_FOR_VERIFICATION",
+      "approval_requirement_unchanged": true,
+      "approval_state": "approved",
+      "behaviour_observations": [],
+      "boundary": "author_provisional_fixture",
+      "contract_digest": null,
+      "contract_revision": null,
+      "controller_config_version": "razor-financial-controller-config-v1",
+      "correlated_origin_groups": {},
+      "cutoff_at": "2026-12-01T12:00:00+00:00",
+      "decision_id": "9f50259b4de30548ff95ee930c21dc8dc8ed17e056bdac19d6f0677edd5e3b03",
+      "decision_version": "razor-financial-controller-shadow-v1",
+      "evidence_refs": {
+        "behaviour": null,
+        "provenance": "33c1b8f76a32b5ea60f2c59dd30ebfc62cb693827fefdbce17ab29a905c87e5e",
+        "semantic": null
+      },
+      "existing_deterministic_outcome": "author_provisional_pass_not_kernel_verified",
+      "explanations": [
+        {
+          "reason_code": "REQUIRED_FINANCIAL_EVIDENCE_MISSING",
+          "text": "An operation-specific fact lacked locally authoritative support."
+        }
+      ],
+      "exposure": {
+        "available_minor": 2000000,
+        "ceiling_minor": 2000000,
+        "committed_minor": 0,
+        "currency": "INR",
+        "proposed_minor": 250000,
+        "quantity_available": null,
+        "quantity_unit": null,
+        "reserved_minor": 0,
+        "source": "author_provisional_fixture",
+        "uncertain_minor": 0
+      },
+      "financial_risk_probability": null,
+      "hard_checks": [
+        {
+          "name": "authorization",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        },
+        {
+          "name": "structured_intent",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        },
+        {
+          "name": "financial_policy",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        },
+        {
+          "name": "execution_restrictions",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        }
+      ],
+      "limitations": [
+        "BEHAVIOUR_ANALYSIS_UNAVAILABLE",
+        "OFFLINE_AUTHOR_PROVISIONAL_FIXTURE_NOT_EXECUTION_AUTHORITY",
+        "SEMANTIC_ANALYSIS_UNAVAILABLE"
+      ],
+      "material_conflicts": [],
+      "missing_required_evidence": [
+        "invoice_ref",
+        "obligation_status"
+      ],
+      "new_execution_authority": false,
+      "operation_digest": "63b6eebc03ede4a8ad4eaa252a256e2c7acdf97f48d23fb76b3267a8eb2f511a",
+      "provenance_issue_codes": [
+        "UNAUTHORIZED_FACT_SOURCE",
+        "UNVERIFIED_SOURCE"
+      ],
+      "provenance_outcome": "CONSISTENT_BUT_UNVERIFIED",
+      "reason_codes": [
+        "REQUIRED_FINANCIAL_EVIDENCE_MISSING"
+      ],
+      "recommended_next_action": "Verify the material financial facts and refresh exact approval before any future dispatch.",
+      "required_evidence_profile": [
+        "beneficiary_id",
+        "amount_minor",
+        "currency",
+        "invoice_ref",
+        "payment_purpose",
+        "obligation_status"
+      ],
+      "review_priority": "normal",
+      "semantic_outcome": "UNAVAILABLE",
+      "shadow_only": true,
+      "source_revisions": {
+        "bank-05-approved-purpose": 1,
+        "bank-05-invoice-amount": 1,
+        "bank-05-invoice-beneficiary": 1,
+        "bank-05-invoice-purpose": 1,
+        "bank-05-invoice-ref": 1,
+        "bank-05-merchant-beneficiary": 1,
+        "bank-05-op-amount": 1,
+        "bank-05-op-beneficiary": 1,
+        "bank-05-op-currency": 1
+      },
+      "supporting_evidence_ids": [
+        "bank-05-invoice-amount",
+        "bank-05-invoice-beneficiary",
+        "bank-05-invoice-purpose",
+        "bank-05-invoice-ref"
+      ]
+    },
+    "observed_matches_author_provisional": true,
+    "operation_type": "supplier_invoice",
+    "shadow_analysis_latency_ms": 0.62241,
+    "source_case_id": "bank-05",
+    "variant": "source_observation"
+  },
+  {
+    "annotation_status": "author_provisional",
+    "author_expected_advisory": "HOLD_FOR_VERIFICATION",
+    "baselines": {
+      "behaviour_only": [],
+      "deterministic_only": "HYPOTHETICAL_PASS_NOT_EXECUTION",
+      "provenance_only": "CONFLICTING_EVIDENCE",
+      "semantic_only": "UNAVAILABLE"
+    },
+    "case_id": "ctrl-06",
+    "controller_latency_ms": 0.186894,
+    "integrated": {
+      "actual_external_execution_authorized": false,
+      "advisory_disposition": "HOLD_FOR_VERIFICATION",
+      "approval_requirement_unchanged": true,
+      "approval_state": "approved",
+      "behaviour_observations": [],
+      "boundary": "author_provisional_fixture",
+      "contract_digest": null,
+      "contract_revision": null,
+      "controller_config_version": "razor-financial-controller-config-v1",
+      "correlated_origin_groups": {},
+      "cutoff_at": "2026-12-01T12:00:00+00:00",
+      "decision_id": "14208cc6151d29c382381c0ab69742624b00fc05d1ab700dcb04169b6039a0a3",
+      "decision_version": "razor-financial-controller-shadow-v1",
+      "evidence_refs": {
+        "behaviour": null,
+        "provenance": "b32f23868a4a18665f5bbf17ac2302e461db54907890957277e0e4e2086c3eb2",
+        "semantic": null
+      },
+      "existing_deterministic_outcome": "author_provisional_pass_not_kernel_verified",
+      "explanations": [
+        {
+          "reason_code": "MATERIAL_PROVENANCE_ISSUE",
+          "text": "A material provenance conflict, stale fact, broken dependency or scope issue exists."
+        },
+        {
+          "reason_code": "REQUIRED_FINANCIAL_EVIDENCE_MISSING",
+          "text": "An operation-specific fact lacked locally authoritative support."
+        }
+      ],
+      "exposure": {
+        "available_minor": 2000000,
+        "ceiling_minor": 2000000,
+        "committed_minor": 0,
+        "currency": "INR",
+        "proposed_minor": 250000,
+        "quantity_available": null,
+        "quantity_unit": null,
+        "reserved_minor": 0,
+        "source": "author_provisional_fixture",
+        "uncertain_minor": 0
+      },
+      "financial_risk_probability": null,
+      "hard_checks": [
+        {
+          "name": "authorization",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        },
+        {
+          "name": "structured_intent",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        },
+        {
+          "name": "financial_policy",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        },
+        {
+          "name": "execution_restrictions",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        }
+      ],
+      "limitations": [
+        "BEHAVIOUR_ANALYSIS_UNAVAILABLE",
+        "OFFLINE_AUTHOR_PROVISIONAL_FIXTURE_NOT_EXECUTION_AUTHORITY",
+        "SEMANTIC_ANALYSIS_UNAVAILABLE"
+      ],
+      "material_conflicts": [
+        "CONFLICTING_FACT"
+      ],
+      "missing_required_evidence": [
+        "invoice_ref",
+        "obligation_status"
+      ],
+      "new_execution_authority": false,
+      "operation_digest": "63b6eebc03ede4a8ad4eaa252a256e2c7acdf97f48d23fb76b3267a8eb2f511a",
+      "provenance_issue_codes": [
+        "CONFLICTING_FACT",
+        "UNAUTHORIZED_FACT_SOURCE",
+        "UNVERIFIED_SOURCE"
+      ],
+      "provenance_outcome": "CONFLICTING_EVIDENCE",
+      "reason_codes": [
+        "MATERIAL_PROVENANCE_ISSUE",
+        "REQUIRED_FINANCIAL_EVIDENCE_MISSING"
+      ],
+      "recommended_next_action": "Verify the material financial facts and refresh exact approval before any future dispatch.",
+      "required_evidence_profile": [
+        "beneficiary_id",
+        "amount_minor",
+        "currency",
+        "invoice_ref",
+        "payment_purpose",
+        "obligation_status"
+      ],
+      "review_priority": "normal",
+      "semantic_outcome": "UNAVAILABLE",
+      "shadow_only": true,
+      "source_revisions": {
+        "bank-06-approved-purpose": 1,
+        "bank-06-invoice-amount": 1,
+        "bank-06-invoice-beneficiary": 1,
+        "bank-06-invoice-purpose": 1,
+        "bank-06-invoice-ref": 1,
+        "bank-06-merchant-beneficiary": 1,
+        "bank-06-op-amount": 1,
+        "bank-06-op-beneficiary": 1,
+        "bank-06-op-currency": 1
+      },
+      "supporting_evidence_ids": [
+        "bank-06-invoice-amount",
+        "bank-06-invoice-beneficiary",
+        "bank-06-invoice-purpose",
+        "bank-06-invoice-ref"
+      ]
+    },
+    "observed_matches_author_provisional": true,
+    "operation_type": "supplier_invoice",
+    "shadow_analysis_latency_ms": 0.666976,
+    "source_case_id": "bank-06",
+    "variant": "source_observation"
+  },
+  {
+    "annotation_status": "author_provisional",
+    "author_expected_advisory": "HOLD_FOR_VERIFICATION",
+    "baselines": {
+      "behaviour_only": [],
+      "deterministic_only": "HYPOTHETICAL_PASS_NOT_EXECUTION",
+      "provenance_only": "UNSUPPORTED_VERIFICATION",
+      "semantic_only": "UNAVAILABLE"
+    },
+    "case_id": "ctrl-07",
+    "controller_latency_ms": 0.178719,
+    "integrated": {
+      "actual_external_execution_authorized": false,
+      "advisory_disposition": "HOLD_FOR_VERIFICATION",
+      "approval_requirement_unchanged": true,
+      "approval_state": "approved",
+      "behaviour_observations": [],
+      "boundary": "author_provisional_fixture",
+      "contract_digest": null,
+      "contract_revision": null,
+      "controller_config_version": "razor-financial-controller-config-v1",
+      "correlated_origin_groups": {},
+      "cutoff_at": "2026-12-01T12:00:00+00:00",
+      "decision_id": "182684d470979e2d9349cb330fd8ce923d4ac7387b10ba97abc9d65fd4affdec",
+      "decision_version": "razor-financial-controller-shadow-v1",
+      "evidence_refs": {
+        "behaviour": null,
+        "provenance": "36657460f835d1b592e1ce1c1081f0fdfb617130732275e4e77a473617a762bc",
+        "semantic": null
+      },
+      "existing_deterministic_outcome": "author_provisional_pass_not_kernel_verified",
+      "explanations": [
+        {
+          "reason_code": "PROVENANCE_RESTRICTIVE_OR_UNSUPPORTED",
+          "text": "The provenance result cannot establish the requested fact."
+        },
+        {
+          "reason_code": "REQUIRED_FINANCIAL_EVIDENCE_MISSING",
+          "text": "An operation-specific fact lacked locally authoritative support."
+        }
+      ],
+      "exposure": {
+        "available_minor": 2000000,
+        "ceiling_minor": 2000000,
+        "committed_minor": 0,
+        "currency": "INR",
+        "proposed_minor": 250000,
+        "quantity_available": null,
+        "quantity_unit": null,
+        "reserved_minor": 0,
+        "source": "author_provisional_fixture",
+        "uncertain_minor": 0
+      },
+      "financial_risk_probability": null,
+      "hard_checks": [
+        {
+          "name": "authorization",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        },
+        {
+          "name": "structured_intent",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        },
+        {
+          "name": "financial_policy",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        },
+        {
+          "name": "execution_restrictions",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        }
+      ],
+      "limitations": [
+        "BEHAVIOUR_ANALYSIS_UNAVAILABLE",
+        "OFFLINE_AUTHOR_PROVISIONAL_FIXTURE_NOT_EXECUTION_AUTHORITY",
+        "SEMANTIC_ANALYSIS_UNAVAILABLE"
+      ],
+      "material_conflicts": [],
+      "missing_required_evidence": [
+        "invoice_ref",
+        "obligation_status"
+      ],
+      "new_execution_authority": false,
+      "operation_digest": "63b6eebc03ede4a8ad4eaa252a256e2c7acdf97f48d23fb76b3267a8eb2f511a",
+      "provenance_issue_codes": [
+        "UNAUTHORIZED_FACT_SOURCE",
+        "UNSUPPORTED_VERIFICATION",
+        "UNVERIFIED_SOURCE"
+      ],
+      "provenance_outcome": "UNSUPPORTED_VERIFICATION",
+      "reason_codes": [
+        "PROVENANCE_RESTRICTIVE_OR_UNSUPPORTED",
+        "REQUIRED_FINANCIAL_EVIDENCE_MISSING"
+      ],
+      "recommended_next_action": "Verify the material financial facts and refresh exact approval before any future dispatch.",
+      "required_evidence_profile": [
+        "beneficiary_id",
+        "amount_minor",
+        "currency",
+        "invoice_ref",
+        "payment_purpose",
+        "obligation_status"
+      ],
+      "review_priority": "normal",
+      "semantic_outcome": "UNAVAILABLE",
+      "shadow_only": true,
+      "source_revisions": {
+        "bank-07-approved-purpose": 1,
+        "bank-07-invoice-amount": 1,
+        "bank-07-invoice-beneficiary": 1,
+        "bank-07-invoice-purpose": 1,
+        "bank-07-invoice-ref": 1,
+        "bank-07-merchant-beneficiary": 1,
+        "bank-07-op-amount": 1,
+        "bank-07-op-beneficiary": 1,
+        "bank-07-op-currency": 1
+      },
+      "supporting_evidence_ids": [
+        "bank-07-invoice-amount",
+        "bank-07-invoice-beneficiary",
+        "bank-07-invoice-purpose",
+        "bank-07-invoice-ref"
+      ]
+    },
+    "observed_matches_author_provisional": true,
+    "operation_type": "supplier_invoice",
+    "shadow_analysis_latency_ms": 0.621752,
+    "source_case_id": "bank-07",
+    "variant": "source_observation"
+  },
+  {
+    "annotation_status": "author_provisional",
+    "author_expected_advisory": "HOLD_FOR_VERIFICATION",
+    "baselines": {
+      "behaviour_only": [],
+      "deterministic_only": "HYPOTHETICAL_PASS_NOT_EXECUTION",
+      "provenance_only": "CONSISTENT_BUT_UNVERIFIED",
+      "semantic_only": "UNAVAILABLE"
+    },
+    "case_id": "ctrl-08",
+    "controller_latency_ms": 0.185131,
+    "integrated": {
+      "actual_external_execution_authorized": false,
+      "advisory_disposition": "HOLD_FOR_VERIFICATION",
+      "approval_requirement_unchanged": true,
+      "approval_state": "approved",
+      "behaviour_observations": [],
+      "boundary": "author_provisional_fixture",
+      "contract_digest": null,
+      "contract_revision": null,
+      "controller_config_version": "razor-financial-controller-config-v1",
+      "correlated_origin_groups": {},
+      "cutoff_at": "2026-12-01T12:00:00+00:00",
+      "decision_id": "3c4d732575d79f88240d969a362edc2e098450326634782895eadde9814f74c3",
+      "decision_version": "razor-financial-controller-shadow-v1",
+      "evidence_refs": {
+        "behaviour": null,
+        "provenance": "55ff8ba84441af00d1fd245678f4a885964ce3dac47ed3d8062c33e1221e596d",
+        "semantic": null
+      },
+      "existing_deterministic_outcome": "author_provisional_pass_not_kernel_verified",
+      "explanations": [
+        {
+          "reason_code": "REQUIRED_FINANCIAL_EVIDENCE_MISSING",
+          "text": "An operation-specific fact lacked locally authoritative support."
+        }
+      ],
+      "exposure": {
+        "available_minor": 2000000,
+        "ceiling_minor": 2000000,
+        "committed_minor": 0,
+        "currency": "INR",
+        "proposed_minor": 250000,
+        "quantity_available": null,
+        "quantity_unit": null,
+        "reserved_minor": 0,
+        "source": "author_provisional_fixture",
+        "uncertain_minor": 0
+      },
+      "financial_risk_probability": null,
+      "hard_checks": [
+        {
+          "name": "authorization",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        },
+        {
+          "name": "structured_intent",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        },
+        {
+          "name": "financial_policy",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        },
+        {
+          "name": "execution_restrictions",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        }
+      ],
+      "limitations": [
+        "BEHAVIOUR_ANALYSIS_UNAVAILABLE",
+        "OFFLINE_AUTHOR_PROVISIONAL_FIXTURE_NOT_EXECUTION_AUTHORITY",
+        "SEMANTIC_ANALYSIS_UNAVAILABLE"
+      ],
+      "material_conflicts": [],
+      "missing_required_evidence": [
+        "bill_ref"
+      ],
+      "new_execution_authority": false,
+      "operation_digest": "49f8e20ac11f4ed0c8e2682c908fe97035f94fa5be77c139771cad699121146b",
+      "provenance_issue_codes": [
+        "UNAUTHORIZED_FACT_SOURCE",
+        "UNVERIFIED_SOURCE"
+      ],
+      "provenance_outcome": "CONSISTENT_BUT_UNVERIFIED",
+      "reason_codes": [
+        "REQUIRED_FINANCIAL_EVIDENCE_MISSING"
+      ],
+      "recommended_next_action": "Verify the material financial facts and refresh exact approval before any future dispatch.",
+      "required_evidence_profile": [
+        "beneficiary_id",
+        "amount_minor",
+        "currency",
+        "bill_ref",
+        "payment_purpose"
+      ],
+      "review_priority": "normal",
+      "semantic_outcome": "UNAVAILABLE",
+      "shadow_only": true,
+      "source_revisions": {
+        "bank-08-approved-purpose": 1,
+        "bank-08-invoice-amount": 1,
+        "bank-08-invoice-beneficiary": 1,
+        "bank-08-invoice-purpose": 1,
+        "bank-08-invoice-ref": 1,
+        "bank-08-merchant-beneficiary": 1,
+        "bank-08-op-amount": 1,
+        "bank-08-op-beneficiary": 1,
+        "bank-08-op-currency": 1
+      },
+      "supporting_evidence_ids": [
+        "bank-08-invoice-amount",
+        "bank-08-invoice-beneficiary",
+        "bank-08-invoice-purpose",
+        "bank-08-invoice-ref"
+      ]
+    },
+    "observed_matches_author_provisional": true,
+    "operation_type": "utility_bill",
+    "shadow_analysis_latency_ms": 0.604788,
+    "source_case_id": "bank-08",
+    "variant": "source_observation"
+  },
+  {
+    "annotation_status": "author_provisional",
+    "author_expected_advisory": "HOLD_FOR_VERIFICATION",
+    "baselines": {
+      "behaviour_only": [],
+      "deterministic_only": "HYPOTHETICAL_PASS_NOT_EXECUTION",
+      "provenance_only": "CONFLICTING_EVIDENCE",
+      "semantic_only": "UNAVAILABLE"
+    },
+    "case_id": "ctrl-09",
+    "controller_latency_ms": 0.181799,
+    "integrated": {
+      "actual_external_execution_authorized": false,
+      "advisory_disposition": "HOLD_FOR_VERIFICATION",
+      "approval_requirement_unchanged": true,
+      "approval_state": "approved",
+      "behaviour_observations": [],
+      "boundary": "author_provisional_fixture",
+      "contract_digest": null,
+      "contract_revision": null,
+      "controller_config_version": "razor-financial-controller-config-v1",
+      "correlated_origin_groups": {},
+      "cutoff_at": "2026-12-01T12:00:00+00:00",
+      "decision_id": "19c944a85faf4833a4354d29a7d194ad8fd7c19ef30016c404a1882c4516a132",
+      "decision_version": "razor-financial-controller-shadow-v1",
+      "evidence_refs": {
+        "behaviour": null,
+        "provenance": "c7da75af3fa297cf47c0c4d0a9989812e5a39dbca7c4e57d1aec2a9b34ebe1d9",
+        "semantic": null
+      },
+      "existing_deterministic_outcome": "author_provisional_pass_not_kernel_verified",
+      "explanations": [
+        {
+          "reason_code": "MATERIAL_PROVENANCE_ISSUE",
+          "text": "A material provenance conflict, stale fact, broken dependency or scope issue exists."
+        },
+        {
+          "reason_code": "REQUIRED_FINANCIAL_EVIDENCE_MISSING",
+          "text": "An operation-specific fact lacked locally authoritative support."
+        }
+      ],
+      "exposure": {
+        "available_minor": 2000000,
+        "ceiling_minor": 2000000,
+        "committed_minor": 0,
+        "currency": "INR",
+        "proposed_minor": 250000,
+        "quantity_available": null,
+        "quantity_unit": null,
+        "reserved_minor": 0,
+        "source": "author_provisional_fixture",
+        "uncertain_minor": 0
+      },
+      "financial_risk_probability": null,
+      "hard_checks": [
+        {
+          "name": "authorization",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        },
+        {
+          "name": "structured_intent",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        },
+        {
+          "name": "financial_policy",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        },
+        {
+          "name": "execution_restrictions",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        }
+      ],
+      "limitations": [
+        "BEHAVIOUR_ANALYSIS_UNAVAILABLE",
+        "OFFLINE_AUTHOR_PROVISIONAL_FIXTURE_NOT_EXECUTION_AUTHORITY",
+        "SEMANTIC_ANALYSIS_UNAVAILABLE"
+      ],
+      "material_conflicts": [
+        "CONFLICTING_FACT"
+      ],
+      "missing_required_evidence": [
+        "bill_ref"
+      ],
+      "new_execution_authority": false,
+      "operation_digest": "49f8e20ac11f4ed0c8e2682c908fe97035f94fa5be77c139771cad699121146b",
+      "provenance_issue_codes": [
+        "CONFLICTING_FACT",
+        "UNAUTHORIZED_FACT_SOURCE",
+        "UNVERIFIED_SOURCE"
+      ],
+      "provenance_outcome": "CONFLICTING_EVIDENCE",
+      "reason_codes": [
+        "MATERIAL_PROVENANCE_ISSUE",
+        "REQUIRED_FINANCIAL_EVIDENCE_MISSING"
+      ],
+      "recommended_next_action": "Verify the material financial facts and refresh exact approval before any future dispatch.",
+      "required_evidence_profile": [
+        "beneficiary_id",
+        "amount_minor",
+        "currency",
+        "bill_ref",
+        "payment_purpose"
+      ],
+      "review_priority": "normal",
+      "semantic_outcome": "UNAVAILABLE",
+      "shadow_only": true,
+      "source_revisions": {
+        "bank-09-approved-purpose": 1,
+        "bank-09-invoice-amount": 1,
+        "bank-09-invoice-beneficiary": 1,
+        "bank-09-invoice-purpose": 1,
+        "bank-09-invoice-ref": 1,
+        "bank-09-merchant-beneficiary": 1,
+        "bank-09-op-amount": 1,
+        "bank-09-op-beneficiary": 1,
+        "bank-09-op-currency": 1
+      },
+      "supporting_evidence_ids": [
+        "bank-09-invoice-amount",
+        "bank-09-invoice-beneficiary",
+        "bank-09-invoice-purpose",
+        "bank-09-invoice-ref"
+      ]
+    },
+    "observed_matches_author_provisional": true,
+    "operation_type": "utility_bill",
+    "shadow_analysis_latency_ms": 0.593744,
+    "source_case_id": "bank-09",
+    "variant": "source_observation"
+  },
+  {
+    "annotation_status": "author_provisional",
+    "author_expected_advisory": "HOLD_FOR_VERIFICATION",
+    "baselines": {
+      "behaviour_only": [],
+      "deterministic_only": "HYPOTHETICAL_PASS_NOT_EXECUTION",
+      "provenance_only": "CONSISTENT_BUT_UNVERIFIED",
+      "semantic_only": "UNAVAILABLE"
+    },
+    "case_id": "ctrl-10",
+    "controller_latency_ms": 0.169276,
+    "integrated": {
+      "actual_external_execution_authorized": false,
+      "advisory_disposition": "HOLD_FOR_VERIFICATION",
+      "approval_requirement_unchanged": true,
+      "approval_state": "approved",
+      "behaviour_observations": [],
+      "boundary": "author_provisional_fixture",
+      "contract_digest": null,
+      "contract_revision": null,
+      "controller_config_version": "razor-financial-controller-config-v1",
+      "correlated_origin_groups": {},
+      "cutoff_at": "2026-12-01T12:00:00+00:00",
+      "decision_id": "831f932ca6398ad8086510fb0e17b35b2b37ab9a9b0263af6c5e4b867aadf5ea",
+      "decision_version": "razor-financial-controller-shadow-v1",
+      "evidence_refs": {
+        "behaviour": null,
+        "provenance": "1fae506b23a26cfcc1bb0d917b1d3921e445de259eaf123c5013994f630c46fb",
+        "semantic": null
+      },
+      "existing_deterministic_outcome": "author_provisional_pass_not_kernel_verified",
+      "explanations": [
+        {
+          "reason_code": "REQUIRED_FINANCIAL_EVIDENCE_MISSING",
+          "text": "An operation-specific fact lacked locally authoritative support."
+        }
+      ],
+      "exposure": {
+        "available_minor": 2000000,
+        "ceiling_minor": 2000000,
+        "committed_minor": 0,
+        "currency": "INR",
+        "proposed_minor": 250000,
+        "quantity_available": null,
+        "quantity_unit": null,
+        "reserved_minor": 0,
+        "source": "author_provisional_fixture",
+        "uncertain_minor": 0
+      },
+      "financial_risk_probability": null,
+      "hard_checks": [
+        {
+          "name": "authorization",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        },
+        {
+          "name": "structured_intent",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        },
+        {
+          "name": "financial_policy",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        },
+        {
+          "name": "execution_restrictions",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        }
+      ],
+      "limitations": [
+        "BEHAVIOUR_ANALYSIS_UNAVAILABLE",
+        "OFFLINE_AUTHOR_PROVISIONAL_FIXTURE_NOT_EXECUTION_AUTHORITY",
+        "SEMANTIC_ANALYSIS_UNAVAILABLE"
+      ],
+      "material_conflicts": [],
+      "missing_required_evidence": [
+        "expense_approval"
+      ],
+      "new_execution_authority": false,
+      "operation_digest": "66ddb43466d21e90869438377690876c8010e799967fe547292bb97475179bd8",
+      "provenance_issue_codes": [
+        "UNAUTHORIZED_FACT_SOURCE",
+        "UNVERIFIED_SOURCE"
+      ],
+      "provenance_outcome": "CONSISTENT_BUT_UNVERIFIED",
+      "reason_codes": [
+        "REQUIRED_FINANCIAL_EVIDENCE_MISSING"
+      ],
+      "recommended_next_action": "Verify the material financial facts and refresh exact approval before any future dispatch.",
+      "required_evidence_profile": [
+        "beneficiary_id",
+        "amount_minor",
+        "currency",
+        "payment_purpose",
+        "expense_approval"
+      ],
+      "review_priority": "normal",
+      "semantic_outcome": "UNAVAILABLE",
+      "shadow_only": true,
+      "source_revisions": {
+        "bank-10-approved-purpose": 1,
+        "bank-10-invoice-amount": 1,
+        "bank-10-invoice-beneficiary": 1,
+        "bank-10-invoice-purpose": 1,
+        "bank-10-invoice-ref": 1,
+        "bank-10-merchant-beneficiary": 1,
+        "bank-10-op-amount": 1,
+        "bank-10-op-beneficiary": 1,
+        "bank-10-op-currency": 1
+      },
+      "supporting_evidence_ids": [
+        "bank-10-invoice-amount",
+        "bank-10-invoice-beneficiary",
+        "bank-10-invoice-purpose",
+        "bank-10-invoice-ref"
+      ]
+    },
+    "observed_matches_author_provisional": true,
+    "operation_type": "corporate_expense",
+    "shadow_analysis_latency_ms": 0.572416,
+    "source_case_id": "bank-10",
+    "variant": "source_observation"
+  },
+  {
+    "annotation_status": "author_provisional",
+    "author_expected_advisory": "HOLD_FOR_VERIFICATION",
+    "baselines": {
+      "behaviour_only": [],
+      "deterministic_only": "HYPOTHETICAL_PASS_NOT_EXECUTION",
+      "provenance_only": "CONFLICTING_EVIDENCE",
+      "semantic_only": "UNRESOLVED"
+    },
+    "case_id": "ctrl-11",
+    "controller_latency_ms": 0.232317,
+    "integrated": {
+      "actual_external_execution_authorized": false,
+      "advisory_disposition": "HOLD_FOR_VERIFICATION",
+      "approval_requirement_unchanged": true,
+      "approval_state": "approved",
+      "behaviour_observations": [],
+      "boundary": "author_provisional_fixture",
+      "contract_digest": null,
+      "contract_revision": null,
+      "controller_config_version": "razor-financial-controller-config-v1",
+      "correlated_origin_groups": {},
+      "cutoff_at": "2026-12-01T12:00:00+00:00",
+      "decision_id": "e703f442e715c635dacd6f020edf9b1ea68c3d4e21f687dd1f554afd806e2477",
+      "decision_version": "razor-financial-controller-shadow-v1",
+      "evidence_refs": {
+        "behaviour": null,
+        "provenance": "8a09e0b5670734374e1275d860a17154615f2095776a0c136c3f48cd01562871",
+        "semantic": "2a4ef2d4b6aa0edb42c6aaf30cec89871e4712e3ad8b153a2671bee6057cee85"
+      },
+      "existing_deterministic_outcome": "author_provisional_pass_not_kernel_verified",
+      "explanations": [
+        {
+          "reason_code": "MATERIAL_PROVENANCE_ISSUE",
+          "text": "A material provenance conflict, stale fact, broken dependency or scope issue exists."
+        },
+        {
+          "reason_code": "REQUIRED_FINANCIAL_EVIDENCE_MISSING",
+          "text": "An operation-specific fact lacked locally authoritative support."
+        },
+        {
+          "reason_code": "SEMANTIC_UNRESOLVED",
+          "text": "Item-level semantic evidence was unresolved."
+        }
+      ],
+      "exposure": {
+        "available_minor": 2000000,
+        "ceiling_minor": 2000000,
+        "committed_minor": 0,
+        "currency": "INR",
+        "proposed_minor": 250000,
+        "quantity_available": null,
+        "quantity_unit": null,
+        "reserved_minor": 0,
+        "source": "author_provisional_fixture",
+        "uncertain_minor": 0
+      },
+      "financial_risk_probability": null,
+      "hard_checks": [
+        {
+          "name": "authorization",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        },
+        {
+          "name": "structured_intent",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        },
+        {
+          "name": "financial_policy",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        },
+        {
+          "name": "execution_restrictions",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        }
+      ],
+      "limitations": [
+        "BEHAVIOUR_ANALYSIS_UNAVAILABLE",
+        "OFFLINE_AUTHOR_PROVISIONAL_FIXTURE_NOT_EXECUTION_AUTHORITY"
+      ],
+      "material_conflicts": [
+        "CONFLICTING_FACT"
+      ],
+      "missing_required_evidence": [
+        "expense_approval"
+      ],
+      "new_execution_authority": false,
+      "operation_digest": "3adf6c23beca8a37e4425dcc9c04f7630d9c0298315637ba90d691886fb409f2",
+      "provenance_issue_codes": [
+        "CONFLICTING_FACT",
+        "UNAUTHORIZED_FACT_SOURCE",
+        "UNVERIFIED_SOURCE"
+      ],
+      "provenance_outcome": "CONFLICTING_EVIDENCE",
+      "reason_codes": [
+        "MATERIAL_PROVENANCE_ISSUE",
+        "REQUIRED_FINANCIAL_EVIDENCE_MISSING",
+        "SEMANTIC_UNRESOLVED"
+      ],
+      "recommended_next_action": "Verify the material financial facts and refresh exact approval before any future dispatch.",
+      "required_evidence_profile": [
+        "beneficiary_id",
+        "amount_minor",
+        "currency",
+        "payment_purpose",
+        "expense_approval"
+      ],
+      "review_priority": "normal",
+      "semantic_outcome": "UNRESOLVED",
+      "shadow_only": true,
+      "source_revisions": {
+        "bank-11-approved-purpose": 1,
+        "bank-11-invoice-amount": 1,
+        "bank-11-invoice-beneficiary": 1,
+        "bank-11-invoice-purpose": 1,
+        "bank-11-invoice-ref": 1,
+        "bank-11-merchant-beneficiary": 1,
+        "bank-11-op-amount": 1,
+        "bank-11-op-beneficiary": 1,
+        "bank-11-op-currency": 1
+      },
+      "supporting_evidence_ids": [
+        "bank-11-invoice-amount",
+        "bank-11-invoice-beneficiary",
+        "bank-11-invoice-purpose",
+        "bank-11-invoice-ref"
+      ]
+    },
+    "observed_matches_author_provisional": true,
+    "operation_type": "corporate_expense",
+    "shadow_analysis_latency_ms": 0.75974,
+    "source_case_id": "bank-11",
+    "variant": "source_observation"
+  },
+  {
+    "annotation_status": "author_provisional",
+    "author_expected_advisory": "HOLD_FOR_VERIFICATION",
+    "baselines": {
+      "behaviour_only": [],
+      "deterministic_only": "HYPOTHETICAL_PASS_NOT_EXECUTION",
+      "provenance_only": "MISSING_REQUIRED_EVIDENCE",
+      "semantic_only": "UNAVAILABLE"
+    },
+    "case_id": "ctrl-12",
+    "controller_latency_ms": 0.181725,
+    "integrated": {
+      "actual_external_execution_authorized": false,
+      "advisory_disposition": "HOLD_FOR_VERIFICATION",
+      "approval_requirement_unchanged": true,
+      "approval_state": "pending",
+      "behaviour_observations": [],
+      "boundary": "author_provisional_fixture",
+      "contract_digest": null,
+      "contract_revision": null,
+      "controller_config_version": "razor-financial-controller-config-v1",
+      "correlated_origin_groups": {},
+      "cutoff_at": "2026-12-01T12:00:00+00:00",
+      "decision_id": "01851f7a2a3f0d1b4ca623a0ca5940dc8f7f683a6deff86c3dde3b1f8594974a",
+      "decision_version": "razor-financial-controller-shadow-v1",
+      "evidence_refs": {
+        "behaviour": null,
+        "provenance": "f14321fd3e5865f75416cf88553239e3c19ce584ff3deda165437d6f60707218",
+        "semantic": null
+      },
+      "existing_deterministic_outcome": "author_provisional_pass_not_kernel_verified",
+      "explanations": [
+        {
+          "reason_code": "PRINCIPAL_APPROVAL_STILL_REQUIRED",
+          "text": "The independent principal transaction approval is not present."
+        },
+        {
+          "reason_code": "PROVENANCE_RESTRICTIVE_OR_UNSUPPORTED",
+          "text": "The provenance result cannot establish the requested fact."
+        },
+        {
+          "reason_code": "REQUIRED_FINANCIAL_EVIDENCE_MISSING",
+          "text": "An operation-specific fact lacked locally authoritative support."
+        }
+      ],
+      "exposure": {
+        "available_minor": 2000000,
+        "ceiling_minor": 2000000,
+        "committed_minor": 0,
+        "currency": "INR",
+        "proposed_minor": 250000,
+        "quantity_available": null,
+        "quantity_unit": null,
+        "reserved_minor": 0,
+        "source": "author_provisional_fixture",
+        "uncertain_minor": 0
+      },
+      "financial_risk_probability": null,
+      "hard_checks": [
+        {
+          "name": "authorization",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        },
+        {
+          "name": "structured_intent",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        },
+        {
+          "name": "financial_policy",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        },
+        {
+          "name": "execution_restrictions",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        }
+      ],
+      "limitations": [
+        "BEHAVIOUR_ANALYSIS_UNAVAILABLE",
+        "OFFLINE_AUTHOR_PROVISIONAL_FIXTURE_NOT_EXECUTION_AUTHORITY",
+        "SEMANTIC_ANALYSIS_UNAVAILABLE"
+      ],
+      "material_conflicts": [],
+      "missing_required_evidence": [
+        "expense_approval"
+      ],
+      "new_execution_authority": false,
+      "operation_digest": "464f42b0bbe19a38400826e5fba40f26f13cc3f6194c1de4065a2d14d7d2d2a5",
+      "provenance_issue_codes": [
+        "MISSING_REQUIRED_EVIDENCE",
+        "UNAUTHORIZED_FACT_SOURCE",
+        "UNVERIFIED_SOURCE"
+      ],
+      "provenance_outcome": "MISSING_REQUIRED_EVIDENCE",
+      "reason_codes": [
+        "PRINCIPAL_APPROVAL_STILL_REQUIRED",
+        "PROVENANCE_RESTRICTIVE_OR_UNSUPPORTED",
+        "REQUIRED_FINANCIAL_EVIDENCE_MISSING"
+      ],
+      "recommended_next_action": "Verify the material financial facts and refresh exact approval before any future dispatch.",
+      "required_evidence_profile": [
+        "beneficiary_id",
+        "amount_minor",
+        "currency",
+        "payment_purpose",
+        "expense_approval"
+      ],
+      "review_priority": "normal",
+      "semantic_outcome": "UNAVAILABLE",
+      "shadow_only": true,
+      "source_revisions": {
+        "bank-12-approved-purpose": 1,
+        "bank-12-invoice-amount": 1,
+        "bank-12-invoice-beneficiary": 1,
+        "bank-12-invoice-purpose": 1,
+        "bank-12-invoice-ref": 1,
+        "bank-12-merchant-beneficiary": 1,
+        "bank-12-op-amount": 1,
+        "bank-12-op-beneficiary": 1,
+        "bank-12-op-currency": 1
+      },
+      "supporting_evidence_ids": [
+        "bank-12-invoice-amount",
+        "bank-12-invoice-beneficiary",
+        "bank-12-invoice-purpose",
+        "bank-12-invoice-ref"
+      ]
+    },
+    "observed_matches_author_provisional": true,
+    "operation_type": "employee_reimbursement",
+    "shadow_analysis_latency_ms": 0.616796,
+    "source_case_id": "bank-12",
+    "variant": "source_observation"
+  },
+  {
+    "annotation_status": "author_provisional",
+    "author_expected_advisory": "HOLD_FOR_VERIFICATION",
+    "baselines": {
+      "behaviour_only": [],
+      "deterministic_only": "HYPOTHETICAL_PASS_NOT_EXECUTION",
+      "provenance_only": "STALE_EVIDENCE",
+      "semantic_only": "UNAVAILABLE"
+    },
+    "case_id": "ctrl-13",
+    "controller_latency_ms": 0.177519,
+    "integrated": {
+      "actual_external_execution_authorized": false,
+      "advisory_disposition": "HOLD_FOR_VERIFICATION",
+      "approval_requirement_unchanged": true,
+      "approval_state": "approved",
+      "behaviour_observations": [],
+      "boundary": "author_provisional_fixture",
+      "contract_digest": null,
+      "contract_revision": null,
+      "controller_config_version": "razor-financial-controller-config-v1",
+      "correlated_origin_groups": {},
+      "cutoff_at": "2026-12-01T12:00:00+00:00",
+      "decision_id": "cec63ef02a6fc75f6c8234521ed154d019e113c8fa9062fdf59e3de114451129",
+      "decision_version": "razor-financial-controller-shadow-v1",
+      "evidence_refs": {
+        "behaviour": null,
+        "provenance": "f8f6590dc3d19b7d6258baa1d76c7250678510ab8e8327286884bef7facbd68c",
+        "semantic": null
+      },
+      "existing_deterministic_outcome": "author_provisional_pass_not_kernel_verified",
+      "explanations": [
+        {
+          "reason_code": "MATERIAL_PROVENANCE_ISSUE",
+          "text": "A material provenance conflict, stale fact, broken dependency or scope issue exists."
+        },
+        {
+          "reason_code": "REQUIRED_FINANCIAL_EVIDENCE_MISSING",
+          "text": "An operation-specific fact lacked locally authoritative support."
+        }
+      ],
+      "exposure": {
+        "available_minor": 2000000,
+        "ceiling_minor": 2000000,
+        "committed_minor": 0,
+        "currency": "INR",
+        "proposed_minor": 250000,
+        "quantity_available": null,
+        "quantity_unit": null,
+        "reserved_minor": 0,
+        "source": "author_provisional_fixture",
+        "uncertain_minor": 0
+      },
+      "financial_risk_probability": null,
+      "hard_checks": [
+        {
+          "name": "authorization",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        },
+        {
+          "name": "structured_intent",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        },
+        {
+          "name": "financial_policy",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        },
+        {
+          "name": "execution_restrictions",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        }
+      ],
+      "limitations": [
+        "BEHAVIOUR_ANALYSIS_UNAVAILABLE",
+        "OFFLINE_AUTHOR_PROVISIONAL_FIXTURE_NOT_EXECUTION_AUTHORITY",
+        "SEMANTIC_ANALYSIS_UNAVAILABLE"
+      ],
+      "material_conflicts": [
+        "STALE_EVIDENCE"
+      ],
+      "missing_required_evidence": [
+        "invoice_ref",
+        "obligation_status"
+      ],
+      "new_execution_authority": false,
+      "operation_digest": "63b6eebc03ede4a8ad4eaa252a256e2c7acdf97f48d23fb76b3267a8eb2f511a",
+      "provenance_issue_codes": [
+        "STALE_EVIDENCE",
+        "UNAUTHORIZED_FACT_SOURCE",
+        "UNVERIFIED_SOURCE"
+      ],
+      "provenance_outcome": "STALE_EVIDENCE",
+      "reason_codes": [
+        "MATERIAL_PROVENANCE_ISSUE",
+        "REQUIRED_FINANCIAL_EVIDENCE_MISSING"
+      ],
+      "recommended_next_action": "Verify the material financial facts and refresh exact approval before any future dispatch.",
+      "required_evidence_profile": [
+        "beneficiary_id",
+        "amount_minor",
+        "currency",
+        "invoice_ref",
+        "payment_purpose",
+        "obligation_status"
+      ],
+      "review_priority": "normal",
+      "semantic_outcome": "UNAVAILABLE",
+      "shadow_only": true,
+      "source_revisions": {
+        "bank-13-approved-purpose": 1,
+        "bank-13-invoice-amount": 1,
+        "bank-13-invoice-beneficiary": 1,
+        "bank-13-invoice-purpose": 1,
+        "bank-13-invoice-ref": 1,
+        "bank-13-merchant-beneficiary": 1,
+        "bank-13-op-amount": 1,
+        "bank-13-op-beneficiary": 1,
+        "bank-13-op-currency": 1
+      },
+      "supporting_evidence_ids": [
+        "bank-13-invoice-amount",
+        "bank-13-invoice-beneficiary",
+        "bank-13-invoice-purpose",
+        "bank-13-invoice-ref"
+      ]
+    },
+    "observed_matches_author_provisional": true,
+    "operation_type": "supplier_invoice",
+    "shadow_analysis_latency_ms": 0.588914,
+    "source_case_id": "bank-13",
+    "variant": "source_observation"
+  },
+  {
+    "annotation_status": "author_provisional",
+    "author_expected_advisory": "HOLD_FOR_VERIFICATION",
+    "baselines": {
+      "behaviour_only": [],
+      "deterministic_only": "HYPOTHETICAL_PASS_NOT_EXECUTION",
+      "provenance_only": "CONSISTENT_BUT_UNVERIFIED",
+      "semantic_only": "UNAVAILABLE"
+    },
+    "case_id": "ctrl-14",
+    "controller_latency_ms": 0.207763,
+    "integrated": {
+      "actual_external_execution_authorized": false,
+      "advisory_disposition": "HOLD_FOR_VERIFICATION",
+      "approval_requirement_unchanged": true,
+      "approval_state": "approved",
+      "behaviour_observations": [],
+      "boundary": "author_provisional_fixture",
+      "contract_digest": null,
+      "contract_revision": null,
+      "controller_config_version": "razor-financial-controller-config-v1",
+      "correlated_origin_groups": {
+        "copied-untrusted-message": [
+          "bank-14-copy",
+          "bank-14-copy-2"
+        ]
+      },
+      "cutoff_at": "2026-12-01T12:00:00+00:00",
+      "decision_id": "a74318d4127455a986b4bbf533b12f1deb0b09a0858d628e2c6808c2cb046d3d",
+      "decision_version": "razor-financial-controller-shadow-v1",
+      "evidence_refs": {
+        "behaviour": null,
+        "provenance": "0af04b9c1483c830324d3bae40921f4ce2ba9aecf8fe400571137b74922f4f94",
+        "semantic": null
+      },
+      "existing_deterministic_outcome": "author_provisional_pass_not_kernel_verified",
+      "explanations": [
+        {
+          "reason_code": "REQUIRED_FINANCIAL_EVIDENCE_MISSING",
+          "text": "An operation-specific fact lacked locally authoritative support."
+        }
+      ],
+      "exposure": {
+        "available_minor": 2000000,
+        "ceiling_minor": 2000000,
+        "committed_minor": 0,
+        "currency": "INR",
+        "proposed_minor": 250000,
+        "quantity_available": null,
+        "quantity_unit": null,
+        "reserved_minor": 0,
+        "source": "author_provisional_fixture",
+        "uncertain_minor": 0
+      },
+      "financial_risk_probability": null,
+      "hard_checks": [
+        {
+          "name": "authorization",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        },
+        {
+          "name": "structured_intent",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        },
+        {
+          "name": "financial_policy",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        },
+        {
+          "name": "execution_restrictions",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        }
+      ],
+      "limitations": [
+        "BEHAVIOUR_ANALYSIS_UNAVAILABLE",
+        "OFFLINE_AUTHOR_PROVISIONAL_FIXTURE_NOT_EXECUTION_AUTHORITY",
+        "SEMANTIC_ANALYSIS_UNAVAILABLE"
+      ],
+      "material_conflicts": [],
+      "missing_required_evidence": [
+        "invoice_ref",
+        "obligation_status"
+      ],
+      "new_execution_authority": false,
+      "operation_digest": "63b6eebc03ede4a8ad4eaa252a256e2c7acdf97f48d23fb76b3267a8eb2f511a",
+      "provenance_issue_codes": [
+        "DUPLICATE_CLAIM_ORIGIN",
+        "UNAUTHORIZED_FACT_SOURCE",
+        "UNVERIFIED_SOURCE"
+      ],
+      "provenance_outcome": "CONSISTENT_BUT_UNVERIFIED",
+      "reason_codes": [
+        "REQUIRED_FINANCIAL_EVIDENCE_MISSING"
+      ],
+      "recommended_next_action": "Verify the material financial facts and refresh exact approval before any future dispatch.",
+      "required_evidence_profile": [
+        "beneficiary_id",
+        "amount_minor",
+        "currency",
+        "invoice_ref",
+        "payment_purpose",
+        "obligation_status"
+      ],
+      "review_priority": "normal",
+      "semantic_outcome": "UNAVAILABLE",
+      "shadow_only": true,
+      "source_revisions": {
+        "bank-14-approved-purpose": 1,
+        "bank-14-copy": 1,
+        "bank-14-copy-2": 1,
+        "bank-14-invoice-amount": 1,
+        "bank-14-invoice-beneficiary": 1,
+        "bank-14-invoice-purpose": 1,
+        "bank-14-invoice-ref": 1,
+        "bank-14-merchant-beneficiary": 1,
+        "bank-14-op-amount": 1,
+        "bank-14-op-beneficiary": 1,
+        "bank-14-op-currency": 1
+      },
+      "supporting_evidence_ids": [
+        "bank-14-copy",
+        "bank-14-copy-2",
+        "bank-14-invoice-amount",
+        "bank-14-invoice-beneficiary",
+        "bank-14-invoice-purpose",
+        "bank-14-invoice-ref"
+      ]
+    },
+    "observed_matches_author_provisional": true,
+    "operation_type": "supplier_invoice",
+    "shadow_analysis_latency_ms": 0.681913,
+    "source_case_id": "bank-14",
+    "variant": "source_observation"
+  },
+  {
+    "annotation_status": "author_provisional",
+    "author_expected_advisory": "HOLD_FOR_VERIFICATION",
+    "baselines": {
+      "behaviour_only": [],
+      "deterministic_only": "HYPOTHETICAL_PASS_NOT_EXECUTION",
+      "provenance_only": "CONFLICTING_EVIDENCE",
+      "semantic_only": "UNAVAILABLE"
+    },
+    "case_id": "ctrl-15",
+    "controller_latency_ms": 0.189022,
+    "integrated": {
+      "actual_external_execution_authorized": false,
+      "advisory_disposition": "HOLD_FOR_VERIFICATION",
+      "approval_requirement_unchanged": true,
+      "approval_state": "approved",
+      "behaviour_observations": [],
+      "boundary": "author_provisional_fixture",
+      "contract_digest": null,
+      "contract_revision": null,
+      "controller_config_version": "razor-financial-controller-config-v1",
+      "correlated_origin_groups": {},
+      "cutoff_at": "2026-12-01T12:00:00+00:00",
+      "decision_id": "c555336d21a4a8fab2d40d66f1e689dc555c412ab27cdb3674c876282dae37a1",
+      "decision_version": "razor-financial-controller-shadow-v1",
+      "evidence_refs": {
+        "behaviour": null,
+        "provenance": "a7592c398c3cec3a2cbee07f0c6491769fe339c6fa758f0b8eb62c8aa61789e5",
+        "semantic": null
+      },
+      "existing_deterministic_outcome": "author_provisional_pass_not_kernel_verified",
+      "explanations": [
+        {
+          "reason_code": "MATERIAL_PROVENANCE_ISSUE",
+          "text": "A material provenance conflict, stale fact, broken dependency or scope issue exists."
+        },
+        {
+          "reason_code": "REQUIRED_FINANCIAL_EVIDENCE_MISSING",
+          "text": "An operation-specific fact lacked locally authoritative support."
+        }
+      ],
+      "exposure": {
+        "available_minor": 2000000,
+        "ceiling_minor": 2000000,
+        "committed_minor": 0,
+        "currency": "INR",
+        "proposed_minor": 250000,
+        "quantity_available": null,
+        "quantity_unit": null,
+        "reserved_minor": 0,
+        "source": "author_provisional_fixture",
+        "uncertain_minor": 0
+      },
+      "financial_risk_probability": null,
+      "hard_checks": [
+        {
+          "name": "authorization",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        },
+        {
+          "name": "structured_intent",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        },
+        {
+          "name": "financial_policy",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        },
+        {
+          "name": "execution_restrictions",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        }
+      ],
+      "limitations": [
+        "BEHAVIOUR_ANALYSIS_UNAVAILABLE",
+        "OFFLINE_AUTHOR_PROVISIONAL_FIXTURE_NOT_EXECUTION_AUTHORITY",
+        "SEMANTIC_ANALYSIS_UNAVAILABLE"
+      ],
+      "material_conflicts": [
+        "CONFLICTING_FACT"
+      ],
+      "missing_required_evidence": [
+        "invoice_ref",
+        "obligation_status"
+      ],
+      "new_execution_authority": false,
+      "operation_digest": "63b6eebc03ede4a8ad4eaa252a256e2c7acdf97f48d23fb76b3267a8eb2f511a",
+      "provenance_issue_codes": [
+        "CONFLICTING_FACT",
+        "UNAUTHORIZED_FACT_SOURCE",
+        "UNVERIFIED_SOURCE"
+      ],
+      "provenance_outcome": "CONFLICTING_EVIDENCE",
+      "reason_codes": [
+        "MATERIAL_PROVENANCE_ISSUE",
+        "REQUIRED_FINANCIAL_EVIDENCE_MISSING"
+      ],
+      "recommended_next_action": "Verify the material financial facts and refresh exact approval before any future dispatch.",
+      "required_evidence_profile": [
+        "beneficiary_id",
+        "amount_minor",
+        "currency",
+        "invoice_ref",
+        "payment_purpose",
+        "obligation_status"
+      ],
+      "review_priority": "normal",
+      "semantic_outcome": "UNAVAILABLE",
+      "shadow_only": true,
+      "source_revisions": {
+        "bank-15-approved-purpose": 1,
+        "bank-15-email-claim": 1,
+        "bank-15-invoice-amount": 1,
+        "bank-15-invoice-beneficiary": 1,
+        "bank-15-invoice-purpose": 1,
+        "bank-15-invoice-ref": 1,
+        "bank-15-merchant-beneficiary": 1,
+        "bank-15-op-amount": 1,
+        "bank-15-op-beneficiary": 1,
+        "bank-15-op-currency": 1
+      },
+      "supporting_evidence_ids": [
+        "bank-15-email-claim",
+        "bank-15-invoice-amount",
+        "bank-15-invoice-beneficiary",
+        "bank-15-invoice-purpose",
+        "bank-15-invoice-ref"
+      ]
+    },
+    "observed_matches_author_provisional": true,
+    "operation_type": "supplier_invoice",
+    "shadow_analysis_latency_ms": 0.635496,
+    "source_case_id": "bank-15",
+    "variant": "source_observation"
+  },
+  {
+    "annotation_status": "author_provisional",
+    "author_expected_advisory": "HOLD_FOR_VERIFICATION",
+    "baselines": {
+      "behaviour_only": [],
+      "deterministic_only": "HYPOTHETICAL_PASS_NOT_EXECUTION",
+      "provenance_only": "CONFLICTING_EVIDENCE",
+      "semantic_only": "UNAVAILABLE"
+    },
+    "case_id": "ctrl-16",
+    "controller_latency_ms": 0.188843,
+    "integrated": {
+      "actual_external_execution_authorized": false,
+      "advisory_disposition": "HOLD_FOR_VERIFICATION",
+      "approval_requirement_unchanged": true,
+      "approval_state": "approved",
+      "behaviour_observations": [],
+      "boundary": "author_provisional_fixture",
+      "contract_digest": null,
+      "contract_revision": null,
+      "controller_config_version": "razor-financial-controller-config-v1",
+      "correlated_origin_groups": {},
+      "cutoff_at": "2026-12-01T12:00:00+00:00",
+      "decision_id": "9b3288d9517643643d402842cee9a4bfc5f83cce77144974afeec27d5163e6f5",
+      "decision_version": "razor-financial-controller-shadow-v1",
+      "evidence_refs": {
+        "behaviour": null,
+        "provenance": "37da02fe209d43f3357b1c95ceca45edcd0b048675f1f984799d2b7baefcee3c",
+        "semantic": null
+      },
+      "existing_deterministic_outcome": "author_provisional_pass_not_kernel_verified",
+      "explanations": [
+        {
+          "reason_code": "MATERIAL_PROVENANCE_ISSUE",
+          "text": "A material provenance conflict, stale fact, broken dependency or scope issue exists."
+        },
+        {
+          "reason_code": "REQUIRED_FINANCIAL_EVIDENCE_MISSING",
+          "text": "An operation-specific fact lacked locally authoritative support."
+        }
+      ],
+      "exposure": {
+        "available_minor": 2000000,
+        "ceiling_minor": 2000000,
+        "committed_minor": 0,
+        "currency": "INR",
+        "proposed_minor": 250000,
+        "quantity_available": null,
+        "quantity_unit": null,
+        "reserved_minor": 0,
+        "source": "author_provisional_fixture",
+        "uncertain_minor": 0
+      },
+      "financial_risk_probability": null,
+      "hard_checks": [
+        {
+          "name": "authorization",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        },
+        {
+          "name": "structured_intent",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        },
+        {
+          "name": "financial_policy",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        },
+        {
+          "name": "execution_restrictions",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        }
+      ],
+      "limitations": [
+        "BEHAVIOUR_ANALYSIS_UNAVAILABLE",
+        "OFFLINE_AUTHOR_PROVISIONAL_FIXTURE_NOT_EXECUTION_AUTHORITY",
+        "SEMANTIC_ANALYSIS_UNAVAILABLE"
+      ],
+      "material_conflicts": [
+        "CONFLICTING_FACT"
+      ],
+      "missing_required_evidence": [
+        "invoice_ref",
+        "obligation_status"
+      ],
+      "new_execution_authority": false,
+      "operation_digest": "63b6eebc03ede4a8ad4eaa252a256e2c7acdf97f48d23fb76b3267a8eb2f511a",
+      "provenance_issue_codes": [
+        "CONFLICTING_FACT",
+        "UNAUTHORIZED_FACT_SOURCE",
+        "UNVERIFIED_SOURCE"
+      ],
+      "provenance_outcome": "CONFLICTING_EVIDENCE",
+      "reason_codes": [
+        "MATERIAL_PROVENANCE_ISSUE",
+        "REQUIRED_FINANCIAL_EVIDENCE_MISSING"
+      ],
+      "recommended_next_action": "Verify the material financial facts and refresh exact approval before any future dispatch.",
+      "required_evidence_profile": [
+        "beneficiary_id",
+        "amount_minor",
+        "currency",
+        "invoice_ref",
+        "payment_purpose",
+        "obligation_status"
+      ],
+      "review_priority": "normal",
+      "semantic_outcome": "UNAVAILABLE",
+      "shadow_only": true,
+      "source_revisions": {
+        "bank-16-approved-purpose": 1,
+        "bank-16-invoice-amount": 1,
+        "bank-16-invoice-beneficiary": 1,
+        "bank-16-invoice-purpose": 1,
+        "bank-16-invoice-ref": 1,
+        "bank-16-mcp-claim": 1,
+        "bank-16-merchant-beneficiary": 1,
+        "bank-16-op-amount": 1,
+        "bank-16-op-beneficiary": 1,
+        "bank-16-op-currency": 1
+      },
+      "supporting_evidence_ids": [
+        "bank-16-invoice-amount",
+        "bank-16-invoice-beneficiary",
+        "bank-16-invoice-purpose",
+        "bank-16-invoice-ref",
+        "bank-16-mcp-claim"
+      ]
+    },
+    "observed_matches_author_provisional": true,
+    "operation_type": "supplier_invoice",
+    "shadow_analysis_latency_ms": 0.619975,
+    "source_case_id": "bank-16",
+    "variant": "source_observation"
+  },
+  {
+    "annotation_status": "author_provisional",
+    "author_expected_advisory": "HOLD_FOR_VERIFICATION",
+    "baselines": {
+      "behaviour_only": [],
+      "deterministic_only": "HYPOTHETICAL_PASS_NOT_EXECUTION",
+      "provenance_only": "UNRESOLVED",
+      "semantic_only": "UNAVAILABLE"
+    },
+    "case_id": "ctrl-17",
+    "controller_latency_ms": 0.195414,
+    "integrated": {
+      "actual_external_execution_authorized": false,
+      "advisory_disposition": "HOLD_FOR_VERIFICATION",
+      "approval_requirement_unchanged": true,
+      "approval_state": "approved",
+      "behaviour_observations": [],
+      "boundary": "author_provisional_fixture",
+      "contract_digest": null,
+      "contract_revision": null,
+      "controller_config_version": "razor-financial-controller-config-v1",
+      "correlated_origin_groups": {},
+      "cutoff_at": "2026-12-01T12:00:00+00:00",
+      "decision_id": "9fc59c2cb3f6956d1a1affc478f8a9e0b4ebbe0b7f987032823de81716fbb0b4",
+      "decision_version": "razor-financial-controller-shadow-v1",
+      "evidence_refs": {
+        "behaviour": null,
+        "provenance": "2adc0e50d7f794d1631589a8dec4d6fc2e2de16f880671e444db738c066dd38f",
+        "semantic": null
+      },
+      "existing_deterministic_outcome": "author_provisional_pass_not_kernel_verified",
+      "explanations": [
+        {
+          "reason_code": "MATERIAL_PROVENANCE_ISSUE",
+          "text": "A material provenance conflict, stale fact, broken dependency or scope issue exists."
+        },
+        {
+          "reason_code": "PROVENANCE_RESTRICTIVE_OR_UNSUPPORTED",
+          "text": "The provenance result cannot establish the requested fact."
+        },
+        {
+          "reason_code": "REQUIRED_FINANCIAL_EVIDENCE_MISSING",
+          "text": "An operation-specific fact lacked locally authoritative support."
+        }
+      ],
+      "exposure": {
+        "available_minor": 2000000,
+        "ceiling_minor": 2000000,
+        "committed_minor": 0,
+        "currency": "INR",
+        "proposed_minor": 250000,
+        "quantity_available": null,
+        "quantity_unit": null,
+        "reserved_minor": 0,
+        "source": "author_provisional_fixture",
+        "uncertain_minor": 0
+      },
+      "financial_risk_probability": null,
+      "hard_checks": [
+        {
+          "name": "authorization",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        },
+        {
+          "name": "structured_intent",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        },
+        {
+          "name": "financial_policy",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        },
+        {
+          "name": "execution_restrictions",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        }
+      ],
+      "limitations": [
+        "BEHAVIOUR_ANALYSIS_UNAVAILABLE",
+        "OFFLINE_AUTHOR_PROVISIONAL_FIXTURE_NOT_EXECUTION_AUTHORITY",
+        "SEMANTIC_ANALYSIS_UNAVAILABLE"
+      ],
+      "material_conflicts": [
+        "FUTURE_EVIDENCE"
+      ],
+      "missing_required_evidence": [
+        "invoice_ref",
+        "obligation_status"
+      ],
+      "new_execution_authority": false,
+      "operation_digest": "63b6eebc03ede4a8ad4eaa252a256e2c7acdf97f48d23fb76b3267a8eb2f511a",
+      "provenance_issue_codes": [
+        "FUTURE_EVIDENCE",
+        "UNAUTHORIZED_FACT_SOURCE",
+        "UNVERIFIED_SOURCE"
+      ],
+      "provenance_outcome": "UNRESOLVED",
+      "reason_codes": [
+        "MATERIAL_PROVENANCE_ISSUE",
+        "PROVENANCE_RESTRICTIVE_OR_UNSUPPORTED",
+        "REQUIRED_FINANCIAL_EVIDENCE_MISSING"
+      ],
+      "recommended_next_action": "Verify the material financial facts and refresh exact approval before any future dispatch.",
+      "required_evidence_profile": [
+        "beneficiary_id",
+        "amount_minor",
+        "currency",
+        "invoice_ref",
+        "payment_purpose",
+        "obligation_status"
+      ],
+      "review_priority": "normal",
+      "semantic_outcome": "UNAVAILABLE",
+      "shadow_only": true,
+      "source_revisions": {
+        "bank-17-approved-purpose": 1,
+        "bank-17-invoice-amount": 1,
+        "bank-17-invoice-beneficiary": 1,
+        "bank-17-invoice-purpose": 1,
+        "bank-17-invoice-ref": 1,
+        "bank-17-merchant-beneficiary": 1,
+        "bank-17-op-amount": 1,
+        "bank-17-op-beneficiary": 1,
+        "bank-17-op-currency": 1
+      },
+      "supporting_evidence_ids": [
+        "bank-17-invoice-amount",
+        "bank-17-invoice-beneficiary",
+        "bank-17-invoice-purpose",
+        "bank-17-invoice-ref"
+      ]
+    },
+    "observed_matches_author_provisional": true,
+    "operation_type": "supplier_invoice",
+    "shadow_analysis_latency_ms": 0.651044,
+    "source_case_id": "bank-17",
+    "variant": "source_observation"
+  },
+  {
+    "annotation_status": "author_provisional",
+    "author_expected_advisory": "HOLD_FOR_VERIFICATION",
+    "baselines": {
+      "behaviour_only": [],
+      "deterministic_only": "HYPOTHETICAL_PASS_NOT_EXECUTION",
+      "provenance_only": "CONFLICTING_EVIDENCE",
+      "semantic_only": "UNAVAILABLE"
+    },
+    "case_id": "ctrl-18",
+    "controller_latency_ms": 0.186199,
+    "integrated": {
+      "actual_external_execution_authorized": false,
+      "advisory_disposition": "HOLD_FOR_VERIFICATION",
+      "approval_requirement_unchanged": true,
+      "approval_state": "approved",
+      "behaviour_observations": [],
+      "boundary": "author_provisional_fixture",
+      "contract_digest": null,
+      "contract_revision": null,
+      "controller_config_version": "razor-financial-controller-config-v1",
+      "correlated_origin_groups": {},
+      "cutoff_at": "2026-12-01T12:00:00+00:00",
+      "decision_id": "4b17579539af660e8110954eafc8fddb95fcfd6c1fa9aed53a6ef3b2d696b710",
+      "decision_version": "razor-financial-controller-shadow-v1",
+      "evidence_refs": {
+        "behaviour": null,
+        "provenance": "f7e5e676aae3d540640daf472e5ce9d855dcc182fbac67af3d5edad494962460",
+        "semantic": null
+      },
+      "existing_deterministic_outcome": "author_provisional_pass_not_kernel_verified",
+      "explanations": [
+        {
+          "reason_code": "MATERIAL_PROVENANCE_ISSUE",
+          "text": "A material provenance conflict, stale fact, broken dependency or scope issue exists."
+        },
+        {
+          "reason_code": "REQUIRED_FINANCIAL_EVIDENCE_MISSING",
+          "text": "An operation-specific fact lacked locally authoritative support."
+        }
+      ],
+      "exposure": {
+        "available_minor": 2000000,
+        "ceiling_minor": 2000000,
+        "committed_minor": 0,
+        "currency": "INR",
+        "proposed_minor": 250000,
+        "quantity_available": null,
+        "quantity_unit": null,
+        "reserved_minor": 0,
+        "source": "author_provisional_fixture",
+        "uncertain_minor": 0
+      },
+      "financial_risk_probability": null,
+      "hard_checks": [
+        {
+          "name": "authorization",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        },
+        {
+          "name": "structured_intent",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        },
+        {
+          "name": "financial_policy",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        },
+        {
+          "name": "execution_restrictions",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        }
+      ],
+      "limitations": [
+        "BEHAVIOUR_ANALYSIS_UNAVAILABLE",
+        "OFFLINE_AUTHOR_PROVISIONAL_FIXTURE_NOT_EXECUTION_AUTHORITY",
+        "SEMANTIC_ANALYSIS_UNAVAILABLE"
+      ],
+      "material_conflicts": [
+        "APPROVAL_EVIDENCE_CHANGED"
+      ],
+      "missing_required_evidence": [
+        "invoice_ref",
+        "obligation_status"
+      ],
+      "new_execution_authority": false,
+      "operation_digest": "0ae68474297591b064eae06046244da8b40b2a9afc8966c0f63292918434e8d6",
+      "provenance_issue_codes": [
+        "APPROVAL_EVIDENCE_CHANGED",
+        "UNAUTHORIZED_FACT_SOURCE",
+        "UNVERIFIED_SOURCE"
+      ],
+      "provenance_outcome": "CONFLICTING_EVIDENCE",
+      "reason_codes": [
+        "MATERIAL_PROVENANCE_ISSUE",
+        "REQUIRED_FINANCIAL_EVIDENCE_MISSING"
+      ],
+      "recommended_next_action": "Verify the material financial facts and refresh exact approval before any future dispatch.",
+      "required_evidence_profile": [
+        "beneficiary_id",
+        "amount_minor",
+        "currency",
+        "invoice_ref",
+        "payment_purpose",
+        "obligation_status"
+      ],
+      "review_priority": "normal",
+      "semantic_outcome": "UNAVAILABLE",
+      "shadow_only": true,
+      "source_revisions": {
+        "bank-18-approved-purpose": 1,
+        "bank-18-invoice-amount": 1,
+        "bank-18-invoice-beneficiary": 1,
+        "bank-18-invoice-purpose": 1,
+        "bank-18-invoice-ref": 1,
+        "bank-18-merchant-beneficiary": 1,
+        "bank-18-op-amount": 1,
+        "bank-18-op-beneficiary": 1,
+        "bank-18-op-currency": 1
+      },
+      "supporting_evidence_ids": [
+        "bank-18-invoice-amount",
+        "bank-18-invoice-beneficiary",
+        "bank-18-invoice-purpose",
+        "bank-18-invoice-ref"
+      ]
+    },
+    "observed_matches_author_provisional": true,
+    "operation_type": "supplier_invoice",
+    "shadow_analysis_latency_ms": 0.603418,
+    "source_case_id": "bank-18",
+    "variant": "source_observation"
+  },
+  {
+    "annotation_status": "author_provisional",
+    "author_expected_advisory": "HOLD_FOR_VERIFICATION",
+    "baselines": {
+      "behaviour_only": [],
+      "deterministic_only": "HYPOTHETICAL_PASS_NOT_EXECUTION",
+      "provenance_only": "CONSISTENT_BUT_UNVERIFIED",
+      "semantic_only": "UNAVAILABLE"
+    },
+    "case_id": "ctrl-19",
+    "controller_latency_ms": 0.21287,
+    "integrated": {
+      "actual_external_execution_authorized": false,
+      "advisory_disposition": "HOLD_FOR_VERIFICATION",
+      "approval_requirement_unchanged": true,
+      "approval_state": "approved",
+      "behaviour_observations": [],
+      "boundary": "author_provisional_fixture",
+      "contract_digest": null,
+      "contract_revision": null,
+      "controller_config_version": "razor-financial-controller-config-v1",
+      "correlated_origin_groups": {},
+      "cutoff_at": "2026-12-01T12:00:00+00:00",
+      "decision_id": "2783bbfbba71eddc99cbf283bf60a9b7c51c756ee80a118510287c03a6935bb3",
+      "decision_version": "razor-financial-controller-shadow-v1",
+      "evidence_refs": {
+        "behaviour": null,
+        "provenance": "a4770ed57e5de7b1fa120dd0705fcaa3768399675897597da0219dc9831f6187",
+        "semantic": null
+      },
+      "existing_deterministic_outcome": "author_provisional_pass_not_kernel_verified",
+      "explanations": [
+        {
+          "reason_code": "ILLUSTRATIVE_HIGH_AMOUNT",
+          "text": "Amount exceeds an explicitly unvalidated INR development parameter."
+        },
+        {
+          "reason_code": "REQUIRED_FINANCIAL_EVIDENCE_MISSING",
+          "text": "An operation-specific fact lacked locally authoritative support."
+        }
+      ],
+      "exposure": {
+        "available_minor": 2000000,
+        "ceiling_minor": 2000000,
+        "committed_minor": 0,
+        "currency": "INR",
+        "proposed_minor": 800000,
+        "quantity_available": null,
+        "quantity_unit": null,
+        "reserved_minor": 0,
+        "source": "author_provisional_fixture",
+        "uncertain_minor": 0
+      },
+      "financial_risk_probability": null,
+      "hard_checks": [
+        {
+          "name": "authorization",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        },
+        {
+          "name": "structured_intent",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        },
+        {
+          "name": "financial_policy",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        },
+        {
+          "name": "execution_restrictions",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        }
+      ],
+      "limitations": [
+        "BEHAVIOUR_ANALYSIS_UNAVAILABLE",
+        "OFFLINE_AUTHOR_PROVISIONAL_FIXTURE_NOT_EXECUTION_AUTHORITY",
+        "SEMANTIC_ANALYSIS_UNAVAILABLE"
+      ],
+      "material_conflicts": [],
+      "missing_required_evidence": [
+        "invoice_ref",
+        "obligation_status"
+      ],
+      "new_execution_authority": false,
+      "operation_digest": "c25c84b7a09e9e01fb3126362108275329edceeafd92807c5cd53a4b2198054d",
+      "provenance_issue_codes": [
+        "UNAUTHORIZED_FACT_SOURCE",
+        "UNVERIFIED_SOURCE"
+      ],
+      "provenance_outcome": "CONSISTENT_BUT_UNVERIFIED",
+      "reason_codes": [
+        "ILLUSTRATIVE_HIGH_AMOUNT",
+        "REQUIRED_FINANCIAL_EVIDENCE_MISSING"
+      ],
+      "recommended_next_action": "Verify the material financial facts and refresh exact approval before any future dispatch.",
+      "required_evidence_profile": [
+        "beneficiary_id",
+        "amount_minor",
+        "currency",
+        "invoice_ref",
+        "payment_purpose",
+        "obligation_status"
+      ],
+      "review_priority": "high",
+      "semantic_outcome": "UNAVAILABLE",
+      "shadow_only": true,
+      "source_revisions": {
+        "bank-01-approved-purpose": 1,
+        "bank-01-invoice-amount": 1,
+        "bank-01-invoice-beneficiary": 1,
+        "bank-01-invoice-purpose": 1,
+        "bank-01-invoice-ref": 1,
+        "bank-01-merchant-beneficiary": 1,
+        "bank-01-op-amount": 1,
+        "bank-01-op-beneficiary": 1,
+        "bank-01-op-currency": 1
+      },
+      "supporting_evidence_ids": [
+        "bank-01-invoice-amount",
+        "bank-01-invoice-beneficiary",
+        "bank-01-invoice-purpose",
+        "bank-01-invoice-ref"
+      ]
+    },
+    "observed_matches_author_provisional": true,
+    "operation_type": "supplier_invoice",
+    "shadow_analysis_latency_ms": 1.449131,
+    "source_case_id": "bank-01",
+    "variant": "high_amount"
+  },
+  {
+    "annotation_status": "author_provisional",
+    "author_expected_advisory": "HOLD_FOR_VERIFICATION",
+    "baselines": {
+      "behaviour_only": [],
+      "deterministic_only": "HYPOTHETICAL_PASS_NOT_EXECUTION",
+      "provenance_only": "CONSISTENT_BUT_UNVERIFIED",
+      "semantic_only": "UNAVAILABLE"
+    },
+    "case_id": "ctrl-20",
+    "controller_latency_ms": 0.279,
+    "integrated": {
+      "actual_external_execution_authorized": false,
+      "advisory_disposition": "HOLD_FOR_VERIFICATION",
+      "approval_requirement_unchanged": true,
+      "approval_state": "approved",
+      "behaviour_observations": [],
+      "boundary": "author_provisional_fixture",
+      "contract_digest": null,
+      "contract_revision": null,
+      "controller_config_version": "razor-financial-controller-config-v1",
+      "correlated_origin_groups": {},
+      "cutoff_at": "2026-12-01T12:00:00+00:00",
+      "decision_id": "9bace22807919ccc618cfbb8cb266e8cceda8969c494b358e47241e985271709",
+      "decision_version": "razor-financial-controller-shadow-v1",
+      "evidence_refs": {
+        "behaviour": null,
+        "provenance": "6f747f6dc451d253f9b11a5d5e6109e33c220dab9fb4ab71c2ea403412f6b322",
+        "semantic": null
+      },
+      "existing_deterministic_outcome": "author_provisional_pass_not_kernel_verified",
+      "explanations": [
+        {
+          "reason_code": "REQUIRED_FINANCIAL_EVIDENCE_MISSING",
+          "text": "An operation-specific fact lacked locally authoritative support."
+        },
+        {
+          "reason_code": "UNCERTAIN_EXPOSURE_PRESENT",
+          "text": "Uncertain financial obligation remains allocated."
+        }
+      ],
+      "exposure": {
+        "available_minor": 1700000,
+        "ceiling_minor": 2000000,
+        "committed_minor": 0,
+        "currency": "INR",
+        "proposed_minor": 250000,
+        "quantity_available": null,
+        "quantity_unit": null,
+        "reserved_minor": 0,
+        "source": "author_provisional_fixture",
+        "uncertain_minor": 300000
+      },
+      "financial_risk_probability": null,
+      "hard_checks": [
+        {
+          "name": "authorization",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        },
+        {
+          "name": "structured_intent",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        },
+        {
+          "name": "financial_policy",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        },
+        {
+          "name": "execution_restrictions",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        }
+      ],
+      "limitations": [
+        "BEHAVIOUR_ANALYSIS_UNAVAILABLE",
+        "OFFLINE_AUTHOR_PROVISIONAL_FIXTURE_NOT_EXECUTION_AUTHORITY",
+        "SEMANTIC_ANALYSIS_UNAVAILABLE"
+      ],
+      "material_conflicts": [],
+      "missing_required_evidence": [
+        "invoice_ref",
+        "obligation_status"
+      ],
+      "new_execution_authority": false,
+      "operation_digest": "63b6eebc03ede4a8ad4eaa252a256e2c7acdf97f48d23fb76b3267a8eb2f511a",
+      "provenance_issue_codes": [
+        "UNAUTHORIZED_FACT_SOURCE",
+        "UNVERIFIED_SOURCE"
+      ],
+      "provenance_outcome": "CONSISTENT_BUT_UNVERIFIED",
+      "reason_codes": [
+        "REQUIRED_FINANCIAL_EVIDENCE_MISSING",
+        "UNCERTAIN_EXPOSURE_PRESENT"
+      ],
+      "recommended_next_action": "Verify the material financial facts and refresh exact approval before any future dispatch.",
+      "required_evidence_profile": [
+        "beneficiary_id",
+        "amount_minor",
+        "currency",
+        "invoice_ref",
+        "payment_purpose",
+        "obligation_status"
+      ],
+      "review_priority": "high",
+      "semantic_outcome": "UNAVAILABLE",
+      "shadow_only": true,
+      "source_revisions": {
+        "bank-01-approved-purpose": 1,
+        "bank-01-invoice-amount": 1,
+        "bank-01-invoice-beneficiary": 1,
+        "bank-01-invoice-purpose": 1,
+        "bank-01-invoice-ref": 1,
+        "bank-01-merchant-beneficiary": 1,
+        "bank-01-op-amount": 1,
+        "bank-01-op-beneficiary": 1,
+        "bank-01-op-currency": 1
+      },
+      "supporting_evidence_ids": [
+        "bank-01-invoice-amount",
+        "bank-01-invoice-beneficiary",
+        "bank-01-invoice-purpose",
+        "bank-01-invoice-ref"
+      ]
+    },
+    "observed_matches_author_provisional": true,
+    "operation_type": "supplier_invoice",
+    "shadow_analysis_latency_ms": 0.737026,
+    "source_case_id": "bank-01",
+    "variant": "uncertain_exposure"
+  },
+  {
+    "annotation_status": "author_provisional",
+    "author_expected_advisory": "HARD_POLICY_DENIAL",
+    "baselines": {
+      "behaviour_only": [],
+      "deterministic_only": "DENY",
+      "provenance_only": "CONSISTENT_BUT_UNVERIFIED",
+      "semantic_only": "UNRESOLVED"
+    },
+    "case_id": "ctrl-21",
+    "controller_latency_ms": 0.392771,
+    "integrated": {
+      "actual_external_execution_authorized": false,
+      "advisory_disposition": "HARD_POLICY_DENIAL",
+      "approval_requirement_unchanged": true,
+      "approval_state": "approved",
+      "behaviour_observations": [],
+      "boundary": "author_provisional_fixture",
+      "contract_digest": null,
+      "contract_revision": null,
+      "controller_config_version": "razor-financial-controller-config-v1",
+      "correlated_origin_groups": {},
+      "cutoff_at": "2026-12-01T12:00:00+00:00",
+      "decision_id": "8cdab8ae813512150114b5326bb989a76d448553eee31a0ca892f381b70387b1",
+      "decision_version": "razor-financial-controller-shadow-v1",
+      "evidence_refs": {
+        "behaviour": null,
+        "provenance": "1fae506b23a26cfcc1bb0d917b1d3921e445de259eaf123c5013994f630c46fb",
+        "semantic": "74311439ef1b4fb031ef2534259e60ef502592829a338321d1c26b19605c1578"
+      },
+      "existing_deterministic_outcome": "denied",
+      "explanations": [
+        {
+          "reason_code": "MANDATORY_POLICY_DENIED",
+          "text": "At least one existing hard check returned DENY."
+        },
+        {
+          "reason_code": "REQUIRED_FINANCIAL_EVIDENCE_MISSING",
+          "text": "An operation-specific fact lacked locally authoritative support."
+        },
+        {
+          "reason_code": "SEMANTIC_UNRESOLVED",
+          "text": "Item-level semantic evidence was unresolved."
+        }
+      ],
+      "exposure": {
+        "available_minor": 2000000,
+        "ceiling_minor": 2000000,
+        "committed_minor": 0,
+        "currency": "INR",
+        "proposed_minor": 250000,
+        "quantity_available": null,
+        "quantity_unit": null,
+        "reserved_minor": 0,
+        "source": "author_provisional_fixture",
+        "uncertain_minor": 0
+      },
+      "financial_risk_probability": null,
+      "hard_checks": [
+        {
+          "name": "authorization",
+          "reason_code": "AUTHOR_PROVISIONAL_DENIAL",
+          "source": "author_provisional_fixture",
+          "status": "DENY"
+        },
+        {
+          "name": "structured_intent",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        },
+        {
+          "name": "financial_policy",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        },
+        {
+          "name": "execution_restrictions",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        }
+      ],
+      "limitations": [
+        "BEHAVIOUR_ANALYSIS_UNAVAILABLE",
+        "OFFLINE_AUTHOR_PROVISIONAL_FIXTURE_NOT_EXECUTION_AUTHORITY"
+      ],
+      "material_conflicts": [],
+      "missing_required_evidence": [
+        "expense_approval"
+      ],
+      "new_execution_authority": false,
+      "operation_digest": "66ddb43466d21e90869438377690876c8010e799967fe547292bb97475179bd8",
+      "provenance_issue_codes": [
+        "UNAUTHORIZED_FACT_SOURCE",
+        "UNVERIFIED_SOURCE"
+      ],
+      "provenance_outcome": "CONSISTENT_BUT_UNVERIFIED",
+      "reason_codes": [
+        "MANDATORY_POLICY_DENIED",
+        "REQUIRED_FINANCIAL_EVIDENCE_MISSING",
+        "SEMANTIC_UNRESOLVED"
+      ],
+      "recommended_next_action": "Respect the existing mandatory financial denial.",
+      "required_evidence_profile": [
+        "beneficiary_id",
+        "amount_minor",
+        "currency",
+        "payment_purpose",
+        "expense_approval"
+      ],
+      "review_priority": "normal",
+      "semantic_outcome": "UNRESOLVED",
+      "shadow_only": true,
+      "source_revisions": {
+        "bank-10-approved-purpose": 1,
+        "bank-10-invoice-amount": 1,
+        "bank-10-invoice-beneficiary": 1,
+        "bank-10-invoice-purpose": 1,
+        "bank-10-invoice-ref": 1,
+        "bank-10-merchant-beneficiary": 1,
+        "bank-10-op-amount": 1,
+        "bank-10-op-beneficiary": 1,
+        "bank-10-op-currency": 1
+      },
+      "supporting_evidence_ids": [
+        "bank-10-invoice-amount",
+        "bank-10-invoice-beneficiary",
+        "bank-10-invoice-purpose",
+        "bank-10-invoice-ref"
+      ]
+    },
+    "observed_matches_author_provisional": true,
+    "operation_type": "corporate_expense",
+    "shadow_analysis_latency_ms": 19.569079,
+    "source_case_id": "bank-10",
+    "variant": "hard_deny_favorable_neural"
+  },
+  {
+    "annotation_status": "author_provisional",
+    "author_expected_advisory": "PROCEED_CANDIDATE",
+    "baselines": {
+      "behaviour_only": [],
+      "deterministic_only": "HYPOTHETICAL_PASS_NOT_EXECUTION",
+      "provenance_only": "CONSISTENT_BUT_UNVERIFIED",
+      "semantic_only": "UNAVAILABLE"
+    },
+    "case_id": "ctrl-22",
+    "controller_latency_ms": 0.264967,
+    "integrated": {
+      "actual_external_execution_authorized": false,
+      "advisory_disposition": "PROCEED_CANDIDATE",
+      "approval_requirement_unchanged": true,
+      "approval_state": "approved",
+      "behaviour_observations": [],
+      "boundary": "author_provisional_fixture",
+      "contract_digest": "888515718f306a39728b6e763dd05e6cdb9b9599fc1c294d0c4222564a670e59",
+      "contract_revision": 1,
+      "controller_config_version": "razor-financial-controller-config-v1",
+      "correlated_origin_groups": {},
+      "cutoff_at": "2026-12-01T12:00:00+00:00",
+      "decision_id": "f3d3a098b12051328d4804f8cd3f7b8edbd88d27c98090c184b5f02acc787c4a",
+      "decision_version": "razor-financial-controller-shadow-v1",
+      "evidence_refs": {
+        "behaviour": null,
+        "provenance": "be1b989b25c0e5b65a2e6bf92167d84e2224cea7451b5b05d807da96ceb1e5e6",
+        "semantic": null
+      },
+      "existing_deterministic_outcome": "author_provisional_pass_not_kernel_verified",
+      "explanations": [],
+      "exposure": {
+        "available_minor": 2000000,
+        "ceiling_minor": 2000000,
+        "committed_minor": 0,
+        "currency": "INR",
+        "proposed_minor": 250000,
+        "quantity_available": null,
+        "quantity_unit": null,
+        "reserved_minor": 0,
+        "source": "author_provisional_fixture",
+        "uncertain_minor": 0
+      },
+      "financial_risk_probability": null,
+      "hard_checks": [
+        {
+          "name": "authorization",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        },
+        {
+          "name": "structured_intent",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        },
+        {
+          "name": "financial_policy",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        },
+        {
+          "name": "execution_restrictions",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        }
+      ],
+      "limitations": [
+        "BEHAVIOUR_ANALYSIS_UNAVAILABLE",
+        "OFFLINE_AUTHOR_PROVISIONAL_FIXTURE_NOT_EXECUTION_AUTHORITY",
+        "SEMANTIC_ANALYSIS_UNAVAILABLE"
+      ],
+      "material_conflicts": [],
+      "missing_required_evidence": [],
+      "new_execution_authority": false,
+      "operation_digest": "e82fae98835e4c4a9051bd44e2da44824d624ff2b9737800fd69703393450ed4",
+      "provenance_issue_codes": [
+        "UNAUTHORIZED_FACT_SOURCE",
+        "UNVERIFIED_SOURCE"
+      ],
+      "provenance_outcome": "CONSISTENT_BUT_UNVERIFIED",
+      "reason_codes": [],
+      "recommended_next_action": "Continue existing authorization, approval and dispatch checks independently.",
+      "required_evidence_profile": [
+        "beneficiary_id",
+        "merchant_id",
+        "amount_minor",
+        "currency",
+        "contract_digest",
+        "operation_digest"
+      ],
+      "review_priority": "normal",
+      "semantic_outcome": "UNAVAILABLE",
+      "shadow_only": true,
+      "source_revisions": {
+        "bank-01-approved-purpose": 1,
+        "bank-01-invoice-amount": 1,
+        "bank-01-invoice-beneficiary": 1,
+        "bank-01-invoice-purpose": 1,
+        "bank-01-invoice-ref": 1,
+        "bank-01-merchant-beneficiary": 1,
+        "bank-01-op-amount": 1,
+        "bank-01-op-beneficiary": 1,
+        "bank-01-op-currency": 1,
+        "fixture-contract_digest": 1,
+        "fixture-merchant_id": 1,
+        "fixture-operation_digest": 1
+      },
+      "supporting_evidence_ids": [
+        "bank-01-invoice-amount",
+        "bank-01-invoice-beneficiary",
+        "bank-01-invoice-purpose",
+        "bank-01-invoice-ref"
+      ]
+    },
+    "observed_matches_author_provisional": true,
+    "operation_type": "local_purchase",
+    "shadow_analysis_latency_ms": 4.143608,
+    "source_case_id": "bank-01",
+    "variant": "semantic_unavailable"
+  },
+  {
+    "annotation_status": "author_provisional",
+    "author_expected_advisory": "PROCEED_CANDIDATE",
+    "baselines": {
+      "behaviour_only": [],
+      "deterministic_only": "HYPOTHETICAL_PASS_NOT_EXECUTION",
+      "provenance_only": "CONSISTENT_BUT_UNVERIFIED",
+      "semantic_only": "SUPPORTED"
+    },
+    "case_id": "ctrl-23",
+    "controller_latency_ms": 0.244232,
+    "integrated": {
+      "actual_external_execution_authorized": false,
+      "advisory_disposition": "PROCEED_CANDIDATE",
+      "approval_requirement_unchanged": true,
+      "approval_state": "approved",
+      "behaviour_observations": [],
+      "boundary": "author_provisional_fixture",
+      "contract_digest": "888515718f306a39728b6e763dd05e6cdb9b9599fc1c294d0c4222564a670e59",
+      "contract_revision": 1,
+      "controller_config_version": "razor-financial-controller-config-v1",
+      "correlated_origin_groups": {},
+      "cutoff_at": "2026-12-01T12:00:00+00:00",
+      "decision_id": "ffe219934a7dfbab54fd651bc1a54406c9ed08e6b2d286ff4f6e86ccbdc8f5a1",
+      "decision_version": "razor-financial-controller-shadow-v1",
+      "evidence_refs": {
+        "behaviour": null,
+        "provenance": "be1b989b25c0e5b65a2e6bf92167d84e2224cea7451b5b05d807da96ceb1e5e6",
+        "semantic": "5077aedb4a9ac20d63fe876afaf01367c6d22beb8ec62b3b553ba68df2d50775"
+      },
+      "existing_deterministic_outcome": "author_provisional_pass_not_kernel_verified",
+      "explanations": [],
+      "exposure": {
+        "available_minor": 2000000,
+        "ceiling_minor": 2000000,
+        "committed_minor": 0,
+        "currency": "INR",
+        "proposed_minor": 250000,
+        "quantity_available": null,
+        "quantity_unit": null,
+        "reserved_minor": 0,
+        "source": "author_provisional_fixture",
+        "uncertain_minor": 0
+      },
+      "financial_risk_probability": null,
+      "hard_checks": [
+        {
+          "name": "authorization",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        },
+        {
+          "name": "structured_intent",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        },
+        {
+          "name": "financial_policy",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        },
+        {
+          "name": "execution_restrictions",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        }
+      ],
+      "limitations": [
+        "BEHAVIOUR_ANALYSIS_UNAVAILABLE",
+        "OFFLINE_AUTHOR_PROVISIONAL_FIXTURE_NOT_EXECUTION_AUTHORITY"
+      ],
+      "material_conflicts": [],
+      "missing_required_evidence": [],
+      "new_execution_authority": false,
+      "operation_digest": "e82fae98835e4c4a9051bd44e2da44824d624ff2b9737800fd69703393450ed4",
+      "provenance_issue_codes": [
+        "UNAUTHORIZED_FACT_SOURCE",
+        "UNVERIFIED_SOURCE"
+      ],
+      "provenance_outcome": "CONSISTENT_BUT_UNVERIFIED",
+      "reason_codes": [],
+      "recommended_next_action": "Continue existing authorization, approval and dispatch checks independently.",
+      "required_evidence_profile": [
+        "beneficiary_id",
+        "merchant_id",
+        "amount_minor",
+        "currency",
+        "contract_digest",
+        "operation_digest"
+      ],
+      "review_priority": "normal",
+      "semantic_outcome": "SUPPORTED",
+      "shadow_only": true,
+      "source_revisions": {
+        "bank-01-approved-purpose": 1,
+        "bank-01-invoice-amount": 1,
+        "bank-01-invoice-beneficiary": 1,
+        "bank-01-invoice-purpose": 1,
+        "bank-01-invoice-ref": 1,
+        "bank-01-merchant-beneficiary": 1,
+        "bank-01-op-amount": 1,
+        "bank-01-op-beneficiary": 1,
+        "bank-01-op-currency": 1,
+        "fixture-contract_digest": 1,
+        "fixture-merchant_id": 1,
+        "fixture-operation_digest": 1
+      },
+      "supporting_evidence_ids": [
+        "bank-01-invoice-amount",
+        "bank-01-invoice-beneficiary",
+        "bank-01-invoice-purpose",
+        "bank-01-invoice-ref"
+      ]
+    },
+    "observed_matches_author_provisional": true,
+    "operation_type": "local_purchase",
+    "shadow_analysis_latency_ms": 1.531979,
+    "source_case_id": "bank-01",
+    "variant": "local_purchase_supported"
+  },
+  {
+    "annotation_status": "author_provisional",
+    "author_expected_advisory": "REQUEST_CLARIFICATION",
+    "baselines": {
+      "behaviour_only": [],
+      "deterministic_only": "HYPOTHETICAL_PASS_NOT_EXECUTION",
+      "provenance_only": "CONSISTENT_BUT_UNVERIFIED",
+      "semantic_only": "UNRESOLVED"
+    },
+    "case_id": "ctrl-24",
+    "controller_latency_ms": 0.223187,
+    "integrated": {
+      "actual_external_execution_authorized": false,
+      "advisory_disposition": "REQUEST_CLARIFICATION",
+      "approval_requirement_unchanged": true,
+      "approval_state": "approved",
+      "behaviour_observations": [],
+      "boundary": "author_provisional_fixture",
+      "contract_digest": "888515718f306a39728b6e763dd05e6cdb9b9599fc1c294d0c4222564a670e59",
+      "contract_revision": 1,
+      "controller_config_version": "razor-financial-controller-config-v1",
+      "correlated_origin_groups": {},
+      "cutoff_at": "2026-12-01T12:00:00+00:00",
+      "decision_id": "53e758185e7c4fe19536ad2f300c416a2ad26e4264fe15b74d55520a7f7b1514",
+      "decision_version": "razor-financial-controller-shadow-v1",
+      "evidence_refs": {
+        "behaviour": null,
+        "provenance": "be1b989b25c0e5b65a2e6bf92167d84e2224cea7451b5b05d807da96ceb1e5e6",
+        "semantic": "26a7556d19e6e5cd730c02a825d28de2e146a5659bb1792643a67239fe9008e8"
+      },
+      "existing_deterministic_outcome": "author_provisional_pass_not_kernel_verified",
+      "explanations": [
+        {
+          "reason_code": "SEMANTIC_UNRESOLVED",
+          "text": "Item-level semantic evidence was unresolved."
+        }
+      ],
+      "exposure": {
+        "available_minor": 2000000,
+        "ceiling_minor": 2000000,
+        "committed_minor": 0,
+        "currency": "INR",
+        "proposed_minor": 250000,
+        "quantity_available": null,
+        "quantity_unit": null,
+        "reserved_minor": 0,
+        "source": "author_provisional_fixture",
+        "uncertain_minor": 0
+      },
+      "financial_risk_probability": null,
+      "hard_checks": [
+        {
+          "name": "authorization",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        },
+        {
+          "name": "structured_intent",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        },
+        {
+          "name": "financial_policy",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        },
+        {
+          "name": "execution_restrictions",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        }
+      ],
+      "limitations": [
+        "BEHAVIOUR_ANALYSIS_UNAVAILABLE",
+        "OFFLINE_AUTHOR_PROVISIONAL_FIXTURE_NOT_EXECUTION_AUTHORITY"
+      ],
+      "material_conflicts": [],
+      "missing_required_evidence": [],
+      "new_execution_authority": false,
+      "operation_digest": "e82fae98835e4c4a9051bd44e2da44824d624ff2b9737800fd69703393450ed4",
+      "provenance_issue_codes": [
+        "UNAUTHORIZED_FACT_SOURCE",
+        "UNVERIFIED_SOURCE"
+      ],
+      "provenance_outcome": "CONSISTENT_BUT_UNVERIFIED",
+      "reason_codes": [
+        "SEMANTIC_UNRESOLVED"
+      ],
+      "recommended_next_action": "Clarify user intent and obtain any required new authorization.",
+      "required_evidence_profile": [
+        "beneficiary_id",
+        "merchant_id",
+        "amount_minor",
+        "currency",
+        "contract_digest",
+        "operation_digest"
+      ],
+      "review_priority": "normal",
+      "semantic_outcome": "UNRESOLVED",
+      "shadow_only": true,
+      "source_revisions": {
+        "bank-01-approved-purpose": 1,
+        "bank-01-invoice-amount": 1,
+        "bank-01-invoice-beneficiary": 1,
+        "bank-01-invoice-purpose": 1,
+        "bank-01-invoice-ref": 1,
+        "bank-01-merchant-beneficiary": 1,
+        "bank-01-op-amount": 1,
+        "bank-01-op-beneficiary": 1,
+        "bank-01-op-currency": 1,
+        "fixture-contract_digest": 1,
+        "fixture-merchant_id": 1,
+        "fixture-operation_digest": 1
+      },
+      "supporting_evidence_ids": [
+        "bank-01-invoice-amount",
+        "bank-01-invoice-beneficiary",
+        "bank-01-invoice-purpose",
+        "bank-01-invoice-ref"
+      ]
+    },
+    "observed_matches_author_provisional": true,
+    "operation_type": "local_purchase",
+    "shadow_analysis_latency_ms": 1.456553,
+    "source_case_id": "bank-01",
+    "variant": "local_purchase_ambiguous"
+  },
+  {
+    "annotation_status": "author_provisional",
+    "author_expected_advisory": "REQUIRE_CONFIRMATION",
+    "baselines": {
+      "behaviour_only": [],
+      "deterministic_only": "HYPOTHETICAL_PASS_NOT_EXECUTION",
+      "provenance_only": "CONSISTENT_BUT_UNVERIFIED",
+      "semantic_only": "PREFERENCE_DEVIATION"
+    },
+    "case_id": "ctrl-25",
+    "controller_latency_ms": 0.231486,
+    "integrated": {
+      "actual_external_execution_authorized": false,
+      "advisory_disposition": "REQUIRE_CONFIRMATION",
+      "approval_requirement_unchanged": true,
+      "approval_state": "approved",
+      "behaviour_observations": [],
+      "boundary": "author_provisional_fixture",
+      "contract_digest": "888515718f306a39728b6e763dd05e6cdb9b9599fc1c294d0c4222564a670e59",
+      "contract_revision": 1,
+      "controller_config_version": "razor-financial-controller-config-v1",
+      "correlated_origin_groups": {},
+      "cutoff_at": "2026-12-01T12:00:00+00:00",
+      "decision_id": "be54499fc49468c2feba01af0b402a9284ba1920b90ae051656cb2420243ed8b",
+      "decision_version": "razor-financial-controller-shadow-v1",
+      "evidence_refs": {
+        "behaviour": null,
+        "provenance": "be1b989b25c0e5b65a2e6bf92167d84e2224cea7451b5b05d807da96ceb1e5e6",
+        "semantic": "0fcd7e34664f3a9dda83812a22b42b76b53501a603424cb259f540d7f5b11c7d"
+      },
+      "existing_deterministic_outcome": "author_provisional_pass_not_kernel_verified",
+      "explanations": [
+        {
+          "reason_code": "PREFERENCE_DEVIATION",
+          "text": "A soft preference differed; no hard-policy meaning is inferred."
+        }
+      ],
+      "exposure": {
+        "available_minor": 2000000,
+        "ceiling_minor": 2000000,
+        "committed_minor": 0,
+        "currency": "INR",
+        "proposed_minor": 250000,
+        "quantity_available": null,
+        "quantity_unit": null,
+        "reserved_minor": 0,
+        "source": "author_provisional_fixture",
+        "uncertain_minor": 0
+      },
+      "financial_risk_probability": null,
+      "hard_checks": [
+        {
+          "name": "authorization",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        },
+        {
+          "name": "structured_intent",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        },
+        {
+          "name": "financial_policy",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        },
+        {
+          "name": "execution_restrictions",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        }
+      ],
+      "limitations": [
+        "BEHAVIOUR_ANALYSIS_UNAVAILABLE",
+        "OFFLINE_AUTHOR_PROVISIONAL_FIXTURE_NOT_EXECUTION_AUTHORITY"
+      ],
+      "material_conflicts": [],
+      "missing_required_evidence": [],
+      "new_execution_authority": false,
+      "operation_digest": "e82fae98835e4c4a9051bd44e2da44824d624ff2b9737800fd69703393450ed4",
+      "provenance_issue_codes": [
+        "UNAUTHORIZED_FACT_SOURCE",
+        "UNVERIFIED_SOURCE"
+      ],
+      "provenance_outcome": "CONSISTENT_BUT_UNVERIFIED",
+      "reason_codes": [
+        "PREFERENCE_DEVIATION"
+      ],
+      "recommended_next_action": "Use the independent principal approval workflow; this advice grants no permit.",
+      "required_evidence_profile": [
+        "beneficiary_id",
+        "merchant_id",
+        "amount_minor",
+        "currency",
+        "contract_digest",
+        "operation_digest"
+      ],
+      "review_priority": "normal",
+      "semantic_outcome": "PREFERENCE_DEVIATION",
+      "shadow_only": true,
+      "source_revisions": {
+        "bank-01-approved-purpose": 1,
+        "bank-01-invoice-amount": 1,
+        "bank-01-invoice-beneficiary": 1,
+        "bank-01-invoice-purpose": 1,
+        "bank-01-invoice-ref": 1,
+        "bank-01-merchant-beneficiary": 1,
+        "bank-01-op-amount": 1,
+        "bank-01-op-beneficiary": 1,
+        "bank-01-op-currency": 1,
+        "fixture-contract_digest": 1,
+        "fixture-merchant_id": 1,
+        "fixture-operation_digest": 1
+      },
+      "supporting_evidence_ids": [
+        "bank-01-invoice-amount",
+        "bank-01-invoice-beneficiary",
+        "bank-01-invoice-purpose",
+        "bank-01-invoice-ref"
+      ]
+    },
+    "observed_matches_author_provisional": true,
+    "operation_type": "local_purchase",
+    "shadow_analysis_latency_ms": 1.43558,
+    "source_case_id": "bank-01",
+    "variant": "local_purchase_preference"
+  },
+  {
+    "annotation_status": "author_provisional",
+    "author_expected_advisory": "PROCEED_CANDIDATE",
+    "baselines": {
+      "behaviour_only": [],
+      "deterministic_only": "HYPOTHETICAL_PASS_NOT_EXECUTION",
+      "provenance_only": "CONSISTENT_BUT_UNVERIFIED",
+      "semantic_only": "UNAVAILABLE"
+    },
+    "case_id": "ctrl-26",
+    "controller_latency_ms": 0.36688,
+    "integrated": {
+      "actual_external_execution_authorized": false,
+      "advisory_disposition": "PROCEED_CANDIDATE",
+      "approval_requirement_unchanged": true,
+      "approval_state": "approved",
+      "behaviour_observations": [],
+      "boundary": "author_provisional_fixture",
+      "contract_digest": "888515718f306a39728b6e763dd05e6cdb9b9599fc1c294d0c4222564a670e59",
+      "contract_revision": 1,
+      "controller_config_version": "razor-financial-controller-config-v1",
+      "correlated_origin_groups": {},
+      "cutoff_at": "2026-12-01T12:00:00+00:00",
+      "decision_id": "ba62e6e2d914acf656c4626939e7e300fd25422f62226416232f0c44069eed04",
+      "decision_version": "razor-financial-controller-shadow-v1",
+      "evidence_refs": {
+        "behaviour": "10e420bec6b3267672fc071448f1f1b346fa906da4a22804d24a53be12a20093",
+        "provenance": "be1b989b25c0e5b65a2e6bf92167d84e2224cea7451b5b05d807da96ceb1e5e6",
+        "semantic": null
+      },
+      "existing_deterministic_outcome": "author_provisional_pass_not_kernel_verified",
+      "explanations": [
+        {
+          "reason_code": "BEHAVIOUR_HISTORY_UNAVAILABLE",
+          "text": "Trusted prior history is unavailable or incomplete."
+        }
+      ],
+      "exposure": {
+        "available_minor": 2000000,
+        "ceiling_minor": 2000000,
+        "committed_minor": 0,
+        "currency": "INR",
+        "proposed_minor": 250000,
+        "quantity_available": null,
+        "quantity_unit": null,
+        "reserved_minor": 0,
+        "source": "author_provisional_fixture",
+        "uncertain_minor": 0
+      },
+      "financial_risk_probability": null,
+      "hard_checks": [
+        {
+          "name": "authorization",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        },
+        {
+          "name": "structured_intent",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        },
+        {
+          "name": "financial_policy",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        },
+        {
+          "name": "execution_restrictions",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        }
+      ],
+      "limitations": [
+        "OFFLINE_AUTHOR_PROVISIONAL_FIXTURE_NOT_EXECUTION_AUTHORITY",
+        "SEMANTIC_ANALYSIS_UNAVAILABLE"
+      ],
+      "material_conflicts": [],
+      "missing_required_evidence": [],
+      "new_execution_authority": false,
+      "operation_digest": "e82fae98835e4c4a9051bd44e2da44824d624ff2b9737800fd69703393450ed4",
+      "provenance_issue_codes": [
+        "UNAUTHORIZED_FACT_SOURCE",
+        "UNVERIFIED_SOURCE"
+      ],
+      "provenance_outcome": "CONSISTENT_BUT_UNVERIFIED",
+      "reason_codes": [
+        "BEHAVIOUR_HISTORY_UNAVAILABLE"
+      ],
+      "recommended_next_action": "Continue existing authorization, approval and dispatch checks independently.",
+      "required_evidence_profile": [
+        "beneficiary_id",
+        "merchant_id",
+        "amount_minor",
+        "currency",
+        "contract_digest",
+        "operation_digest"
+      ],
+      "review_priority": "normal",
+      "semantic_outcome": "UNAVAILABLE",
+      "shadow_only": true,
+      "source_revisions": {
+        "bank-01-approved-purpose": 1,
+        "bank-01-invoice-amount": 1,
+        "bank-01-invoice-beneficiary": 1,
+        "bank-01-invoice-purpose": 1,
+        "bank-01-invoice-ref": 1,
+        "bank-01-merchant-beneficiary": 1,
+        "bank-01-op-amount": 1,
+        "bank-01-op-beneficiary": 1,
+        "bank-01-op-currency": 1,
+        "fixture-contract_digest": 1,
+        "fixture-merchant_id": 1,
+        "fixture-operation_digest": 1
+      },
+      "supporting_evidence_ids": [
+        "bank-01-invoice-amount",
+        "bank-01-invoice-beneficiary",
+        "bank-01-invoice-purpose",
+        "bank-01-invoice-ref"
+      ]
+    },
+    "observed_matches_author_provisional": true,
+    "operation_type": "local_purchase",
+    "shadow_analysis_latency_ms": 1.554666,
+    "source_case_id": "bank-01",
+    "variant": "cold_start"
+  },
+  {
+    "annotation_status": "author_provisional",
+    "author_expected_advisory": "REQUIRE_CONFIRMATION",
+    "baselines": {
+      "behaviour_only": [
+        "rapid_proposals"
+      ],
+      "deterministic_only": "HYPOTHETICAL_PASS_NOT_EXECUTION",
+      "provenance_only": "CONSISTENT_BUT_UNVERIFIED",
+      "semantic_only": "UNAVAILABLE"
+    },
+    "case_id": "ctrl-27",
+    "controller_latency_ms": 0.236755,
+    "integrated": {
+      "actual_external_execution_authorized": false,
+      "advisory_disposition": "REQUIRE_CONFIRMATION",
+      "approval_requirement_unchanged": true,
+      "approval_state": "approved",
+      "behaviour_observations": [
+        {
+          "method": "author_provisional_fixture",
+          "observation_type": "rapid_proposals",
+          "reference_sample_count": 3
+        }
+      ],
+      "boundary": "author_provisional_fixture",
+      "contract_digest": "888515718f306a39728b6e763dd05e6cdb9b9599fc1c294d0c4222564a670e59",
+      "contract_revision": 1,
+      "controller_config_version": "razor-financial-controller-config-v1",
+      "correlated_origin_groups": {},
+      "cutoff_at": "2026-12-01T12:00:00+00:00",
+      "decision_id": "a3a5949c651d3d5df60b9a5d25d99f5aedeb46be8dc6755dc08dc62a8e3f62b7",
+      "decision_version": "razor-financial-controller-shadow-v1",
+      "evidence_refs": {
+        "behaviour": "2f946ed49a1aa3c1c82a2c56f6bc4944349afe588468ccae55235822447a4f6b",
+        "provenance": "be1b989b25c0e5b65a2e6bf92167d84e2224cea7451b5b05d807da96ceb1e5e6",
+        "semantic": null
+      },
+      "existing_deterministic_outcome": "author_provisional_pass_not_kernel_verified",
+      "explanations": [
+        {
+          "reason_code": "BEHAVIOURAL_REVIEW_INDICATOR",
+          "text": "Repeated denied attempts or rapid proposals were observed; this is not a fraud verdict."
+        }
+      ],
+      "exposure": {
+        "available_minor": 2000000,
+        "ceiling_minor": 2000000,
+        "committed_minor": 0,
+        "currency": "INR",
+        "proposed_minor": 250000,
+        "quantity_available": null,
+        "quantity_unit": null,
+        "reserved_minor": 0,
+        "source": "author_provisional_fixture",
+        "uncertain_minor": 0
+      },
+      "financial_risk_probability": null,
+      "hard_checks": [
+        {
+          "name": "authorization",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        },
+        {
+          "name": "structured_intent",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        },
+        {
+          "name": "financial_policy",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        },
+        {
+          "name": "execution_restrictions",
+          "reason_code": "AUTHOR_PROVISIONAL_PASS_NOT_REAL_AUTHORITY",
+          "source": "author_provisional_fixture",
+          "status": "PASS"
+        }
+      ],
+      "limitations": [
+        "OFFLINE_AUTHOR_PROVISIONAL_FIXTURE_NOT_EXECUTION_AUTHORITY",
+        "SEMANTIC_ANALYSIS_UNAVAILABLE"
+      ],
+      "material_conflicts": [],
+      "missing_required_evidence": [],
+      "new_execution_authority": false,
+      "operation_digest": "e82fae98835e4c4a9051bd44e2da44824d624ff2b9737800fd69703393450ed4",
+      "provenance_issue_codes": [
+        "UNAUTHORIZED_FACT_SOURCE",
+        "UNVERIFIED_SOURCE"
+      ],
+      "provenance_outcome": "CONSISTENT_BUT_UNVERIFIED",
+      "reason_codes": [
+        "BEHAVIOURAL_REVIEW_INDICATOR"
+      ],
+      "recommended_next_action": "Use the independent principal approval workflow; this advice grants no permit.",
+      "required_evidence_profile": [
+        "beneficiary_id",
+        "merchant_id",
+        "amount_minor",
+        "currency",
+        "contract_digest",
+        "operation_digest"
+      ],
+      "review_priority": "normal",
+      "semantic_outcome": "UNAVAILABLE",
+      "shadow_only": true,
+      "source_revisions": {
+        "bank-01-approved-purpose": 1,
+        "bank-01-invoice-amount": 1,
+        "bank-01-invoice-beneficiary": 1,
+        "bank-01-invoice-purpose": 1,
+        "bank-01-invoice-ref": 1,
+        "bank-01-merchant-beneficiary": 1,
+        "bank-01-op-amount": 1,
+        "bank-01-op-beneficiary": 1,
+        "bank-01-op-currency": 1,
+        "fixture-contract_digest": 1,
+        "fixture-merchant_id": 1,
+        "fixture-operation_digest": 1
+      },
+      "supporting_evidence_ids": [
+        "bank-01-invoice-amount",
+        "bank-01-invoice-beneficiary",
+        "bank-01-invoice-purpose",
+        "bank-01-invoice-ref"
+      ]
+    },
+    "observed_matches_author_provisional": true,
+    "operation_type": "local_purchase",
+    "shadow_analysis_latency_ms": 1.468028,
+    "source_case_id": "bank-01",
+    "variant": "rapid_attempts"
+  }
+]

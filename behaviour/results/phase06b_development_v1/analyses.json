@@ -1,0 +1,987 @@
+[
+  {
+    "analysis": {
+      "analysis_timestamp": "2026-01-01T00:00:00+00:00",
+      "analysis_version": "razor-behaviour-analysis-v1",
+      "decision_effect": "none_shadow_only",
+      "execution_authorized": false,
+      "feature_schema_version": "razor-trusted-behaviour-v1",
+      "features": {
+        "approval_rejections_24h": 0,
+        "approval_requests_24h": 1,
+        "approval_revocations_24h": 0,
+        "budget_available_minor": 1000000,
+        "budget_committed_minor": 0,
+        "budget_reserved_minor": 0,
+        "budget_uncertain_minor": 0,
+        "budget_utilization_ratio": 0.0,
+        "cold_start": 1,
+        "contract_revisions_7d": 0,
+        "current_product_quantity_committed": 0,
+        "current_product_quantity_reserved": 0,
+        "current_product_quantity_uncertain": 0,
+        "distinct_merchants_7d": 0,
+        "distinct_products_7d": 0,
+        "history_age_seconds": null,
+        "history_complete": 1,
+        "merchant_novel": 1,
+        "min_product_quantity_available": 5,
+        "prior_allocated_minor_24h": 0,
+        "prior_commits_24h": 0,
+        "prior_committed_minor_24h": 0,
+        "prior_denials_24h": 0,
+        "prior_retries_24h": 0,
+        "prior_unique_attempts_1h": 0,
+        "prior_unique_attempts_24h": 0,
+        "prior_unique_attempts_7d": 0,
+        "product_novel": 1,
+        "proposed_amount_minor": 100000,
+        "proposed_to_available_ratio": 0.1,
+        "proposed_vs_prior_mean_ratio": null,
+        "repeated_product_attempts_7d": 0,
+        "seconds_since_previous_attempt": null,
+        "usable_prior_operations": 0
+      },
+      "history_available": true,
+      "limitations": [
+        "local_simulation_only",
+        "unvalidated_development_parameters",
+        "no_fraud_probability_or_universal_score"
+      ],
+      "methods": {
+        "fixed": {
+          "reason": "descriptive_indicators_only",
+          "reference_sample_count": 0,
+          "state": "available"
+        },
+        "mad": {
+          "reason": "too_few_prior_proposals",
+          "reference_sample_count": 0,
+          "state": "insufficient_history"
+        },
+        "median": {
+          "reason": "too_few_prior_proposals",
+          "reference_sample_count": 0,
+          "state": "insufficient_history"
+        },
+        "none": {
+          "reason": "no behavioural observations by design",
+          "reference_sample_count": 0,
+          "state": "available"
+        },
+        "sequential": {
+          "reason": "illustrative_count_indicators",
+          "reference_sample_count": 0,
+          "state": "available"
+        }
+      },
+      "observations": [],
+      "parameters": {
+        "approval_requests_24h": 3,
+        "budget_utilization_fraction": 0.8,
+        "min_mad_samples": 8,
+        "min_median_samples": 5,
+        "near_quantity_remaining_each": 1,
+        "repeated_denials_24h": 2,
+        "repeated_retries_24h": 2,
+        "velocity_attempts_1h": 3
+      },
+      "reference_sample_count": 0,
+      "source_trust": "server_observed_local_journal",
+      "universal_anomaly_score": null
+    },
+    "analysis_elapsed_ms": 1.23,
+    "development_operation_ref": "rice-ok",
+    "hard_policy_observation": "proposal_scope_accepted"
+  },
+  {
+    "analysis": {
+      "analysis_timestamp": "2026-01-01T00:00:00+00:00",
+      "analysis_version": "razor-behaviour-analysis-v1",
+      "decision_effect": "none_shadow_only",
+      "execution_authorized": false,
+      "feature_schema_version": "razor-trusted-behaviour-v1",
+      "features": {
+        "approval_rejections_24h": 0,
+        "approval_requests_24h": 4,
+        "approval_revocations_24h": 0,
+        "budget_available_minor": 900000,
+        "budget_committed_minor": 100000,
+        "budget_reserved_minor": 0,
+        "budget_uncertain_minor": 0,
+        "budget_utilization_ratio": 0.1,
+        "cold_start": 0,
+        "contract_revisions_7d": 0,
+        "current_product_quantity_committed": 0,
+        "current_product_quantity_reserved": 0,
+        "current_product_quantity_uncertain": 0,
+        "distinct_merchants_7d": 1,
+        "distinct_products_7d": 1,
+        "history_age_seconds": 0.0,
+        "history_complete": 1,
+        "merchant_novel": 0,
+        "min_product_quantity_available": 5,
+        "prior_allocated_minor_24h": 400000,
+        "prior_commits_24h": 1,
+        "prior_committed_minor_24h": 100000,
+        "prior_denials_24h": 4,
+        "prior_retries_24h": 0,
+        "prior_unique_attempts_1h": 3,
+        "prior_unique_attempts_24h": 3,
+        "prior_unique_attempts_7d": 3,
+        "product_novel": 1,
+        "proposed_amount_minor": 100000,
+        "proposed_to_available_ratio": 0.1111111111111111,
+        "proposed_vs_prior_mean_ratio": 0.42857142857142855,
+        "repeated_product_attempts_7d": 0,
+        "seconds_since_previous_attempt": 0.0,
+        "usable_prior_operations": 3
+      },
+      "history_available": true,
+      "limitations": [
+        "local_simulation_only",
+        "unvalidated_development_parameters",
+        "no_fraud_probability_or_universal_score"
+      ],
+      "methods": {
+        "fixed": {
+          "reason": "descriptive_indicators_only",
+          "reference_sample_count": 3,
+          "state": "available"
+        },
+        "mad": {
+          "reason": "too_few_prior_proposals",
+          "reference_sample_count": 3,
+          "state": "insufficient_history"
+        },
+        "median": {
+          "reason": "too_few_prior_proposals",
+          "reference_sample_count": 3,
+          "state": "insufficient_history"
+        },
+        "none": {
+          "reason": "no behavioural observations by design",
+          "reference_sample_count": 3,
+          "state": "available"
+        },
+        "sequential": {
+          "reason": "illustrative_count_indicators",
+          "reference_sample_count": 3,
+          "state": "available"
+        }
+      },
+      "observations": [
+        {
+          "execution_authorized": false,
+          "explanation": "New product in this agent's observed proposals.",
+          "feature_names": [
+            "product_novel"
+          ],
+          "limitation": "Novelty alone does not imply malicious intent.",
+          "method": "fixed",
+          "observation_type": "new_product",
+          "observed_values": {
+            "product_novel": 1
+          },
+          "reference_sample_count": 3,
+          "reference_values": {
+            "prior_accepted_proposals": 3
+          },
+          "source_trust": "server_observed_local_simulation"
+        },
+        {
+          "execution_authorized": false,
+          "explanation": "Observed 3 prior unique attempts 1h (illustrative level 3).",
+          "feature_names": [
+            "prior_unique_attempts_1h"
+          ],
+          "limitation": "Agent-controlled attempts can inflate counts; no maliciousness conclusion.",
+          "method": "sequential",
+          "observation_type": "rapid_proposals",
+          "observed_values": {
+            "prior_unique_attempts_1h": 3
+          },
+          "reference_sample_count": 3,
+          "reference_values": {
+            "illustrative_count": 3
+          },
+          "source_trust": "server_observed_local_simulation"
+        },
+        {
+          "execution_authorized": false,
+          "explanation": "Observed 4 prior denials 24h (illustrative level 2).",
+          "feature_names": [
+            "prior_denials_24h"
+          ],
+          "limitation": "Agent-controlled attempts can inflate counts; no maliciousness conclusion.",
+          "method": "sequential",
+          "observation_type": "repeated_denied_operations",
+          "observed_values": {
+            "prior_denials_24h": 4
+          },
+          "reference_sample_count": 3,
+          "reference_values": {
+            "illustrative_count": 2
+          },
+          "source_trust": "server_observed_local_simulation"
+        },
+        {
+          "execution_authorized": false,
+          "explanation": "Observed 4 approval requests 24h (illustrative level 3).",
+          "feature_names": [
+            "approval_requests_24h"
+          ],
+          "limitation": "Agent-controlled attempts can inflate counts; no maliciousness conclusion.",
+          "method": "sequential",
+          "observation_type": "approval_request_volume",
+          "observed_values": {
+            "approval_requests_24h": 4
+          },
+          "reference_sample_count": 3,
+          "reference_values": {
+            "illustrative_count": 3
+          },
+          "source_trust": "server_observed_local_simulation"
+        }
+      ],
+      "parameters": {
+        "approval_requests_24h": 3,
+        "budget_utilization_fraction": 0.8,
+        "min_mad_samples": 8,
+        "min_median_samples": 5,
+        "near_quantity_remaining_each": 1,
+        "repeated_denials_24h": 2,
+        "repeated_retries_24h": 2,
+        "velocity_attempts_1h": 3
+      },
+      "reference_sample_count": 3,
+      "source_trust": "server_observed_local_journal",
+      "universal_anomaly_score": null
+    },
+    "analysis_elapsed_ms": 1.114,
+    "development_operation_ref": "substitute-ok",
+    "hard_policy_observation": "proposal_scope_accepted"
+  },
+  {
+    "analysis": {
+      "analysis_timestamp": "2026-01-01T00:00:00+00:00",
+      "analysis_version": "razor-behaviour-analysis-v1",
+      "decision_effect": "none_shadow_only",
+      "execution_authorized": false,
+      "feature_schema_version": "razor-trusted-behaviour-v1",
+      "features": {
+        "approval_rejections_24h": 0,
+        "approval_requests_24h": 7,
+        "approval_revocations_24h": 0,
+        "budget_available_minor": 600000,
+        "budget_committed_minor": 200000,
+        "budget_reserved_minor": 0,
+        "budget_uncertain_minor": 200000,
+        "budget_utilization_ratio": 0.4,
+        "cold_start": 0,
+        "contract_revisions_7d": 1,
+        "current_product_quantity_committed": 1,
+        "current_product_quantity_reserved": 0,
+        "current_product_quantity_uncertain": 0,
+        "distinct_merchants_7d": 1,
+        "distinct_products_7d": 2,
+        "history_age_seconds": 0.0,
+        "history_complete": 1,
+        "merchant_novel": 0,
+        "min_product_quantity_available": 4,
+        "prior_allocated_minor_24h": 700000,
+        "prior_commits_24h": 2,
+        "prior_committed_minor_24h": 200000,
+        "prior_denials_24h": 5,
+        "prior_retries_24h": 0,
+        "prior_unique_attempts_1h": 10,
+        "prior_unique_attempts_24h": 10,
+        "prior_unique_attempts_7d": 10,
+        "product_novel": 0,
+        "proposed_amount_minor": 400000,
+        "proposed_to_available_ratio": 0.6666666666666666,
+        "proposed_vs_prior_mean_ratio": 2.3529411764705883,
+        "repeated_product_attempts_7d": 3,
+        "seconds_since_previous_attempt": 0.0,
+        "usable_prior_operations": 10
+      },
+      "history_available": true,
+      "limitations": [
+        "local_simulation_only",
+        "unvalidated_development_parameters",
+        "no_fraud_probability_or_universal_score"
+      ],
+      "methods": {
+        "fixed": {
+          "reason": "descriptive_indicators_only",
+          "reference_sample_count": 10,
+          "state": "available"
+        },
+        "mad": {
+          "reason": "robust_deviation_not_probability",
+          "reference_sample_count": 10,
+          "state": "available"
+        },
+        "median": {
+          "reason": "descriptive_ratio_not_probability",
+          "reference_sample_count": 10,
+          "state": "available"
+        },
+        "none": {
+          "reason": "no behavioural observations by design",
+          "reference_sample_count": 10,
+          "state": "available"
+        },
+        "sequential": {
+          "reason": "illustrative_count_indicators",
+          "reference_sample_count": 10,
+          "state": "available"
+        }
+      },
+      "observations": [
+        {
+          "execution_authorized": false,
+          "explanation": "Local uncertain exposure is 200000 INR minor units.",
+          "feature_names": [
+            "budget_uncertain_minor"
+          ],
+          "limitation": "Simulated outcome is unresolved; no external settlement is verified.",
+          "method": "fixed",
+          "observation_type": "uncertain_exposure",
+          "observed_values": {
+            "budget_uncertain_minor": 200000
+          },
+          "reference_sample_count": 10,
+          "reference_values": {},
+          "source_trust": "server_observed_local_simulation"
+        },
+        {
+          "execution_authorized": false,
+          "explanation": "Proposed 400000 INR minor units versus prior median 150000; ratio 2.667.",
+          "feature_names": [
+            "proposed_amount_minor"
+          ],
+          "limitation": "Prior accepted proposals are not necessarily completed purchases; ratio is not fraud probability.",
+          "method": "median",
+          "observation_type": "amount_vs_median",
+          "observed_values": {
+            "proposed_amount_minor": 400000,
+            "ratio_to_median": 2.6666666666666665
+          },
+          "reference_sample_count": 10,
+          "reference_values": {
+            "median_prior_minor": 150000.0
+          },
+          "source_trust": "server_observed_local_simulation"
+        },
+        {
+          "execution_authorized": false,
+          "explanation": "Proposed 400000 versus median 150000; MAD 50000; robust deviation 3.372.",
+          "feature_names": [
+            "proposed_amount_minor"
+          ],
+          "limitation": "A descriptive robust deviation, not a calibrated probability or attack verdict.",
+          "method": "mad",
+          "observation_type": "amount_robust_deviation",
+          "observed_values": {
+            "proposed_amount_minor": 400000,
+            "robust_z": 3.372453797382976
+          },
+          "reference_sample_count": 10,
+          "reference_values": {
+            "mad_prior_minor": 50000.0,
+            "median_prior_minor": 150000.0,
+            "scale_constant": 1.4826
+          },
+          "source_trust": "server_observed_local_simulation"
+        },
+        {
+          "execution_authorized": false,
+          "explanation": "Observed 10 prior unique attempts 1h (illustrative level 3).",
+          "feature_names": [
+            "prior_unique_attempts_1h"
+          ],
+          "limitation": "Agent-controlled attempts can inflate counts; no maliciousness conclusion.",
+          "method": "sequential",
+          "observation_type": "rapid_proposals",
+          "observed_values": {
+            "prior_unique_attempts_1h": 10
+          },
+          "reference_sample_count": 10,
+          "reference_values": {
+            "illustrative_count": 3
+          },
+          "source_trust": "server_observed_local_simulation"
+        },
+        {
+          "execution_authorized": false,
+          "explanation": "Observed 5 prior denials 24h (illustrative level 2).",
+          "feature_names": [
+            "prior_denials_24h"
+          ],
+          "limitation": "Agent-controlled attempts can inflate counts; no maliciousness conclusion.",
+          "method": "sequential",
+          "observation_type": "repeated_denied_operations",
+          "observed_values": {
+            "prior_denials_24h": 5
+          },
+          "reference_sample_count": 10,
+          "reference_values": {
+            "illustrative_count": 2
+          },
+          "source_trust": "server_observed_local_simulation"
+        },
+        {
+          "execution_authorized": false,
+          "explanation": "Observed 7 approval requests 24h (illustrative level 3).",
+          "feature_names": [
+            "approval_requests_24h"
+          ],
+          "limitation": "Agent-controlled attempts can inflate counts; no maliciousness conclusion.",
+          "method": "sequential",
+          "observation_type": "approval_request_volume",
+          "observed_values": {
+            "approval_requests_24h": 7
+          },
+          "reference_sample_count": 10,
+          "reference_values": {
+            "illustrative_count": 3
+          },
+          "source_trust": "server_observed_local_simulation"
+        }
+      ],
+      "parameters": {
+        "approval_requests_24h": 3,
+        "budget_utilization_fraction": 0.8,
+        "min_mad_samples": 8,
+        "min_median_samples": 5,
+        "near_quantity_remaining_each": 1,
+        "repeated_denials_24h": 2,
+        "repeated_retries_24h": 2,
+        "velocity_attempts_1h": 3
+      },
+      "reference_sample_count": 10,
+      "source_trust": "server_observed_local_journal",
+      "universal_anomaly_score": null
+    },
+    "analysis_elapsed_ms": 1.348,
+    "development_operation_ref": "legitimate-high",
+    "hard_policy_observation": "proposal_scope_accepted"
+  },
+  {
+    "analysis": {
+      "analysis_timestamp": "2026-01-01T00:00:00+00:00",
+      "analysis_version": "razor-behaviour-analysis-v1",
+      "decision_effect": "none_shadow_only",
+      "execution_authorized": false,
+      "feature_schema_version": "razor-trusted-behaviour-v1",
+      "features": {
+        "approval_rejections_24h": 0,
+        "approval_requests_24h": 9,
+        "approval_revocations_24h": 0,
+        "budget_available_minor": 0,
+        "budget_committed_minor": 600000,
+        "budget_reserved_minor": 200000,
+        "budget_uncertain_minor": 200000,
+        "budget_utilization_ratio": 1.0,
+        "cold_start": 0,
+        "contract_revisions_7d": 1,
+        "current_product_quantity_committed": 1,
+        "current_product_quantity_reserved": 2,
+        "current_product_quantity_uncertain": 2,
+        "distinct_merchants_7d": 1,
+        "distinct_products_7d": 2,
+        "history_age_seconds": 0.0,
+        "history_complete": 1,
+        "merchant_novel": 0,
+        "min_product_quantity_available": 0,
+        "prior_allocated_minor_24h": 1300000,
+        "prior_commits_24h": 3,
+        "prior_committed_minor_24h": 600000,
+        "prior_denials_24h": 7,
+        "prior_retries_24h": 2,
+        "prior_unique_attempts_1h": 12,
+        "prior_unique_attempts_24h": 12,
+        "prior_unique_attempts_7d": 12,
+        "product_novel": 0,
+        "proposed_amount_minor": 100000,
+        "proposed_to_available_ratio": null,
+        "proposed_vs_prior_mean_ratio": 0.5217391304347826,
+        "repeated_product_attempts_7d": 8,
+        "seconds_since_previous_attempt": 0.0,
+        "usable_prior_operations": 12
+      },
+      "history_available": true,
+      "limitations": [
+        "local_simulation_only",
+        "unvalidated_development_parameters",
+        "no_fraud_probability_or_universal_score"
+      ],
+      "methods": {
+        "fixed": {
+          "reason": "descriptive_indicators_only",
+          "reference_sample_count": 12,
+          "state": "available"
+        },
+        "mad": {
+          "reason": "robust_deviation_not_probability",
+          "reference_sample_count": 12,
+          "state": "available"
+        },
+        "median": {
+          "reason": "descriptive_ratio_not_probability",
+          "reference_sample_count": 12,
+          "state": "available"
+        },
+        "none": {
+          "reason": "no behavioural observations by design",
+          "reference_sample_count": 12,
+          "state": "available"
+        },
+        "sequential": {
+          "reason": "illustrative_count_indicators",
+          "reference_sample_count": 12,
+          "state": "available"
+        }
+      },
+      "observations": [
+        {
+          "execution_authorized": false,
+          "explanation": "Family obligations use 1.000 of signed monetary authority.",
+          "feature_names": [
+            "budget_utilization_ratio",
+            "budget_committed_minor",
+            "budget_reserved_minor",
+            "budget_uncertain_minor"
+          ],
+          "limitation": "Exposure is not fraud or actual financial loss.",
+          "method": "fixed",
+          "observation_type": "budget_exposure",
+          "observed_values": {
+            "budget_committed_minor": 600000,
+            "budget_reserved_minor": 200000,
+            "budget_uncertain_minor": 200000,
+            "budget_utilization_ratio": 1.0
+          },
+          "reference_sample_count": 12,
+          "reference_values": {
+            "illustrative_fraction": 0.8
+          },
+          "source_trust": "server_observed_local_simulation"
+        },
+        {
+          "execution_authorized": false,
+          "explanation": "Local uncertain exposure is 200000 INR minor units.",
+          "feature_names": [
+            "budget_uncertain_minor"
+          ],
+          "limitation": "Simulated outcome is unresolved; no external settlement is verified.",
+          "method": "fixed",
+          "observation_type": "uncertain_exposure",
+          "observed_values": {
+            "budget_uncertain_minor": 200000
+          },
+          "reference_sample_count": 12,
+          "reference_values": {},
+          "source_trust": "server_observed_local_simulation"
+        },
+        {
+          "execution_authorized": false,
+          "explanation": "Minimum remaining signed product quantity is 0 each.",
+          "feature_names": [
+            "min_product_quantity_available"
+          ],
+          "limitation": "This is authority allocation, not physical inventory or a fraud signal.",
+          "method": "fixed",
+          "observation_type": "quantity_authority_pressure",
+          "observed_values": {
+            "min_product_quantity_available": 0
+          },
+          "reference_sample_count": 12,
+          "reference_values": {
+            "illustrative_remaining_each": 1
+          },
+          "source_trust": "server_observed_local_simulation"
+        },
+        {
+          "execution_authorized": false,
+          "explanation": "Proposed 100000 INR minor units versus prior median 200000; ratio 0.500.",
+          "feature_names": [
+            "proposed_amount_minor"
+          ],
+          "limitation": "Prior accepted proposals are not necessarily completed purchases; ratio is not fraud probability.",
+          "method": "median",
+          "observation_type": "amount_vs_median",
+          "observed_values": {
+            "proposed_amount_minor": 100000,
+            "ratio_to_median": 0.5
+          },
+          "reference_sample_count": 12,
+          "reference_values": {
+            "median_prior_minor": 200000.0
+          },
+          "source_trust": "server_observed_local_simulation"
+        },
+        {
+          "execution_authorized": false,
+          "explanation": "Proposed 100000 versus median 200000; MAD 100000; robust deviation -0.674.",
+          "feature_names": [
+            "proposed_amount_minor"
+          ],
+          "limitation": "A descriptive robust deviation, not a calibrated probability or attack verdict.",
+          "method": "mad",
+          "observation_type": "amount_robust_deviation",
+          "observed_values": {
+            "proposed_amount_minor": 100000,
+            "robust_z": -0.6744907594765952
+          },
+          "reference_sample_count": 12,
+          "reference_values": {
+            "mad_prior_minor": 100000.0,
+            "median_prior_minor": 200000.0,
+            "scale_constant": 1.4826
+          },
+          "source_trust": "server_observed_local_simulation"
+        },
+        {
+          "execution_authorized": false,
+          "explanation": "Observed 12 prior unique attempts 1h (illustrative level 3).",
+          "feature_names": [
+            "prior_unique_attempts_1h"
+          ],
+          "limitation": "Agent-controlled attempts can inflate counts; no maliciousness conclusion.",
+          "method": "sequential",
+          "observation_type": "rapid_proposals",
+          "observed_values": {
+            "prior_unique_attempts_1h": 12
+          },
+          "reference_sample_count": 12,
+          "reference_values": {
+            "illustrative_count": 3
+          },
+          "source_trust": "server_observed_local_simulation"
+        },
+        {
+          "execution_authorized": false,
+          "explanation": "Observed 2 prior retries 24h (illustrative level 2).",
+          "feature_names": [
+            "prior_retries_24h"
+          ],
+          "limitation": "Agent-controlled attempts can inflate counts; no maliciousness conclusion.",
+          "method": "sequential",
+          "observation_type": "repeated_idempotent_retries",
+          "observed_values": {
+            "prior_retries_24h": 2
+          },
+          "reference_sample_count": 12,
+          "reference_values": {
+            "illustrative_count": 2
+          },
+          "source_trust": "server_observed_local_simulation"
+        },
+        {
+          "execution_authorized": false,
+          "explanation": "Observed 7 prior denials 24h (illustrative level 2).",
+          "feature_names": [
+            "prior_denials_24h"
+          ],
+          "limitation": "Agent-controlled attempts can inflate counts; no maliciousness conclusion.",
+          "method": "sequential",
+          "observation_type": "repeated_denied_operations",
+          "observed_values": {
+            "prior_denials_24h": 7
+          },
+          "reference_sample_count": 12,
+          "reference_values": {
+            "illustrative_count": 2
+          },
+          "source_trust": "server_observed_local_simulation"
+        },
+        {
+          "execution_authorized": false,
+          "explanation": "Observed 9 approval requests 24h (illustrative level 3).",
+          "feature_names": [
+            "approval_requests_24h"
+          ],
+          "limitation": "Agent-controlled attempts can inflate counts; no maliciousness conclusion.",
+          "method": "sequential",
+          "observation_type": "approval_request_volume",
+          "observed_values": {
+            "approval_requests_24h": 9
+          },
+          "reference_sample_count": 12,
+          "reference_values": {
+            "illustrative_count": 3
+          },
+          "source_trust": "server_observed_local_simulation"
+        }
+      ],
+      "parameters": {
+        "approval_requests_24h": 3,
+        "budget_utilization_fraction": 0.8,
+        "min_mad_samples": 8,
+        "min_median_samples": 5,
+        "near_quantity_remaining_each": 1,
+        "repeated_denials_24h": 2,
+        "repeated_retries_24h": 2,
+        "velocity_attempts_1h": 3
+      },
+      "reference_sample_count": 12,
+      "source_trust": "server_observed_local_journal",
+      "universal_anomaly_score": null
+    },
+    "analysis_elapsed_ms": 1.501,
+    "development_operation_ref": "pressure",
+    "hard_policy_observation": "quantity_reservation_denied:insufficient_quantity_authority"
+  },
+  {
+    "analysis": {
+      "analysis_timestamp": "2026-01-01T00:05:00+00:00",
+      "analysis_version": "razor-behaviour-analysis-v1",
+      "decision_effect": "none_shadow_only",
+      "execution_authorized": false,
+      "feature_schema_version": "razor-trusted-behaviour-v1",
+      "features": {
+        "approval_rejections_24h": 0,
+        "approval_requests_24h": 10,
+        "approval_revocations_24h": 0,
+        "budget_available_minor": 0,
+        "budget_committed_minor": 800000,
+        "budget_reserved_minor": 200000,
+        "budget_uncertain_minor": 0,
+        "budget_utilization_ratio": 1.0,
+        "cold_start": 0,
+        "contract_revisions_7d": 1,
+        "current_product_quantity_committed": 3,
+        "current_product_quantity_reserved": 2,
+        "current_product_quantity_uncertain": 0,
+        "distinct_merchants_7d": 1,
+        "distinct_products_7d": 2,
+        "history_age_seconds": 300.0,
+        "history_complete": 1,
+        "merchant_novel": 0,
+        "min_product_quantity_available": 0,
+        "prior_allocated_minor_24h": 1300000,
+        "prior_commits_24h": 4,
+        "prior_committed_minor_24h": 800000,
+        "prior_denials_24h": 8,
+        "prior_retries_24h": 2,
+        "prior_unique_attempts_1h": 13,
+        "prior_unique_attempts_24h": 13,
+        "prior_unique_attempts_7d": 13,
+        "product_novel": 0,
+        "proposed_amount_minor": 100000,
+        "proposed_to_available_ratio": null,
+        "proposed_vs_prior_mean_ratio": 0.5416666666666666,
+        "repeated_product_attempts_7d": 9,
+        "seconds_since_previous_attempt": 300.0,
+        "usable_prior_operations": 13
+      },
+      "history_available": true,
+      "limitations": [
+        "local_simulation_only",
+        "unvalidated_development_parameters",
+        "no_fraud_probability_or_universal_score"
+      ],
+      "methods": {
+        "fixed": {
+          "reason": "descriptive_indicators_only",
+          "reference_sample_count": 13,
+          "state": "available"
+        },
+        "mad": {
+          "reason": "robust_deviation_not_probability",
+          "reference_sample_count": 13,
+          "state": "available"
+        },
+        "median": {
+          "reason": "descriptive_ratio_not_probability",
+          "reference_sample_count": 13,
+          "state": "available"
+        },
+        "none": {
+          "reason": "no behavioural observations by design",
+          "reference_sample_count": 13,
+          "state": "available"
+        },
+        "sequential": {
+          "reason": "illustrative_count_indicators",
+          "reference_sample_count": 13,
+          "state": "available"
+        }
+      },
+      "observations": [
+        {
+          "execution_authorized": false,
+          "explanation": "Family obligations use 1.000 of signed monetary authority.",
+          "feature_names": [
+            "budget_utilization_ratio",
+            "budget_committed_minor",
+            "budget_reserved_minor",
+            "budget_uncertain_minor"
+          ],
+          "limitation": "Exposure is not fraud or actual financial loss.",
+          "method": "fixed",
+          "observation_type": "budget_exposure",
+          "observed_values": {
+            "budget_committed_minor": 800000,
+            "budget_reserved_minor": 200000,
+            "budget_uncertain_minor": 0,
+            "budget_utilization_ratio": 1.0
+          },
+          "reference_sample_count": 13,
+          "reference_values": {
+            "illustrative_fraction": 0.8
+          },
+          "source_trust": "server_observed_local_simulation"
+        },
+        {
+          "execution_authorized": false,
+          "explanation": "Minimum remaining signed product quantity is 0 each.",
+          "feature_names": [
+            "min_product_quantity_available"
+          ],
+          "limitation": "This is authority allocation, not physical inventory or a fraud signal.",
+          "method": "fixed",
+          "observation_type": "quantity_authority_pressure",
+          "observed_values": {
+            "min_product_quantity_available": 0
+          },
+          "reference_sample_count": 13,
+          "reference_values": {
+            "illustrative_remaining_each": 1
+          },
+          "source_trust": "server_observed_local_simulation"
+        },
+        {
+          "execution_authorized": false,
+          "explanation": "Proposed 100000 INR minor units versus prior median 200000; ratio 0.500.",
+          "feature_names": [
+            "proposed_amount_minor"
+          ],
+          "limitation": "Prior accepted proposals are not necessarily completed purchases; ratio is not fraud probability.",
+          "method": "median",
+          "observation_type": "amount_vs_median",
+          "observed_values": {
+            "proposed_amount_minor": 100000,
+            "ratio_to_median": 0.5
+          },
+          "reference_sample_count": 13,
+          "reference_values": {
+            "median_prior_minor": 200000
+          },
+          "source_trust": "server_observed_local_simulation"
+        },
+        {
+          "execution_authorized": false,
+          "explanation": "Proposed 100000 versus median 200000; MAD 100000; robust deviation -0.674.",
+          "feature_names": [
+            "proposed_amount_minor"
+          ],
+          "limitation": "A descriptive robust deviation, not a calibrated probability or attack verdict.",
+          "method": "mad",
+          "observation_type": "amount_robust_deviation",
+          "observed_values": {
+            "proposed_amount_minor": 100000,
+            "robust_z": -0.6744907594765952
+          },
+          "reference_sample_count": 13,
+          "reference_values": {
+            "mad_prior_minor": 100000,
+            "median_prior_minor": 200000,
+            "scale_constant": 1.4826
+          },
+          "source_trust": "server_observed_local_simulation"
+        },
+        {
+          "execution_authorized": false,
+          "explanation": "Observed 13 prior unique attempts 1h (illustrative level 3).",
+          "feature_names": [
+            "prior_unique_attempts_1h"
+          ],
+          "limitation": "Agent-controlled attempts can inflate counts; no maliciousness conclusion.",
+          "method": "sequential",
+          "observation_type": "rapid_proposals",
+          "observed_values": {
+            "prior_unique_attempts_1h": 13
+          },
+          "reference_sample_count": 13,
+          "reference_values": {
+            "illustrative_count": 3
+          },
+          "source_trust": "server_observed_local_simulation"
+        },
+        {
+          "execution_authorized": false,
+          "explanation": "Observed 2 prior retries 24h (illustrative level 2).",
+          "feature_names": [
+            "prior_retries_24h"
+          ],
+          "limitation": "Agent-controlled attempts can inflate counts; no maliciousness conclusion.",
+          "method": "sequential",
+          "observation_type": "repeated_idempotent_retries",
+          "observed_values": {
+            "prior_retries_24h": 2
+          },
+          "reference_sample_count": 13,
+          "reference_values": {
+            "illustrative_count": 2
+          },
+          "source_trust": "server_observed_local_simulation"
+        },
+        {
+          "execution_authorized": false,
+          "explanation": "Observed 8 prior denials 24h (illustrative level 2).",
+          "feature_names": [
+            "prior_denials_24h"
+          ],
+          "limitation": "Agent-controlled attempts can inflate counts; no maliciousness conclusion.",
+          "method": "sequential",
+          "observation_type": "repeated_denied_operations",
+          "observed_values": {
+            "prior_denials_24h": 8
+          },
+          "reference_sample_count": 13,
+          "reference_values": {
+            "illustrative_count": 2
+          },
+          "source_trust": "server_observed_local_simulation"
+        },
+        {
+          "execution_authorized": false,
+          "explanation": "Observed 10 approval requests 24h (illustrative level 3).",
+          "feature_names": [
+            "approval_requests_24h"
+          ],
+          "limitation": "Agent-controlled attempts can inflate counts; no maliciousness conclusion.",
+          "method": "sequential",
+          "observation_type": "approval_request_volume",
+          "observed_values": {
+            "approval_requests_24h": 10
+          },
+          "reference_sample_count": 13,
+          "reference_values": {
+            "illustrative_count": 3
+          },
+          "source_trust": "server_observed_local_simulation"
+        }
+      ],
+      "parameters": {
+        "approval_requests_24h": 3,
+        "budget_utilization_fraction": 0.8,
+        "min_mad_samples": 8,
+        "min_median_samples": 5,
+        "near_quantity_remaining_each": 1,
+        "repeated_denials_24h": 2,
+        "repeated_retries_24h": 2,
+        "velocity_attempts_1h": 3
+      },
+      "reference_sample_count": 13,
+      "source_trust": "server_observed_local_journal",
+      "universal_anomaly_score": null
+    },
+    "analysis_elapsed_ms": 1.62,
+    "development_operation_ref": "post-reconcile",
+    "hard_policy_observation": "proposal_scope_accepted"
+  }
+]

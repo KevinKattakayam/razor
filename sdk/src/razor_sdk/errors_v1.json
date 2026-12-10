@@ -1,0 +1,63 @@
+{
+  "schema_version": "razor-sdk-errors-v1",
+  "errors": {
+    "RazorError": {
+      "meaning": "RazorError",
+      "raw_server_text_exposed": false
+    },
+    "AuthenticationError": {
+      "meaning": "AuthenticationError",
+      "raw_server_text_exposed": false
+    },
+    "PermissionDenied": {
+      "meaning": "PermissionDenied",
+      "raw_server_text_exposed": false
+    },
+    "InvalidRequest": {
+      "meaning": "InvalidRequest",
+      "raw_server_text_exposed": false
+    },
+    "PolicyDenied": {
+      "meaning": "PolicyDenied",
+      "raw_server_text_exposed": false
+    },
+    "ApprovalRequired": {
+      "meaning": "ApprovalRequired",
+      "raw_server_text_exposed": false
+    },
+    "StaleEvidence": {
+      "meaning": "StaleEvidence",
+      "raw_server_text_exposed": false
+    },
+    "IdempotencyConflict": {
+      "meaning": "IdempotencyConflict",
+      "raw_server_text_exposed": false
+    },
+    "TransportUncertain": {
+      "meaning": "TransportUncertain",
+      "raw_server_text_exposed": false
+    },
+    "MalformedResponse": {
+      "meaning": "MalformedResponse",
+      "raw_server_text_exposed": false
+    },
+    "ServiceUnavailable": {
+      "meaning": "ServiceUnavailable",
+      "raw_server_text_exposed": false
+    },
+    "RateLimited": {
+      "meaning": "RateLimited",
+      "raw_server_text_exposed": false
+    },
+    "UnsupportedOperation": {
+      "meaning": "UnsupportedOperation",
+      "raw_server_text_exposed": false
+    }
+  },
+  "semantics": {
+    "transport_timeout": "A write may have occurred. Inspect the same operation; never create a replacement identity.",
+    "http_success": "Not proof of settlement.",
+    "advisory": "Not approval.",
+    "409": "Refetch and review; do not regenerate keys or mutate a newer case blindly."
+  }
+}

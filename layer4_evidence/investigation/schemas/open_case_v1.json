@@ -1,0 +1,77 @@
+{
+  "$defs": {
+    "CaseKind": {
+      "enum": [
+        "SUPPLIER_PAYOUT",
+        "CUSTOMER_PAYMENT_DISPUTE",
+        "MANDATE",
+        "AI_AGENT_SECURITY"
+      ],
+      "title": "CaseKind",
+      "type": "string"
+    },
+    "Category": {
+      "enum": [
+        "UNAUTHORIZED_OPERATION",
+        "INVALID_AUTHORITY",
+        "CUMULATIVE_OVERSPEND",
+        "BENEFICIARY_SUBSTITUTION",
+        "INVOICE_MANIPULATION",
+        "DUPLICATE_INVOICE",
+        "INTENT_INCONSISTENCY",
+        "BEHAVIOURAL_OBSERVATION",
+        "UNTRUSTED_SOURCE",
+        "STALE_EVIDENCE",
+        "APPROVAL_PERMIT_MISMATCH",
+        "UNCERTAIN_OUTCOME",
+        "PAYMENT_FAILURE",
+        "PROVIDER_REVERSAL",
+        "WEBHOOK_INTEGRITY",
+        "RECONCILIATION_CONFLICT",
+        "REPLAY",
+        "SUSPECTED_PROMPT_MANIPULATION",
+        "RESERVATION_RECOVERY",
+        "INSUFFICIENT_EVIDENCE"
+      ],
+      "title": "Category",
+      "type": "string"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "case_kind": {
+      "$ref": "#/$defs/CaseKind"
+    },
+    "category": {
+      "$ref": "#/$defs/Category"
+    },
+    "operation_id": {
+      "maxLength": 128,
+      "minLength": 1,
+      "title": "Operation Id",
+      "type": "string"
+    },
+    "request_key": {
+      "maxLength": 128,
+      "minLength": 1,
+      "pattern": "^[A-Za-z0-9_-]+$",
+      "title": "Request Key",
+      "type": "string"
+    },
+    "reason": {
+      "maxLength": 2000,
+      "minLength": 1,
+      "title": "Reason",
+      "type": "string"
+    }
+  },
+  "required": [
+    "case_kind",
+    "category",
+    "operation_id",
+    "request_key",
+    "reason"
+  ],
+  "title": "OpenCaseRequest",
+  "type": "object"
+}

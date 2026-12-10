@@ -1,0 +1,37 @@
+{
+  "browser_workflow": "agent -> principal contract approval -> agent invoice proposal -> principal transaction approval -> agent reserve and execute",
+  "counts": {
+    "committed": 1,
+    "successful_local_effects": 1
+  },
+  "external_provider_requests": 0,
+  "browser_errors": 0,
+  "external_font_load_failures": 0,
+  "browser_error_types": [],
+  "http_requests": 99,
+  "legacy_a6_console_visible": true,
+  "expected_duplicate_denial": {
+    "path": "/v1/local/invoice-payments",
+    "status": 403,
+    "reason": "invoice_already_allocated_or_settled"
+  },
+  "failed_application_http": [],
+  "viewport_body_overflow": {
+    "1366": false,
+    "1920": false,
+    "768": false,
+    "390": false
+  },
+  "screenshots": [
+    "investigation-1366x768.png",
+    "principal-approval-1366x768.png",
+    "operations-768x1024.png",
+    "operations-390x844.png",
+    "evidence-package-1366x768.png",
+    "operations-1920x1080.png",
+    "duplicate-denied-1366x768.png",
+    "operations-1366x768.png",
+    "contract-approval-1366x768.png",
+    "legacy-a6-1366x768.png"
+  ]
+}

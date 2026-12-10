@@ -1,0 +1,476 @@
+{
+  "$defs": {
+    "EvidenceEnvelope": {
+      "additionalProperties": false,
+      "properties": {
+        "agent_id": {
+          "maxLength": 128,
+          "minLength": 1,
+          "title": "Agent Id",
+          "type": "string"
+        },
+        "contract_digest": {
+          "anyOf": [
+            {
+              "pattern": "^[0-9a-f]{64}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Contract Digest"
+        },
+        "contract_revision": {
+          "anyOf": [
+            {
+              "minimum": 1,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Contract Revision"
+        },
+        "cutoff_at": {
+          "format": "date-time",
+          "title": "Cutoff At",
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "provenance",
+            "semantic",
+            "behaviour"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "operation_digest": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Operation Digest",
+          "type": "string"
+        },
+        "payload": {
+          "additionalProperties": true,
+          "title": "Payload",
+          "type": "object"
+        },
+        "payload_digest": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Payload Digest",
+          "type": "string"
+        },
+        "principal_id": {
+          "maxLength": 128,
+          "minLength": 1,
+          "title": "Principal Id",
+          "type": "string"
+        },
+        "source_version": {
+          "maxLength": 100,
+          "minLength": 1,
+          "title": "Source Version",
+          "type": "string"
+        },
+        "tenant_id": {
+          "maxLength": 128,
+          "minLength": 1,
+          "title": "Tenant Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "kind",
+        "tenant_id",
+        "principal_id",
+        "agent_id",
+        "operation_digest",
+        "cutoff_at",
+        "source_version",
+        "payload_digest",
+        "payload"
+      ],
+      "title": "EvidenceEnvelope",
+      "type": "object"
+    },
+    "Exposure": {
+      "additionalProperties": false,
+      "properties": {
+        "available_minor": {
+          "anyOf": [
+            {
+              "maximum": 1000000000000,
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Available Minor"
+        },
+        "ceiling_minor": {
+          "anyOf": [
+            {
+              "maximum": 1000000000000,
+              "minimum": 1,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Ceiling Minor"
+        },
+        "committed_minor": {
+          "anyOf": [
+            {
+              "maximum": 1000000000000,
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Committed Minor"
+        },
+        "currency": {
+          "const": "INR",
+          "title": "Currency",
+          "type": "string"
+        },
+        "proposed_minor": {
+          "maximum": 1000000000000,
+          "minimum": 1,
+          "title": "Proposed Minor",
+          "type": "integer"
+        },
+        "quantity_available": {
+          "anyOf": [
+            {
+              "maximum": 1000000000000,
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Quantity Available"
+        },
+        "quantity_unit": {
+          "anyOf": [
+            {
+              "const": "each",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Quantity Unit"
+        },
+        "reserved_minor": {
+          "anyOf": [
+            {
+              "maximum": 1000000000000,
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Reserved Minor"
+        },
+        "source": {
+          "enum": [
+            "local_financial_ledger",
+            "author_provisional_fixture"
+          ],
+          "title": "Source",
+          "type": "string"
+        },
+        "uncertain_minor": {
+          "anyOf": [
+            {
+              "maximum": 1000000000000,
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Uncertain Minor"
+        }
+      },
+      "required": [
+        "currency",
+        "proposed_minor",
+        "source"
+      ],
+      "title": "Exposure",
+      "type": "object"
+    },
+    "HardCheck": {
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "maxLength": 80,
+          "minLength": 1,
+          "title": "Name",
+          "type": "string"
+        },
+        "reason_code": {
+          "maxLength": 100,
+          "minLength": 1,
+          "title": "Reason Code",
+          "type": "string"
+        },
+        "source": {
+          "enum": [
+            "local_authorization_registry",
+            "local_execution_gateway",
+            "local_financial_ledger",
+            "author_provisional_fixture"
+          ],
+          "title": "Source",
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "PASS",
+            "DENY",
+            "UNRESOLVED"
+          ],
+          "title": "Status",
+          "type": "string"
+        }
+      },
+      "required": [
+        "name",
+        "status",
+        "reason_code",
+        "source"
+      ],
+      "title": "HardCheck",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "agent_id": {
+      "maxLength": 128,
+      "minLength": 1,
+      "title": "Agent Id",
+      "type": "string"
+    },
+    "approval_state": {
+      "enum": [
+        "approved",
+        "pending",
+        "absent",
+        "cancelled",
+        "expired",
+        "consumed"
+      ],
+      "title": "Approval State",
+      "type": "string"
+    },
+    "behaviour": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/EvidenceEnvelope"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "beneficiary_id": {
+      "anyOf": [
+        {
+          "maxLength": 128,
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Beneficiary Id"
+    },
+    "boundary": {
+      "enum": [
+        "server_local_simulation",
+        "author_provisional_fixture"
+      ],
+      "title": "Boundary",
+      "type": "string"
+    },
+    "context_version": {
+      "const": "razor-financial-decision-context-v1",
+      "title": "Context Version",
+      "type": "string"
+    },
+    "contract_digest": {
+      "anyOf": [
+        {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Contract Digest"
+    },
+    "contract_revision": {
+      "anyOf": [
+        {
+          "minimum": 1,
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Contract Revision"
+    },
+    "contract_version": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Contract Version"
+    },
+    "cutoff_at": {
+      "format": "date-time",
+      "title": "Cutoff At",
+      "type": "string"
+    },
+    "exposure": {
+      "$ref": "#/$defs/Exposure"
+    },
+    "hard_checks": {
+      "items": {
+        "$ref": "#/$defs/HardCheck"
+      },
+      "title": "Hard Checks",
+      "type": "array"
+    },
+    "merchant_id": {
+      "anyOf": [
+        {
+          "maxLength": 128,
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Merchant Id"
+    },
+    "operation_digest": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "Operation Digest",
+      "type": "string"
+    },
+    "operation_type": {
+      "enum": [
+        "local_purchase",
+        "supplier_invoice",
+        "utility_bill",
+        "corporate_expense",
+        "employee_reimbursement",
+        "unsupported_other"
+      ],
+      "title": "Operation Type",
+      "type": "string"
+    },
+    "payment_purpose": {
+      "anyOf": [
+        {
+          "maxLength": 200,
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Payment Purpose"
+    },
+    "principal_id": {
+      "maxLength": 128,
+      "minLength": 1,
+      "title": "Principal Id",
+      "type": "string"
+    },
+    "provenance": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/EvidenceEnvelope"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "semantic": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/EvidenceEnvelope"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "tenant_id": {
+      "maxLength": 128,
+      "minLength": 1,
+      "title": "Tenant Id",
+      "type": "string"
+    }
+  },
+  "required": [
+    "context_version",
+    "tenant_id",
+    "principal_id",
+    "agent_id",
+    "operation_digest",
+    "operation_type",
+    "cutoff_at",
+    "hard_checks",
+    "exposure",
+    "approval_state",
+    "boundary"
+  ],
+  "title": "DecisionContext",
+  "type": "object"
+}

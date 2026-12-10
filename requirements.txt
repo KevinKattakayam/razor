@@ -30,3 +30,9 @@ pytest-asyncio>=0.21.0
 
 # Type checking (optional, recommended)
 pydantic>=2.5.0
+
+# Native authorization signing and verification
+cryptography>=44,<47
+
+# Local MCP stdio gateway (pinned protocol SDK)
+mcp==2.3.0

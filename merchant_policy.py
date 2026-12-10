@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import json
+import os
 from pathlib import Path
 from threading import Lock
 from typing import Any
@@ -16,8 +17,8 @@ DEFAULT_POLICY = {
 
 
 class MerchantPolicyStore:
-    def __init__(self, path: str | Path = "results/merchant_policies.json") -> None:
-        self.path = Path(path)
+    def __init__(self, path: str | Path | None = None) -> None:
+        self.path = Path(path or os.getenv("RAZOR_MERCHANT_POLICY_PATH", "results/merchant_policies.json"))
         self._lock = Lock()
 
     def get(self, merchant_id: str) -> dict[str, Any]:

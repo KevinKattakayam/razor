@@ -1,0 +1,21 @@
+{
+  "run_version": "razor-native-invoice-demo-v1",
+  "annotation_status": "development_security_scenarios_not_research_validation",
+  "simulator_invocations": 5,
+  "unique_successful_effects": 4,
+  "external_requests": 0,
+  "neural_requests": 0,
+  "files": {
+    "changed_destination/local.sqlite": "4f7b6b6d329f9a17e3d03fedbc5c6b6406af9d8b28b7b91db9f9dddbb1bf3bbe",
+    "changed_invoice/local.sqlite": "c3fbb121ddd9bf8c6b9dcbc0cffb98a9b7adec94068575c4461dde0511cd73c9",
+    "competing_allocation/local.sqlite": "3853f885aabeb9ad3dfcbb4a76821e56b2a28bb662c99417191e3039d45fb167",
+    "definitive_failure/local.sqlite": "7ceb47386737bc4bfe792bf02061c34002fb2c1f9cc044bc6cc38900563263b0",
+    "dispatch_wins/local.sqlite": "483e79deb90b82e470e8f023b9a65c2607324777295955d4402ac29af5b9dd07",
+    "purchase_control/local.sqlite": "05712c6456d2567f69d1b019c1481f38b5a27416042067e9e73350ad031cf2bf",
+    "recovery_wins/local.sqlite": "49528cbf55aa0ee033b1ca523b0f3111bec9e400a0ea90014f7d930f5603a43b",
+    "results.json": "27d604292b924d4de77d39526fcd4903e1193f01ae7f6360f4bfcf8d44d9c8b1",
+    "safe_recovery/local.sqlite": "be6ecf2278bcff849ba317a5d1e3dab1f84cab1b3d4297921dbe2048e6374cb9",
+    "success_duplicate_restart/local.sqlite": "111c1e0a363c2f11d642f77c163a17fe9c46af82fe93465d01d9f7832e358136",
+    "uncertain_reconciliation/local.sqlite": "fd6aaa16a24156d73624652869e6c480676cbeb605319159f5fc6503866686b8"
+  }
+}

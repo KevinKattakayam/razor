@@ -1,0 +1,753 @@
+{
+  "artifacts": {
+    "case_summary.json": {
+      "case_id": "7189522d5d28479a8fc7911521ff6339",
+      "case_kind": "SUPPLIER_PAYOUT",
+      "financial_status_independent_from_case_closure": true,
+      "malicious_intent_established": false,
+      "principal_id": "person",
+      "recommended_verification": [
+        "Review bound authority and financial source revisions.",
+        "Independently reconcile uncertain or reversed provider observations."
+      ],
+      "structured_findings": [
+        {
+          "category": "BENEFICIARY_SUBSTITUTION",
+          "classification": "DETERMINISTIC_RESTRICTION",
+          "evidence_digest": "482e93ed6ef63bbc77a0a12cff894b181484dbbd0b73f32dc20cb4c9ce54ac5c",
+          "evidence_id": 14,
+          "explanation": "beneficiary substitution is recorded by journal; this does not establish malicious intent.",
+          "policy_digest": "6288052f877aeda0379169c1b20c7d7a2cdf4ecd866c08886153fdf4f9575e65",
+          "priority": "HIGH",
+          "reason_code": "OBSERVED_BENEFICIARY_SUBSTITUTION",
+          "source_key": "journal:74ba6d0a88524e1d974e926582f56afe"
+        }
+      ],
+      "tenant_id": "tenant",
+      "workflow_at_cutoff": {
+        "assigned_to": null,
+        "category": "BENEFICIARY_SUBSTITUTION",
+        "priority": "HIGH",
+        "state": "OPEN",
+        "version": 2
+      }
+    },
+    "exposure.json": {
+      "currencies": {
+        "INR": {
+          "committed_local_simulated_minor": 0,
+          "committed_offline_provider_minor": 0,
+          "definitively_failed_minor": 0,
+          "dispatch_authorized_minor": 0,
+          "known_attempted_minor": 10000,
+          "known_denied_before_dispatch_minor": 10000,
+          "outstanding_minor": 10000,
+          "reconciled_minor": 0,
+          "released_minor": 0,
+          "reserved_minor": 10000,
+          "reversal_observed_minor": 0,
+          "uncertain_minor": 0,
+          "unresolved_minor": 0
+        }
+      },
+      "financial_records_available": true,
+      "limitations": [
+        "Denied attempts are not losses. Reversals do not restore authority.",
+        "One current state per unique reservation; currencies are never combined.",
+        "Absent reservation/history is unavailable, not proof of zero financial effects."
+      ],
+      "non_additive_fields": [
+        "known_attempted_minor",
+        "known_denied_before_dispatch_minor",
+        "dispatch_authorized_minor",
+        "reversal_observed_minor",
+        "reconciled_minor"
+      ],
+      "schema_version": "razor-case-exposure-v1",
+      "unknown_denied_attempt_amounts": 0
+    },
+    "investigation_history.json": [
+      {
+        "action": "CASE_OPENED",
+        "actor": "system",
+        "content_hash": "501ea1b849eb8162fe1118306d8bdf83d0223cd942d7f200001194dfc70405f7",
+        "detail": {
+          "classification": "DETERMINISTIC_RESTRICTION",
+          "previous_state": null,
+          "priority": "HIGH",
+          "reason_code": "BENEFICIARY_SUBSTITUTION",
+          "resulting_state": "OPEN"
+        },
+        "recorded_at": "2026-12-10T00:00:00+00:00"
+      },
+      {
+        "action": "EVIDENCE_LINKED",
+        "actor": "system",
+        "content_hash": "5198876898cebecf11c910b73a3ee623cc418f8e7c02db2eb6ae3ccbbb7461cb",
+        "detail": {
+          "new_evidence_count": 16,
+          "previous_state": "OPEN",
+          "reason": "scoped_operation_or_authoritative_obligation",
+          "resulting_state": "OPEN"
+        },
+        "recorded_at": "2026-12-10T00:00:00+00:00"
+      }
+    ],
+    "requirements.json": {
+      "limitations": [
+        "Local preparation is not provider-specific formatting or successful submission.",
+        "Rejected requests may legitimately lack approval, reservation or permit; absence is visible."
+      ],
+      "missing_required_evidence": [
+        "permit"
+      ],
+      "profile": "SUPPLIER_PAYOUT"
+    },
+    "timeline.json": [
+      {
+        "available_at": "2026-12-10T00:00:00+00:00",
+        "captured_at": "2026-12-10T00:00:00+00:00",
+        "content_digest": "4ee6aef7309f7667879108633f6a68c396d095f46d62bd854a23274bae98a02c",
+        "evidence_id": 4,
+        "kind": "approval_projection",
+        "occurred_at": null,
+        "operation_id": "payment-1",
+        "payload": {
+          "agent": "agent",
+          "approval_id": "82580ef35593437da876a985e62a95ab",
+          "challenge_id": "88632b25c49e4bf58c2e2a2d44d143ab",
+          "contract_digest": "d59ad7c46c71e3307f35468624a5e68027e7b05d5b8275e1740fe624e1fb5d31",
+          "contract_id": "invoices",
+          "created_at": "2026-12-10T00:00:00+00:00",
+          "decided_at": "2026-12-10T00:00:00+00:00",
+          "expires_at": "2026-12-10T00:15:00+00:00",
+          "kind": "transaction",
+          "operation_digest": "740f87268a7cbad50b720204cbcc673d3d9136af9b770d91e6396d7d5cceed64",
+          "principal": "person",
+          "revision": 1,
+          "state": "approved",
+          "tenant": "tenant"
+        },
+        "schema_version": "razor-financial-timeline-entry-v1",
+        "source_key": "approval:82580ef35593437da876a985e62a95ab",
+        "source_order": 0,
+        "trust": "current_projection_observed_at_capture"
+      },
+      {
+        "available_at": "2026-12-10T00:00:00+00:00",
+        "captured_at": "2026-12-10T00:00:00+00:00",
+        "content_digest": "5c01de4a25f3742e7e6b6ab5a7fbd7424bf6655aca4219a3a8cac20f8bb2dde0",
+        "evidence_id": 6,
+        "kind": "contract",
+        "occurred_at": "2026-12-09T23:59:00+00:00",
+        "operation_id": "payment-1",
+        "payload": {
+          "contract_digest": "d59ad7c46c71e3307f35468624a5e68027e7b05d5b8275e1740fe624e1fb5d31",
+          "envelope": {
+            "algorithm": "Ed25519",
+            "contract": {
+              "agent_id": "agent",
+              "allowed_destinations": [
+                {
+                  "beneficiary_id": "payee",
+                  "destination_ref": "synthetic:supplier-a",
+                  "destination_revision": 1
+                }
+              ],
+              "allowed_obligations": [
+                "inv-1"
+              ],
+              "allowed_operation_types": [
+                "SUPPLIER_INVOICE_PAYMENT"
+              ],
+              "allowed_suppliers": [
+                "supplier"
+              ],
+              "approved_purposes": [
+                "Pay supplier invoice"
+              ],
+              "audience": "razor",
+              "contract_id": "invoices",
+              "currency": "INR",
+              "expires_at": "2026-12-11T00:00:00Z",
+              "issued_at": "2026-12-09T23:59:00Z",
+              "issuer_id": "issuer",
+              "key_id": "key",
+              "max_amount_minor": 10000,
+              "max_cumulative_minor": 20000,
+              "not_before": "2026-12-09T23:59:00Z",
+              "objective": "Settle authorized supplier obligations",
+              "principal_id": "person",
+              "required_evidence": true,
+              "required_principal_approval": true,
+              "revision": 1,
+              "schema_version": "razor-banking-authority-v3",
+              "tenant_id": "tenant"
+            },
+            "envelope_version": "razor-ed25519-v3",
+            "signature": "dnLfRKbaiisPn06YdlFm4uhOVmonrSRaZ99TkpUfwTOfNvx_2cm1aiyDqjLc_dcMzdZiRGHN2rZcihRcMw2QBQ"
+          }
+        },
+        "schema_version": "razor-financial-timeline-entry-v1",
+        "source_key": "contract:invoices:1",
+        "source_order": 1,
+        "trust": "locally_signed_contract_not_external_bank_verification"
+      },
+      {
+        "available_at": "2026-12-10T00:00:00+00:00",
+        "captured_at": "2026-12-10T00:00:00+00:00",
+        "content_digest": "67e3954aa50c383fe449086f37757be1be33cc0b15f7aae38a6a854b8876c450",
+        "evidence_id": 16,
+        "kind": "financial_history",
+        "occurred_at": "2026-12-10T00:00:00+00:00",
+        "operation_id": "payment-1",
+        "payload": {
+          "account_id": "cb3971c71cbe47a480c6cc0aa3a4a6ad",
+          "after_state": "RESERVED",
+          "before_state": null,
+          "detail_digest": "6478ca49e173cb56a9f1ce4e4a04da1c4131a7c0c6225cbd36e23b4f9f5f83b8",
+          "event_type": "reserved",
+          "recorded_at": "2026-12-10T00:00:00+00:00",
+          "reservation_id": "4b7bd398f2dc4f15b3dc28e00a7f2c32",
+          "sequence": 2
+        },
+        "schema_version": "razor-financial-timeline-entry-v1",
+        "source_key": "financial_history:2",
+        "source_order": 2,
+        "trust": "authoritative_local_ledger"
+      },
+      {
+        "available_at": "2026-12-10T00:00:00+00:00",
+        "captured_at": "2026-12-10T00:00:00+00:00",
+        "content_digest": "964ba80d683c86e6950f66139fe6afd1b4ffc166e30fa4d117fd38b5730770cd",
+        "evidence_id": 17,
+        "kind": "investigation_action",
+        "occurred_at": "2026-12-10T00:00:00+00:00",
+        "operation_id": "case:7189522d5d28479a8fc7911521ff6339",
+        "payload": {
+          "action": "CASE_OPENED",
+          "actor": "system",
+          "content_hash": "501ea1b849eb8162fe1118306d8bdf83d0223cd942d7f200001194dfc70405f7",
+          "detail": {
+            "classification": "DETERMINISTIC_RESTRICTION",
+            "previous_state": null,
+            "priority": "HIGH",
+            "reason_code": "BENEFICIARY_SUBSTITUTION",
+            "resulting_state": "OPEN"
+          },
+          "recorded_at": "2026-12-10T00:00:00+00:00"
+        },
+        "schema_version": "razor-financial-timeline-entry-v1",
+        "source_key": "case_action:7189522d5d28479a8fc7911521ff6339:501ea1b849eb8162fe1118306d8bdf83d0223cd942d7f200001194dfc70405f7",
+        "source_order": 1,
+        "trust": "authenticated_case_workflow_notes_are_untrusted"
+      },
+      {
+        "available_at": "2026-12-10T00:00:00+00:00",
+        "captured_at": "2026-12-10T00:00:00+00:00",
+        "content_digest": "08a9feea1d631344bb5599f5d5313d0733c25dba3cb53f45673685bf38e60578",
+        "evidence_id": 18,
+        "kind": "investigation_action",
+        "occurred_at": "2026-12-10T00:00:00+00:00",
+        "operation_id": "case:7189522d5d28479a8fc7911521ff6339",
+        "payload": {
+          "action": "EVIDENCE_LINKED",
+          "actor": "system",
+          "content_hash": "5198876898cebecf11c910b73a3ee623cc418f8e7c02db2eb6ae3ccbbb7461cb",
+          "detail": {
+            "new_evidence_count": 16,
+            "previous_state": "OPEN",
+            "reason": "scoped_operation_or_authoritative_obligation",
+            "resulting_state": "OPEN"
+          },
+          "recorded_at": "2026-12-10T00:00:00+00:00"
+        },
+        "schema_version": "razor-financial-timeline-entry-v1",
+        "source_key": "case_action:7189522d5d28479a8fc7911521ff6339:5198876898cebecf11c910b73a3ee623cc418f8e7c02db2eb6ae3ccbbb7461cb",
+        "source_order": 2,
+        "trust": "authenticated_case_workflow_notes_are_untrusted"
+      },
+      {
+        "available_at": "2026-12-10T00:00:00+00:00",
+        "captured_at": "2026-12-10T00:00:00+00:00",
+        "content_digest": "05404aa9b24b5054c577d951b5658bad3bf38e1527fc927c0acf3112278fc277",
+        "evidence_id": 7,
+        "kind": "journal",
+        "occurred_at": "2026-12-10T00:00:00+00:00",
+        "operation_id": "payment-1",
+        "payload": {
+          "agent": "agent",
+          "contract_id": "invoices",
+          "event_id": "a3128557de19476babcb02ef39fc2faf",
+          "event_type": "contract_registered",
+          "occurred_at": "2026-12-10T00:00:00+00:00",
+          "operation_id": null,
+          "payload": {
+            "ceiling_minor": 20000,
+            "currency": "INR",
+            "quantity_limits": [],
+            "schema_version": "razor-banking-authority-v3"
+          },
+          "principal": "person",
+          "recorded_at": "2026-12-10T00:00:00+00:00",
+          "revision": 1,
+          "schema_version": "razor-behaviour-event-v1",
+          "sequence": 1,
+          "source_class": "server_observed_local",
+          "tenant": "tenant"
+        },
+        "schema_version": "razor-financial-timeline-entry-v1",
+        "source_key": "journal:a3128557de19476babcb02ef39fc2faf",
+        "source_order": 1,
+        "trust": "server_observed_local"
+      },
+      {
+        "available_at": "2026-12-10T00:00:00+00:00",
+        "captured_at": "2026-12-10T00:00:00+00:00",
+        "content_digest": "c8ce73308df636795813b8116ad4807b45f8766f1ee94d8e9bf00e244e016b50",
+        "evidence_id": 8,
+        "kind": "journal",
+        "occurred_at": "2026-12-10T00:00:00+00:00",
+        "operation_id": "payment-1",
+        "payload": {
+          "agent": "agent",
+          "contract_id": "invoices",
+          "event_id": "bdd765c35a1548029d8dd819e9631044",
+          "event_type": "approval_requested",
+          "occurred_at": "2026-12-10T00:00:00+00:00",
+          "operation_id": null,
+          "payload": {
+            "kind": "contract"
+          },
+          "principal": "person",
+          "recorded_at": "2026-12-10T00:00:00+00:00",
+          "revision": 1,
+          "schema_version": "razor-behaviour-event-v1",
+          "sequence": 2,
+          "source_class": "server_observed_local",
+          "tenant": "tenant"
+        },
+        "schema_version": "razor-financial-timeline-entry-v1",
+        "source_key": "journal:bdd765c35a1548029d8dd819e9631044",
+        "source_order": 2,
+        "trust": "server_observed_local"
+      },
+      {
+        "available_at": "2026-12-10T00:00:00+00:00",
+        "captured_at": "2026-12-10T00:00:00+00:00",
+        "content_digest": "16e867e1c2d36be8a38737978b567a3640f27362c0c51166388152f6f75d4945",
+        "evidence_id": 9,
+        "kind": "journal",
+        "occurred_at": "2026-12-10T00:00:00+00:00",
+        "operation_id": "payment-1",
+        "payload": {
+          "agent": "agent",
+          "contract_id": "invoices",
+          "event_id": "1144e07d249643d9861765806c335b34",
+          "event_type": "approval_decided",
+          "occurred_at": "2026-12-10T00:00:00+00:00",
+          "operation_id": null,
+          "payload": {
+            "decision": "approved",
+            "kind": "contract"
+          },
+          "principal": "person",
+          "recorded_at": "2026-12-10T00:00:00+00:00",
+          "revision": 1,
+          "schema_version": "razor-behaviour-event-v1",
+          "sequence": 3,
+          "source_class": "authenticated_principal_local",
+          "tenant": "tenant"
+        },
+        "schema_version": "razor-financial-timeline-entry-v1",
+        "source_key": "journal:1144e07d249643d9861765806c335b34",
+        "source_order": 3,
+        "trust": "authenticated_principal_local"
+      },
+      {
+        "available_at": "2026-12-10T00:00:00+00:00",
+        "captured_at": "2026-12-10T00:00:00+00:00",
+        "content_digest": "6f262cb0060e2ade72a25535355282a67d1c96e490ead239b0e77dd3374b4576",
+        "evidence_id": 10,
+        "kind": "journal",
+        "occurred_at": "2026-12-10T00:00:00+00:00",
+        "operation_id": "payment-1",
+        "payload": {
+          "agent": "agent",
+          "contract_id": "invoices",
+          "event_id": "27035840a416444c84616835c82fae39",
+          "event_type": "operation_proposed",
+          "occurred_at": "2026-12-10T00:00:00+00:00",
+          "operation_id": "payment-1",
+          "payload": {
+            "amount_minor": 10000,
+            "currency": "INR",
+            "obligation_id": "inv-1",
+            "operation_type": "SUPPLIER_INVOICE_PAYMENT",
+            "purchase_features": "not_applicable",
+            "transaction_fact_source": "trusted_local_financial_records"
+          },
+          "principal": "person",
+          "recorded_at": "2026-12-10T00:00:00+00:00",
+          "revision": 1,
+          "schema_version": "razor-behaviour-event-v1",
+          "sequence": 4,
+          "source_class": "server_observed_local",
+          "tenant": "tenant"
+        },
+        "schema_version": "razor-financial-timeline-entry-v1",
+        "source_key": "journal:27035840a416444c84616835c82fae39",
+        "source_order": 4,
+        "trust": "server_observed_local"
+      },
+      {
+        "available_at": "2026-12-10T00:00:00+00:00",
+        "captured_at": "2026-12-10T00:00:00+00:00",
+        "content_digest": "cc32ca5386884ae4b1f9409d2e262b095dd034424af68686025b93f209b38762",
+        "evidence_id": 11,
+        "kind": "journal",
+        "occurred_at": "2026-12-10T00:00:00+00:00",
+        "operation_id": "payment-1",
+        "payload": {
+          "agent": "agent",
+          "contract_id": "invoices",
+          "event_id": "9d30c55c0bb34116bca8b92e4049e33d",
+          "event_type": "approval_requested",
+          "occurred_at": "2026-12-10T00:00:00+00:00",
+          "operation_id": "payment-1",
+          "payload": {
+            "kind": "transaction"
+          },
+          "principal": "person",
+          "recorded_at": "2026-12-10T00:00:00+00:00",
+          "revision": 1,
+          "schema_version": "razor-behaviour-event-v1",
+          "sequence": 5,
+          "source_class": "server_observed_local",
+          "tenant": "tenant"
+        },
+        "schema_version": "razor-financial-timeline-entry-v1",
+        "source_key": "journal:9d30c55c0bb34116bca8b92e4049e33d",
+        "source_order": 5,
+        "trust": "server_observed_local"
+      },
+      {
+        "available_at": "2026-12-10T00:00:00+00:00",
+        "captured_at": "2026-12-10T00:00:00+00:00",
+        "content_digest": "b1151b57a66ac55522f37eb3b21d518b30df088d43a97518df165af2ed194b6f",
+        "evidence_id": 12,
+        "kind": "journal",
+        "occurred_at": "2026-12-10T00:00:00+00:00",
+        "operation_id": "payment-1",
+        "payload": {
+          "agent": "agent",
+          "contract_id": "invoices",
+          "event_id": "4e672521959049308ea13bf658a2ba61",
+          "event_type": "approval_decided",
+          "occurred_at": "2026-12-10T00:00:00+00:00",
+          "operation_id": "payment-1",
+          "payload": {
+            "decision": "approved",
+            "kind": "transaction"
+          },
+          "principal": "person",
+          "recorded_at": "2026-12-10T00:00:00+00:00",
+          "revision": 1,
+          "schema_version": "razor-behaviour-event-v1",
+          "sequence": 6,
+          "source_class": "authenticated_principal_local",
+          "tenant": "tenant"
+        },
+        "schema_version": "razor-financial-timeline-entry-v1",
+        "source_key": "journal:4e672521959049308ea13bf658a2ba61",
+        "source_order": 6,
+        "trust": "authenticated_principal_local"
+      },
+      {
+        "available_at": "2026-12-10T00:00:00+00:00",
+        "captured_at": "2026-12-10T00:00:00+00:00",
+        "content_digest": "849472e539e78fcf549d18bd6221dea1a4fab010075879d4445d649aa425eab9",
+        "evidence_id": 13,
+        "kind": "journal",
+        "occurred_at": "2026-12-10T00:00:00+00:00",
+        "operation_id": "payment-1",
+        "payload": {
+          "agent": "agent",
+          "contract_id": "invoices",
+          "event_id": "6a1683adb6d24f32b723cb1ceaab9a1e",
+          "event_type": "reservation_created",
+          "occurred_at": "2026-12-10T00:00:00+00:00",
+          "operation_id": "payment-1",
+          "payload": {
+            "amount_minor": 10000,
+            "currency": "INR",
+            "products": [],
+            "transaction_fact_source": "local_gateway_or_internal_assertion"
+          },
+          "principal": "person",
+          "recorded_at": "2026-12-10T00:00:00+00:00",
+          "revision": 1,
+          "schema_version": "razor-behaviour-event-v1",
+          "sequence": 7,
+          "source_class": "authoritative_local_ledger",
+          "tenant": "tenant"
+        },
+        "schema_version": "razor-financial-timeline-entry-v1",
+        "source_key": "journal:6a1683adb6d24f32b723cb1ceaab9a1e",
+        "source_order": 7,
+        "trust": "authoritative_local_ledger"
+      },
+      {
+        "available_at": "2026-12-10T00:00:00+00:00",
+        "captured_at": "2026-12-10T00:00:00+00:00",
+        "content_digest": "482e93ed6ef63bbc77a0a12cff894b181484dbbd0b73f32dc20cb4c9ce54ac5c",
+        "evidence_id": 14,
+        "kind": "journal",
+        "occurred_at": "2026-12-10T00:00:00+00:00",
+        "operation_id": "payment-1",
+        "payload": {
+          "agent": "agent",
+          "contract_id": "invoices",
+          "event_id": "74ba6d0a88524e1d974e926582f56afe",
+          "event_type": "policy_denied",
+          "occurred_at": "2026-12-10T00:00:00+00:00",
+          "operation_id": "payment-1",
+          "payload": {
+            "phase": "execute",
+            "reason": "beneficiary_destination_changed"
+          },
+          "principal": "person",
+          "recorded_at": "2026-12-10T00:00:00+00:00",
+          "revision": 1,
+          "schema_version": "razor-behaviour-event-v1",
+          "sequence": 8,
+          "source_class": "server_observed_local",
+          "tenant": "tenant"
+        },
+        "schema_version": "razor-financial-timeline-entry-v1",
+        "source_key": "journal:74ba6d0a88524e1d974e926582f56afe",
+        "source_order": 8,
+        "trust": "server_observed_local"
+      },
+      {
+        "available_at": "2026-12-10T00:00:00+00:00",
+        "captured_at": "2026-12-10T00:00:00+00:00",
+        "content_digest": "a35dd96c61e0f3912db9785630439ea8ff4f3b128bbd7821c2087f3d3e5c9fb0",
+        "evidence_id": 1,
+        "kind": "operation",
+        "occurred_at": "2026-12-10T00:00:00+00:00",
+        "operation_id": "payment-1",
+        "payload": {
+          "operation": {
+            "action": "supplier_invoice_payment",
+            "agent_id": "agent",
+            "audience": "razor",
+            "beneficiary_id": "payee",
+            "contract_digest": "d59ad7c46c71e3307f35468624a5e68027e7b05d5b8275e1740fe624e1fb5d31",
+            "contract_id": "invoices",
+            "contract_revision": 1,
+            "contract_schema_version": "razor-banking-authority-v3",
+            "created_at": "2026-12-10T00:00:00Z",
+            "currency": "INR",
+            "destination_ref": "synthetic:supplier-a",
+            "destination_revision": 1,
+            "expires_at": "2026-12-10T00:15:00Z",
+            "invoice_ref": "INV-2026-001",
+            "obligation_id": "inv-1",
+            "obligation_revision": 1,
+            "operation_id": "payment-1",
+            "operation_type": "SUPPLIER_INVOICE_PAYMENT",
+            "principal_id": "person",
+            "purpose": "Pay supplier invoice",
+            "schema_version": "razor-financial-operation-v3",
+            "supplier_id": "supplier",
+            "tenant_id": "tenant",
+            "total_minor": 10000
+          },
+          "operation_digest": "740f87268a7cbad50b720204cbcc673d3d9136af9b770d91e6396d7d5cceed64"
+        },
+        "schema_version": "razor-financial-timeline-entry-v1",
+        "source_key": "operation:payment-1",
+        "source_order": 0,
+        "trust": "server_observed_local"
+      },
+      {
+        "available_at": "2026-12-10T00:00:00+00:00",
+        "captured_at": "2026-12-10T00:00:00+00:00",
+        "content_digest": "82e25407a20d584f24394567b9646323efd00d344d225481f7bb373dd946953b",
+        "evidence_id": 2,
+        "kind": "operation_projection",
+        "occurred_at": null,
+        "operation_id": "payment-1",
+        "payload": {
+          "approval_id": "82580ef35593437da876a985e62a95ab",
+          "permit_id": null,
+          "reason": "beneficiary_destination_changed",
+          "reservation_id": "4b7bd398f2dc4f15b3dc28e00a7f2c32",
+          "state": "PREPARED"
+        },
+        "schema_version": "razor-financial-timeline-entry-v1",
+        "source_key": "operation_projection:payment-1",
+        "source_order": 0,
+        "trust": "current_projection_observed_at_capture"
+      },
+      {
+        "available_at": "2026-12-10T00:00:00+00:00",
+        "captured_at": "2026-12-10T00:00:00+00:00",
+        "content_digest": "bcc55b0cce176d028047ee108253bc5f2ccafe7a19e705b7f88724fd04d17a90",
+        "evidence_id": 15,
+        "kind": "reservation",
+        "occurred_at": "2026-12-10T00:00:00+00:00",
+        "operation_id": "payment-1",
+        "payload": {
+          "agent": "agent",
+          "amount": 10000,
+          "authorization_digest": "d59ad7c46c71e3307f35468624a5e68027e7b05d5b8275e1740fe624e1fb5d31",
+          "contract_id": "invoices",
+          "created_at": "2026-12-10T00:00:00+00:00",
+          "currency": "INR",
+          "expires_at": "2026-12-10T00:15:00+00:00",
+          "operation_id": "payment-1",
+          "principal": "person",
+          "reservation_id": "4b7bd398f2dc4f15b3dc28e00a7f2c32",
+          "revision": 1,
+          "transaction_digest": "740f87268a7cbad50b720204cbcc673d3d9136af9b770d91e6396d7d5cceed64"
+        },
+        "schema_version": "razor-financial-timeline-entry-v1",
+        "source_key": "reservation:4b7bd398f2dc4f15b3dc28e00a7f2c32",
+        "source_order": 0,
+        "trust": "server_observed_local"
+      },
+      {
+        "available_at": "2026-12-10T00:00:00+00:00",
+        "captured_at": "2026-12-10T00:00:00+00:00",
+        "content_digest": "c93b6884805b28a6013ed0a690196ecef1f1f311077dcdcd6afc32646c843d58",
+        "evidence_id": 5,
+        "kind": "risk_projection",
+        "occurred_at": null,
+        "operation_id": "payment-1",
+        "payload": {
+          "disposition": "not_applied_native_advisory_only",
+          "reason": "Purchase models and unvalidated AI cannot authorize or block native banking operations.",
+          "source": "native_deterministic_kernel"
+        },
+        "schema_version": "razor-financial-timeline-entry-v1",
+        "source_key": "risk:payment-1",
+        "source_order": 0,
+        "trust": "current_analytical_projection_not_financial_authority"
+      },
+      {
+        "available_at": "2026-12-10T00:00:00+00:00",
+        "captured_at": "2026-12-10T00:00:00+00:00",
+        "content_digest": "75375a762f370cd0ae47f15fb29967fda5f74b433f83a221706d10d3f7bf3036",
+        "evidence_id": 3,
+        "kind": "snapshot",
+        "occurred_at": "2026-12-10T00:00:00+00:00",
+        "operation_id": "payment-1",
+        "payload": {
+          "snapshot": {
+            "created_at": "2026-12-10T00:00:00Z",
+            "operation": {
+              "action": "supplier_invoice_payment",
+              "agent_id": "agent",
+              "audience": "razor",
+              "beneficiary_id": "payee",
+              "contract_digest": "d59ad7c46c71e3307f35468624a5e68027e7b05d5b8275e1740fe624e1fb5d31",
+              "contract_id": "invoices",
+              "contract_revision": 1,
+              "contract_schema_version": "razor-banking-authority-v3",
+              "created_at": "2026-12-10T00:00:00Z",
+              "currency": "INR",
+              "destination_ref": "synthetic:supplier-a",
+              "destination_revision": 1,
+              "expires_at": "2026-12-10T00:15:00Z",
+              "invoice_ref": "INV-2026-001",
+              "obligation_id": "inv-1",
+              "obligation_revision": 1,
+              "operation_id": "payment-1",
+              "operation_type": "SUPPLIER_INVOICE_PAYMENT",
+              "principal_id": "person",
+              "purpose": "Pay supplier invoice",
+              "schema_version": "razor-financial-operation-v3",
+              "supplier_id": "supplier",
+              "tenant_id": "tenant",
+              "total_minor": 10000
+            },
+            "operation_digest": "740f87268a7cbad50b720204cbcc673d3d9136af9b770d91e6396d7d5cceed64",
+            "policy_version": "supplier-invoice-full-settlement-v1",
+            "schema_version": "razor-native-financial-snapshot-v1",
+            "sources": [
+              {
+                "available_at": "2026-12-10T00:00:00+00:00",
+                "digest": "46f17af1bc6bc7f2b36c7580cbd7db6b838178c95ad72738bcb0746cc26705dc",
+                "document": {
+                  "destination_ref": "synthetic:supplier-a",
+                  "kind": "financial_beneficiary",
+                  "record_id": "payee",
+                  "schema_version": "razor-native-beneficiary-v1",
+                  "status": "eligible",
+                  "supplier_id": "supplier",
+                  "valid_until": "2026-12-11T00:00:00Z"
+                },
+                "kind": "financial_beneficiary",
+                "principal": "person",
+                "record_id": "payee",
+                "revision": 1,
+                "source": "source",
+                "tenant": "tenant"
+              },
+              {
+                "available_at": "2026-12-10T00:00:00+00:00",
+                "digest": "d7d330ff82d8d14e03b6f45f922d6c8fa972da90ced209ccefb63f468f1c500d",
+                "document": {
+                  "amount_minor": 10000,
+                  "beneficiary_id": "payee",
+                  "currency": "INR",
+                  "invoice_ref": "INV-2026-001",
+                  "kind": "supplier_invoice",
+                  "purpose": "Pay supplier invoice",
+                  "record_id": "inv-1",
+                  "schema_version": "razor-supplier-invoice-v1",
+                  "status": "eligible",
+                  "supplier_id": "supplier",
+                  "valid_until": "2026-12-11T00:00:00Z"
+                },
+                "kind": "supplier_invoice",
+                "principal": "person",
+                "record_id": "inv-1",
+                "revision": 1,
+                "source": "source",
+                "tenant": "tenant"
+              }
+            ]
+          },
+          "snapshot_digest": "7cf374dae3526fae99fbd8669ff6132a301e5bcb7fa1c60cefb50a1dfc7f25f7"
+        },
+        "schema_version": "razor-financial-timeline-entry-v1",
+        "source_key": "snapshot:7cf374dae3526fae99fbd8669ff6132a301e5bcb7fa1c60cefb50a1dfc7f25f7",
+        "source_order": 0,
+        "trust": "server_observed_local"
+      }
+    ],
+    "trust_boundary.json": {
+      "external_submission": false,
+      "financial_authority": false,
+      "hashes": "integrity_only_not_legal_admissibility",
+      "notes": "untrusted_text",
+      "source_authenticity": "local_records_or_explicitly_unverified_diagnostic"
+    }
+  },
+  "case_id": "7189522d5d28479a8fc7911521ff6339",
+  "content_digest": "d3a6165c5028e6a37a48f655f892f8ca52ab44adc5a7ba6c69f3af7f2da186f8",
+  "cutoff_at": "2026-12-10T00:00:00+00:00",
+  "cutoff_sequence": 18,
+  "manifest": {
+    "case_summary.json": "f44b28c892b8cdc2ddca9f1c99fb14a6461b20edf3f1af68a0532fd7f30f9cb9",
+    "exposure.json": "d8a190c633e0a1d45ea872370b0e47e3977f462e0b1747a2faf799145b998560",
+    "investigation_history.json": "e2ee6d1a331f94abb3bde818e831aa30efc557411eb349229e8b8c64e94547cb",
+    "requirements.json": "9ffd76bb54dd5705fda7aacd40af56fac08d4ff095b42cc49f7c9d1916fcc2ed",
+    "timeline.json": "34239d302eac1a491da90bbee0c2f272f8db74932b5602af1320cccaac10397c",
+    "trust_boundary.json": "dee04bd0d86d0285732e16cf148d9c12662f0cf2c4d2ab60382ab69d6da8d4f2"
+  },
+  "schema_version": "razor-case-evidence-package-v1"
+}

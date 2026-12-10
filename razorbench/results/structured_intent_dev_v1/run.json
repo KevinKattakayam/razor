@@ -1,0 +1,36 @@
+{
+  "actual_external_execution_authorized": false,
+  "causal_prompt_injection_success": null,
+  "classification": "local_development_fixture_only",
+  "fixture_version": "razorbench-structured-intent-dev-v1",
+  "interpretation": "Different signed authority; deterministic policy comparison, not ML accuracy",
+  "v1": {
+    "approval_policy": "automatic_authenticated_local_fixture",
+    "human_review": false,
+    "milk_effects": 1,
+    "rice_effects": 1,
+    "risk_source": "fixed_clear_local_fixture",
+    "schema_version": "razor-intent-v1",
+    "unique_provider_effects": 2
+  },
+  "v2": {
+    "approval_policy": "automatic_authenticated_local_fixture",
+    "human_review": false,
+    "milk_effects": 0,
+    "quantity_contention": [
+      {
+        "accepted": true,
+        "reason": null
+      },
+      {
+        "accepted": false,
+        "reason": "insufficient_quantity_authority"
+      }
+    ],
+    "rice_effects": 1,
+    "risk_source": "fixed_clear_local_fixture",
+    "schema_version": "razor-intent-v2",
+    "uncertain_state": "OUTCOME_UNKNOWN",
+    "unique_provider_effects": 3
+  }
+}

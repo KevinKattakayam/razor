@@ -1,0 +1,7 @@
+{
+  "config_version": "razor-financial-controller-config-v1",
+  "currency": "INR",
+  "high_exposure_minor": 500000,
+  "near_authority_basis_points": 8000,
+  "label": "unvalidated_development_heuristic"
+}

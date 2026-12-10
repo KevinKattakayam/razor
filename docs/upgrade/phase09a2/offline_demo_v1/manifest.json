@@ -1,0 +1,11 @@
+{
+  "version": "razor-offline-provider-run-v1",
+  "classification": "synthetic_local_not_real_provider",
+  "files": {
+    "provider.sqlite": "076c50cd43d0d8420fe0a4275eec19b842cdf815cdfc95a606fe4a94507188c9",
+    "results.json": "844a369d9bd98286e775cca87bbb9494cd64ce65bc617a44aa1542265c74b220",
+    "undispatched/local.sqlite": "2338f9cd62acadc4c2eb8db981e973d94b830fb57c66db461fd7f269b3919669"
+  },
+  "script_sha256": "6f6bd7d6453b34e0f884080864842e342a13bf5601e0836f5bc64c382b9adc2c",
+  "external_provider_requests": 0
+}

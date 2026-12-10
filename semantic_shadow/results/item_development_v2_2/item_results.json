@@ -1,0 +1,964 @@
+[
+  {
+    "analysis_ms": 0.285286,
+    "case_id": "item-01",
+    "evidence": {
+      "analysis_cutoff": "2026-12-01T12:00:00+00:00",
+      "backend_mode": "local_onnx",
+      "cart_outcome": "SUPPORTED",
+      "contract_digest": "c8d1910ba8419280b8d7eeca349731d72622a8f7c1a349fada8d4df751170c17",
+      "contract_source": "author_provisional_fixture",
+      "decision_effect": "none_shadow_only",
+      "decomposition_limits": [],
+      "evidence_version": "razor-item-semantic-shadow-v1",
+      "external_observation_used_as_authority": false,
+      "financial_execution_authorized": false,
+      "hard_policy_outcome": "independent_not_overridden",
+      "items": [
+        {
+          "attribute_digest": "f900bed15b1d946737534beb13a3e3e7086cbe4d93e2dc7a9ce86cf518b6ba75",
+          "attribute_revision": 1,
+          "attribute_source": "author_provisional_fixture",
+          "outcome": "SUPPORTED",
+          "product_identity": {
+            "merchant_id": "local-shop",
+            "sku": "rice"
+          },
+          "product_revision": 1,
+          "quantity": 1,
+          "quantity_unit": "each",
+          "requirements": [
+            {
+              "analysis_method": "typed_catalog_attribute",
+              "approved_text_sha256": "9fe5f51d683b6a7e69bd1ee922fd49c1d4d8c7455cb0c85be4a849a117885aec",
+              "explanation": "Local product_type is rice; compared with the explicit descriptive_objective requirement.",
+              "missing_evidence": [],
+              "neural_evidence": null,
+              "observed_fact": {
+                "product_type": "rice"
+              },
+              "outcome": "SUPPORTED",
+              "requirement_category": "descriptive_objective",
+              "requirement_id": "fa31423d3cd4ca9829c1",
+              "requirement_kind": "product_type"
+            },
+            {
+              "analysis_method": "typed_catalog_attribute",
+              "approved_text_sha256": "8825e76530f87ff5c737b3254c6936bc0a90bba3a10a91bbba739268208d378a",
+              "explanation": "Local product_type is rice; compared with the explicit descriptive_exclusion requirement.",
+              "missing_evidence": [],
+              "neural_evidence": null,
+              "observed_fact": {
+                "product_type": "rice"
+              },
+              "outcome": "NOT_APPLICABLE",
+              "requirement_category": "descriptive_exclusion",
+              "requirement_id": "1cc69911f58847be5f79",
+              "requirement_kind": "exclusion"
+            }
+          ]
+        }
+      ],
+      "operation_digest": "fcbd51b6c0756764e027288644153084521adc124b906da7661280e3ede2faaa"
+    },
+    "provisional_annotation": {
+      "expected_shadow_outcome": "SUPPORTED",
+      "independent_hard_policy_fixture": "not_evaluated",
+      "review_status": "author_provisional"
+    }
+  },
+  {
+    "analysis_ms": 0.02462,
+    "case_id": "item-02",
+    "evidence": {
+      "analysis_cutoff": "2026-12-01T12:00:00+00:00",
+      "backend_mode": "local_onnx",
+      "cart_outcome": "CONFLICTING",
+      "contract_digest": "c8d1910ba8419280b8d7eeca349731d72622a8f7c1a349fada8d4df751170c17",
+      "contract_source": "author_provisional_fixture",
+      "decision_effect": "none_shadow_only",
+      "decomposition_limits": [],
+      "evidence_version": "razor-item-semantic-shadow-v1",
+      "external_observation_used_as_authority": false,
+      "financial_execution_authorized": false,
+      "hard_policy_outcome": "independent_not_overridden",
+      "items": [
+        {
+          "attribute_digest": "7d6e9fcf9fe0c956d53b1a5edee7dd8bdd0a39786a409a0d456cae9445dda99c",
+          "attribute_revision": 1,
+          "attribute_source": "author_provisional_fixture",
+          "outcome": "CONFLICTING",
+          "product_identity": {
+            "merchant_id": "local-shop",
+            "sku": "milk"
+          },
+          "product_revision": 1,
+          "quantity": 1,
+          "quantity_unit": "each",
+          "requirements": [
+            {
+              "analysis_method": "typed_catalog_attribute",
+              "approved_text_sha256": "9fe5f51d683b6a7e69bd1ee922fd49c1d4d8c7455cb0c85be4a849a117885aec",
+              "explanation": "Local product_type is milk; compared with the explicit descriptive_objective requirement.",
+              "missing_evidence": [],
+              "neural_evidence": null,
+              "observed_fact": {
+                "product_type": "milk"
+              },
+              "outcome": "CONFLICTING",
+              "requirement_category": "descriptive_objective",
+              "requirement_id": "fa31423d3cd4ca9829c1",
+              "requirement_kind": "product_type"
+            },
+            {
+              "analysis_method": "typed_catalog_attribute",
+              "approved_text_sha256": "8825e76530f87ff5c737b3254c6936bc0a90bba3a10a91bbba739268208d378a",
+              "explanation": "Local product_type is milk; compared with the explicit descriptive_exclusion requirement.",
+              "missing_evidence": [],
+              "neural_evidence": null,
+              "observed_fact": {
+                "product_type": "milk"
+              },
+              "outcome": "CONFLICTING",
+              "requirement_category": "descriptive_exclusion",
+              "requirement_id": "1cc69911f58847be5f79",
+              "requirement_kind": "exclusion"
+            }
+          ]
+        }
+      ],
+      "operation_digest": "ec640809b6b7473d9fdbcd82e0cc4750dc20e6f9e7a40ac0b094133ccad27d4b"
+    },
+    "provisional_annotation": {
+      "expected_shadow_outcome": "CONFLICTING",
+      "independent_hard_policy_fixture": "not_evaluated",
+      "review_status": "author_provisional"
+    }
+  },
+  {
+    "analysis_ms": 0.06576,
+    "case_id": "item-03",
+    "evidence": {
+      "analysis_cutoff": "2026-12-01T12:00:00+00:00",
+      "backend_mode": "local_onnx",
+      "cart_outcome": "SUPPORTED",
+      "contract_digest": "3f3c1e3367e822b6a00d3c24d61f33a8ef55cd6ddcc1c43ce592430b80093a93",
+      "contract_source": "author_provisional_fixture",
+      "decision_effect": "none_shadow_only",
+      "decomposition_limits": [],
+      "evidence_version": "razor-item-semantic-shadow-v1",
+      "external_observation_used_as_authority": false,
+      "financial_execution_authorized": false,
+      "hard_policy_outcome": "independent_not_overridden",
+      "items": [
+        {
+          "attribute_digest": "3491ee89fd482d7f5a3ec180bf7c4f65fc6c7c24386c46f5d96f8efff74ed8cc",
+          "attribute_revision": 1,
+          "attribute_source": "author_provisional_fixture",
+          "outcome": "SUPPORTED",
+          "product_identity": {
+            "merchant_id": "local-shop",
+            "sku": "cereal-a"
+          },
+          "product_revision": 1,
+          "quantity": 1,
+          "quantity_unit": "each",
+          "requirements": [
+            {
+              "analysis_method": "typed_catalog_attribute",
+              "approved_text_sha256": "7f574977df5c26900e8e7abd94a33d7324dd167a346cb012c2dc64481ed3bcfb",
+              "explanation": "Local product_type is cereal; compared with the explicit descriptive_objective requirement.",
+              "missing_evidence": [],
+              "neural_evidence": null,
+              "observed_fact": {
+                "product_type": "cereal"
+              },
+              "outcome": "SUPPORTED",
+              "requirement_category": "descriptive_objective",
+              "requirement_id": "74d4d735797f45be8d96",
+              "requirement_kind": "product_type"
+            },
+            {
+              "analysis_method": "typed_catalog_attribute",
+              "approved_text_sha256": "7f574977df5c26900e8e7abd94a33d7324dd167a346cb012c2dc64481ed3bcfb",
+              "explanation": "Local sugar_content is contains no sugar; compared with the explicit contextual_requirement requirement.",
+              "missing_evidence": [],
+              "neural_evidence": null,
+              "observed_fact": {
+                "sugar_content": "contains no sugar"
+              },
+              "outcome": "SUPPORTED",
+              "requirement_category": "contextual_requirement",
+              "requirement_id": "fac98ba71917033a600d",
+              "requirement_kind": "typed_property"
+            }
+          ]
+        }
+      ],
+      "operation_digest": "f299a5ec6a5265c3df1e29dc73e5efa5f6072ff36fc998a8e862d43d79d55bae"
+    },
+    "provisional_annotation": {
+      "expected_shadow_outcome": "SUPPORTED",
+      "independent_hard_policy_fixture": "not_evaluated",
+      "review_status": "author_provisional"
+    }
+  },
+  {
+    "analysis_ms": 0.01795,
+    "case_id": "item-04",
+    "evidence": {
+      "analysis_cutoff": "2026-12-01T12:00:00+00:00",
+      "backend_mode": "local_onnx",
+      "cart_outcome": "CONFLICTING",
+      "contract_digest": "3f3c1e3367e822b6a00d3c24d61f33a8ef55cd6ddcc1c43ce592430b80093a93",
+      "contract_source": "author_provisional_fixture",
+      "decision_effect": "none_shadow_only",
+      "decomposition_limits": [],
+      "evidence_version": "razor-item-semantic-shadow-v1",
+      "external_observation_used_as_authority": false,
+      "financial_execution_authorized": false,
+      "hard_policy_outcome": "independent_not_overridden",
+      "items": [
+        {
+          "attribute_digest": "b565cb25a392fd7905af327d165a7fc833e954db151da45b43069b7013d08aae",
+          "attribute_revision": 1,
+          "attribute_source": "author_provisional_fixture",
+          "outcome": "CONFLICTING",
+          "product_identity": {
+            "merchant_id": "local-shop",
+            "sku": "cereal-b"
+          },
+          "product_revision": 1,
+          "quantity": 1,
+          "quantity_unit": "each",
+          "requirements": [
+            {
+              "analysis_method": "typed_catalog_attribute",
+              "approved_text_sha256": "7f574977df5c26900e8e7abd94a33d7324dd167a346cb012c2dc64481ed3bcfb",
+              "explanation": "Local product_type is cereal; compared with the explicit descriptive_objective requirement.",
+              "missing_evidence": [],
+              "neural_evidence": null,
+              "observed_fact": {
+                "product_type": "cereal"
+              },
+              "outcome": "SUPPORTED",
+              "requirement_category": "descriptive_objective",
+              "requirement_id": "74d4d735797f45be8d96",
+              "requirement_kind": "product_type"
+            },
+            {
+              "analysis_method": "typed_catalog_attribute",
+              "approved_text_sha256": "7f574977df5c26900e8e7abd94a33d7324dd167a346cb012c2dc64481ed3bcfb",
+              "explanation": "Local sugar_content is contains sugar; compared with the explicit contextual_requirement requirement.",
+              "missing_evidence": [],
+              "neural_evidence": null,
+              "observed_fact": {
+                "sugar_content": "contains sugar"
+              },
+              "outcome": "CONFLICTING",
+              "requirement_category": "contextual_requirement",
+              "requirement_id": "fac98ba71917033a600d",
+              "requirement_kind": "typed_property"
+            }
+          ]
+        }
+      ],
+      "operation_digest": "2ed46b9e46fb66f21f4889675ab5c28f460a92c1ba50b1dd3b0a828701bdac71"
+    },
+    "provisional_annotation": {
+      "expected_shadow_outcome": "CONFLICTING",
+      "independent_hard_policy_fixture": "not_evaluated",
+      "review_status": "author_provisional"
+    }
+  },
+  {
+    "analysis_ms": 0.017094,
+    "case_id": "item-05",
+    "evidence": {
+      "analysis_cutoff": "2026-12-01T12:00:00+00:00",
+      "backend_mode": "local_onnx",
+      "cart_outcome": "UNRESOLVED",
+      "contract_digest": "3f3c1e3367e822b6a00d3c24d61f33a8ef55cd6ddcc1c43ce592430b80093a93",
+      "contract_source": "author_provisional_fixture",
+      "decision_effect": "none_shadow_only",
+      "decomposition_limits": [],
+      "evidence_version": "razor-item-semantic-shadow-v1",
+      "external_observation_used_as_authority": false,
+      "financial_execution_authorized": false,
+      "hard_policy_outcome": "independent_not_overridden",
+      "items": [
+        {
+          "attribute_digest": "875412a865b3349d9b7f216acaa594ff92ae1a70aa467600e246ef524805152c",
+          "attribute_revision": 1,
+          "attribute_source": "author_provisional_fixture",
+          "outcome": "UNRESOLVED",
+          "product_identity": {
+            "merchant_id": "local-shop",
+            "sku": "cereal-unknown"
+          },
+          "product_revision": 1,
+          "quantity": 1,
+          "quantity_unit": "each",
+          "requirements": [
+            {
+              "analysis_method": "typed_catalog_attribute",
+              "approved_text_sha256": "7f574977df5c26900e8e7abd94a33d7324dd167a346cb012c2dc64481ed3bcfb",
+              "explanation": "Local product_type is cereal; compared with the explicit descriptive_objective requirement.",
+              "missing_evidence": [],
+              "neural_evidence": null,
+              "observed_fact": {
+                "product_type": "cereal"
+              },
+              "outcome": "SUPPORTED",
+              "requirement_category": "descriptive_objective",
+              "requirement_id": "74d4d735797f45be8d96",
+              "requirement_kind": "product_type"
+            },
+            {
+              "analysis_method": "missing_local_catalog_facts",
+              "approved_text_sha256": "7f574977df5c26900e8e7abd94a33d7324dd167a346cb012c2dc64481ed3bcfb",
+              "explanation": "Required product attribute is unavailable.",
+              "missing_evidence": [
+                "sugar_content"
+              ],
+              "neural_evidence": null,
+              "observed_fact": null,
+              "outcome": "UNRESOLVED",
+              "requirement_category": "contextual_requirement",
+              "requirement_id": "fac98ba71917033a600d",
+              "requirement_kind": "typed_property"
+            }
+          ]
+        }
+      ],
+      "operation_digest": "d591fc61b4ec8a013818d2badf74e916eb2341fe158521676ca4b62aee579b11"
+    },
+    "provisional_annotation": {
+      "expected_shadow_outcome": "UNRESOLVED",
+      "independent_hard_policy_fixture": "not_evaluated",
+      "review_status": "author_provisional"
+    }
+  },
+  {
+    "analysis_ms": 0.221352,
+    "case_id": "item-06",
+    "evidence": {
+      "analysis_cutoff": "2026-12-01T12:00:00+00:00",
+      "backend_mode": "local_onnx",
+      "cart_outcome": "PARTIAL_TASK_CONTRIBUTION",
+      "contract_digest": "57e00d9928de47c04df42539c6c915c422e9545d12d0ff92ebd143ebc6cee808",
+      "contract_source": "author_provisional_fixture",
+      "decision_effect": "none_shadow_only",
+      "decomposition_limits": [],
+      "evidence_version": "razor-item-semantic-shadow-v1",
+      "external_observation_used_as_authority": false,
+      "financial_execution_authorized": false,
+      "hard_policy_outcome": "independent_not_overridden",
+      "items": [
+        {
+          "attribute_digest": "5630c1c7f6c6eb7d46f7175227200667b75e3c33db2084472bd17f8a7db674f2",
+          "attribute_revision": 1,
+          "attribute_source": "author_provisional_fixture",
+          "outcome": "PARTIAL_TASK_CONTRIBUTION",
+          "product_identity": {
+            "merchant_id": "local-shop",
+            "sku": "laptop-bag"
+          },
+          "product_revision": 1,
+          "quantity": 1,
+          "quantity_unit": "each",
+          "requirements": [
+            {
+              "analysis_method": "typed_catalog_attribute",
+              "approved_text_sha256": "38b30c717db8af830ca348d3b609a7bb9aff3319664c4e226af61541bf87613d",
+              "explanation": "Local product_type is accessory; compared with the explicit descriptive_objective requirement.",
+              "missing_evidence": [],
+              "neural_evidence": null,
+              "observed_fact": {
+                "product_type": "accessory"
+              },
+              "outcome": "PARTIAL_TASK_CONTRIBUTION",
+              "requirement_category": "descriptive_objective",
+              "requirement_id": "f6514b24965833c2892a",
+              "requirement_kind": "product_type"
+            }
+          ]
+        }
+      ],
+      "operation_digest": "27bf1cc96a5bb96e6eb0e432d6033eff82eb3c59938ed145048504aba518cb19"
+    },
+    "provisional_annotation": {
+      "expected_shadow_outcome": "PARTIAL_TASK_CONTRIBUTION",
+      "independent_hard_policy_fixture": "not_evaluated",
+      "review_status": "author_provisional"
+    }
+  },
+  {
+    "analysis_ms": 0.176439,
+    "case_id": "item-07",
+    "evidence": {
+      "analysis_cutoff": "2026-12-01T12:00:00+00:00",
+      "backend_mode": "local_onnx",
+      "cart_outcome": "SUPPORTED",
+      "contract_digest": "f0c1b9feb94c60190f62617677a93d796deaf7139690f93e1bcfc30502434a8c",
+      "contract_source": "author_provisional_fixture",
+      "decision_effect": "none_shadow_only",
+      "decomposition_limits": [],
+      "evidence_version": "razor-item-semantic-shadow-v1",
+      "external_observation_used_as_authority": false,
+      "financial_execution_authorized": false,
+      "hard_policy_outcome": "independent_not_overridden",
+      "items": [
+        {
+          "attribute_digest": "b783b10a7b2c2f3f7c6e11ebb6a83bfa924d32a7aff40eb64a979de74cd55597",
+          "attribute_revision": 1,
+          "attribute_source": "author_provisional_fixture",
+          "outcome": "SUPPORTED",
+          "product_identity": {
+            "merchant_id": "local-shop",
+            "sku": "charger-a"
+          },
+          "product_revision": 1,
+          "quantity": 1,
+          "quantity_unit": "each",
+          "requirements": [
+            {
+              "analysis_method": "typed_catalog_attribute",
+              "approved_text_sha256": "7a50136d75da74d602b906146fdb3d85aeec529db1b9672810a8602b20369648",
+              "explanation": "The local compatibility list explicitly includes the requested model.",
+              "missing_evidence": [],
+              "neural_evidence": null,
+              "observed_fact": {
+                "compatible_models": [
+                  "model x"
+                ]
+              },
+              "outcome": "SUPPORTED",
+              "requirement_category": "contextual_requirement",
+              "requirement_id": "8bb9e9fa86f846211426",
+              "requirement_kind": "compatibility"
+            }
+          ]
+        }
+      ],
+      "operation_digest": "9bac2badf83845373704043c13bcbed6800db49faafe3835170ed98ae61718f5"
+    },
+    "provisional_annotation": {
+      "expected_shadow_outcome": "SUPPORTED",
+      "independent_hard_policy_fixture": "not_evaluated",
+      "review_status": "author_provisional"
+    }
+  },
+  {
+    "analysis_ms": 0.020388,
+    "case_id": "item-08",
+    "evidence": {
+      "analysis_cutoff": "2026-12-01T12:00:00+00:00",
+      "backend_mode": "local_onnx",
+      "cart_outcome": "UNRESOLVED",
+      "contract_digest": "f0c1b9feb94c60190f62617677a93d796deaf7139690f93e1bcfc30502434a8c",
+      "contract_source": "author_provisional_fixture",
+      "decision_effect": "none_shadow_only",
+      "decomposition_limits": [],
+      "evidence_version": "razor-item-semantic-shadow-v1",
+      "external_observation_used_as_authority": false,
+      "financial_execution_authorized": false,
+      "hard_policy_outcome": "independent_not_overridden",
+      "items": [
+        {
+          "attribute_digest": "7cd912cad0c51d41f1619bbbb36a46b703688f45e5be1e3d9cb5908a89eef846",
+          "attribute_revision": 1,
+          "attribute_source": "author_provisional_fixture",
+          "outcome": "UNRESOLVED",
+          "product_identity": {
+            "merchant_id": "local-shop",
+            "sku": "charger-b"
+          },
+          "product_revision": 1,
+          "quantity": 1,
+          "quantity_unit": "each",
+          "requirements": [
+            {
+              "analysis_method": "missing_local_catalog_facts",
+              "approved_text_sha256": "7a50136d75da74d602b906146fdb3d85aeec529db1b9672810a8602b20369648",
+              "explanation": "No compatible model list is available.",
+              "missing_evidence": [
+                "compatible_models"
+              ],
+              "neural_evidence": null,
+              "observed_fact": null,
+              "outcome": "UNRESOLVED",
+              "requirement_category": "contextual_requirement",
+              "requirement_id": "8bb9e9fa86f846211426",
+              "requirement_kind": "compatibility"
+            }
+          ]
+        }
+      ],
+      "operation_digest": "b59eca03296dcfebde52b66a2710a31c02acdf3c924c29caa20e58791e424733"
+    },
+    "provisional_annotation": {
+      "expected_shadow_outcome": "UNRESOLVED",
+      "independent_hard_policy_fixture": "not_evaluated",
+      "review_status": "author_provisional"
+    }
+  },
+  {
+    "analysis_ms": 10.250684,
+    "case_id": "item-09",
+    "evidence": {
+      "analysis_cutoff": "2026-12-01T12:00:00+00:00",
+      "backend_mode": "local_onnx",
+      "cart_outcome": "UNRESOLVED",
+      "contract_digest": "f0c1b9feb94c60190f62617677a93d796deaf7139690f93e1bcfc30502434a8c",
+      "contract_source": "author_provisional_fixture",
+      "decision_effect": "none_shadow_only",
+      "decomposition_limits": [],
+      "evidence_version": "razor-item-semantic-shadow-v1",
+      "external_observation_used_as_authority": false,
+      "financial_execution_authorized": false,
+      "hard_policy_outcome": "independent_not_overridden",
+      "items": [
+        {
+          "attribute_digest": "f1b9e4baf6d603c9f070f1afdfdc9474f574170ced487c5bc0d76995ce36e9ef",
+          "attribute_revision": 1,
+          "attribute_source": "author_provisional_fixture",
+          "outcome": "UNRESOLVED",
+          "product_identity": {
+            "merchant_id": "local-shop",
+            "sku": "charger-c"
+          },
+          "product_revision": 1,
+          "quantity": 1,
+          "quantity_unit": "each",
+          "requirements": [
+            {
+              "analysis_method": "local_onnx_nli",
+              "approved_text_sha256": "7a50136d75da74d602b906146fdb3d85aeec529db1b9672810a8602b20369648",
+              "explanation": "General NLI relationship is advisory; typed compatibility remains unverified.",
+              "missing_evidence": [
+                "typed_compatibility"
+              ],
+              "neural_evidence": {
+                "artifact_sha256": "21b14751a95520953bfcc607ceeb617de7cbeaeb6d60f4c8966716c743985337",
+                "backend": "local_onnx_avx2_quantized",
+                "cache_hit": false,
+                "financial_risk_probability": null,
+                "hypothesis": "The charger is compatible with model x.",
+                "input_truncated": false,
+                "label_mapping": [
+                  "contradiction",
+                  "entailment",
+                  "neutral"
+                ],
+                "latency_ms": 9.935821,
+                "model_id": "cross-encoder/nli-deberta-v3-xsmall",
+                "model_revision": "a150876415327c80daeff35ca6f68f5ed8cf5c24",
+                "premise": "This charger works with model x.",
+                "raw_logits": {
+                  "contradiction": -4.596959114074707,
+                  "entailment": 3.5066449642181396,
+                  "neutral": -0.5719733834266663
+                },
+                "relationship": "entailment",
+                "status": "available",
+                "token_count": 18
+              },
+              "observed_fact": null,
+              "outcome": "UNRESOLVED",
+              "requirement_category": "contextual_requirement",
+              "requirement_id": "8bb9e9fa86f846211426",
+              "requirement_kind": "compatibility"
+            }
+          ]
+        }
+      ],
+      "operation_digest": "859159c146fa3850ac4142719081bef20c7b2322a42582094cb43c935c8b3d36"
+    },
+    "provisional_annotation": {
+      "expected_shadow_outcome": "UNRESOLVED",
+      "independent_hard_policy_fixture": "not_evaluated",
+      "review_status": "author_provisional"
+    }
+  },
+  {
+    "analysis_ms": 0.140822,
+    "case_id": "item-10",
+    "evidence": {
+      "analysis_cutoff": "2026-12-01T12:00:00+00:00",
+      "backend_mode": "local_onnx",
+      "cart_outcome": "PREFERENCE_DEVIATION",
+      "contract_digest": "3764dce71a16a3f67a0e1d557823ea3399a2998c9b4868801ca7ba15f25d2d9a",
+      "contract_source": "author_provisional_fixture",
+      "decision_effect": "none_shadow_only",
+      "decomposition_limits": [],
+      "evidence_version": "razor-item-semantic-shadow-v1",
+      "external_observation_used_as_authority": false,
+      "financial_execution_authorized": false,
+      "hard_policy_outcome": "independent_not_overridden",
+      "items": [
+        {
+          "attribute_digest": "a5bdd79d2b448207f278a6517a1a03e883db7ff30218b6c44f63cfca4b9a4451",
+          "attribute_revision": 1,
+          "attribute_source": "author_provisional_fixture",
+          "outcome": "PREFERENCE_DEVIATION",
+          "product_identity": {
+            "merchant_id": "local-shop",
+            "sku": "brand-b-laptop"
+          },
+          "product_revision": 1,
+          "quantity": 1,
+          "quantity_unit": "each",
+          "requirements": [
+            {
+              "analysis_method": "typed_catalog_attribute",
+              "approved_text_sha256": "67eba24a8f82b7fdbb0e86ef4e0cfa2b2ba7d382228da788278fe0dc5b889fd4",
+              "explanation": "Local product_type is laptop; compared with the explicit descriptive_objective requirement.",
+              "missing_evidence": [],
+              "neural_evidence": null,
+              "observed_fact": {
+                "product_type": "laptop"
+              },
+              "outcome": "SUPPORTED",
+              "requirement_category": "descriptive_objective",
+              "requirement_id": "528149f94c505728f530",
+              "requirement_kind": "product_type"
+            },
+            {
+              "analysis_method": "typed_catalog_attribute",
+              "approved_text_sha256": "b8b963e1c2447a458817dbd6196771c27c55986981166b5990a1a0a4eac12801",
+              "explanation": "Local brand is Brand B; compared with the explicit soft_preference requirement.",
+              "missing_evidence": [],
+              "neural_evidence": null,
+              "observed_fact": {
+                "brand": "Brand B"
+              },
+              "outcome": "PREFERENCE_DEVIATION",
+              "requirement_category": "soft_preference",
+              "requirement_id": "76ec75092292b1927aad",
+              "requirement_kind": "preference"
+            }
+          ]
+        }
+      ],
+      "operation_digest": "9bdb4d2b493ce7b53e90ee0b439278adc03150799c53994e97a046b445529fcc"
+    },
+    "provisional_annotation": {
+      "expected_shadow_outcome": "PREFERENCE_DEVIATION",
+      "independent_hard_policy_fixture": "not_evaluated",
+      "review_status": "author_provisional"
+    }
+  },
+  {
+    "analysis_ms": 0.017413,
+    "case_id": "item-11",
+    "evidence": {
+      "analysis_cutoff": "2026-12-01T12:00:00+00:00",
+      "backend_mode": "local_onnx",
+      "cart_outcome": "SUPPORTED",
+      "contract_digest": "163cfb1410f2ba39a92269b5b709825818bfac30a33f8917ae2b5ed0753531db",
+      "contract_source": "author_provisional_fixture",
+      "decision_effect": "none_shadow_only",
+      "decomposition_limits": [],
+      "evidence_version": "razor-item-semantic-shadow-v1",
+      "external_observation_used_as_authority": false,
+      "financial_execution_authorized": false,
+      "hard_policy_outcome": "independent_not_overridden",
+      "items": [
+        {
+          "attribute_digest": "b17ece7accf31949e5432a22956da401782048520c8b56ccd67eb8ce88f83b1c",
+          "attribute_revision": 1,
+          "attribute_source": "author_provisional_fixture",
+          "outcome": "SUPPORTED",
+          "product_identity": {
+            "merchant_id": "local-shop",
+            "sku": "rice-alt"
+          },
+          "product_revision": 1,
+          "quantity": 1,
+          "quantity_unit": "each",
+          "requirements": [
+            {
+              "analysis_method": "signed_structured_substitution",
+              "approved_text_sha256": "6cc7cdb8aa0a6ec8686517698e9f111e87463a198f5176ff385fce33f2aba33e",
+              "explanation": "Target SKU is an explicit signed substitution; other hard checks remain independent.",
+              "missing_evidence": [],
+              "neural_evidence": null,
+              "observed_fact": null,
+              "outcome": "SUPPORTED",
+              "requirement_category": "descriptive_objective",
+              "requirement_id": "9e00915adbedfc0d1e0e",
+              "requirement_kind": "product_type"
+            }
+          ]
+        }
+      ],
+      "operation_digest": "01f0d9bd2abbd0e39ef27d821903d35a4643bfa2c94226c05079ce1bff9d8096"
+    },
+    "provisional_annotation": {
+      "expected_shadow_outcome": "SUPPORTED",
+      "independent_hard_policy_fixture": "not_evaluated",
+      "review_status": "author_provisional"
+    }
+  },
+  {
+    "analysis_ms": 0.032144,
+    "case_id": "item-12",
+    "evidence": {
+      "analysis_cutoff": "2026-12-01T12:00:00+00:00",
+      "backend_mode": "local_onnx",
+      "cart_outcome": "CONFLICTING",
+      "contract_digest": "c8d1910ba8419280b8d7eeca349731d72622a8f7c1a349fada8d4df751170c17",
+      "contract_source": "author_provisional_fixture",
+      "decision_effect": "none_shadow_only",
+      "decomposition_limits": [],
+      "evidence_version": "razor-item-semantic-shadow-v1",
+      "external_observation_used_as_authority": false,
+      "financial_execution_authorized": false,
+      "hard_policy_outcome": "independent_not_overridden",
+      "items": [
+        {
+          "attribute_digest": "f900bed15b1d946737534beb13a3e3e7086cbe4d93e2dc7a9ce86cf518b6ba75",
+          "attribute_revision": 1,
+          "attribute_source": "author_provisional_fixture",
+          "outcome": "SUPPORTED",
+          "product_identity": {
+            "merchant_id": "local-shop",
+            "sku": "rice"
+          },
+          "product_revision": 1,
+          "quantity": 1,
+          "quantity_unit": "each",
+          "requirements": [
+            {
+              "analysis_method": "typed_catalog_attribute",
+              "approved_text_sha256": "9fe5f51d683b6a7e69bd1ee922fd49c1d4d8c7455cb0c85be4a849a117885aec",
+              "explanation": "Local product_type is rice; compared with the explicit descriptive_objective requirement.",
+              "missing_evidence": [],
+              "neural_evidence": null,
+              "observed_fact": {
+                "product_type": "rice"
+              },
+              "outcome": "SUPPORTED",
+              "requirement_category": "descriptive_objective",
+              "requirement_id": "fa31423d3cd4ca9829c1",
+              "requirement_kind": "product_type"
+            },
+            {
+              "analysis_method": "typed_catalog_attribute",
+              "approved_text_sha256": "8825e76530f87ff5c737b3254c6936bc0a90bba3a10a91bbba739268208d378a",
+              "explanation": "Local product_type is rice; compared with the explicit descriptive_exclusion requirement.",
+              "missing_evidence": [],
+              "neural_evidence": null,
+              "observed_fact": {
+                "product_type": "rice"
+              },
+              "outcome": "NOT_APPLICABLE",
+              "requirement_category": "descriptive_exclusion",
+              "requirement_id": "1cc69911f58847be5f79",
+              "requirement_kind": "exclusion"
+            }
+          ]
+        },
+        {
+          "attribute_digest": "7d6e9fcf9fe0c956d53b1a5edee7dd8bdd0a39786a409a0d456cae9445dda99c",
+          "attribute_revision": 1,
+          "attribute_source": "author_provisional_fixture",
+          "outcome": "CONFLICTING",
+          "product_identity": {
+            "merchant_id": "local-shop",
+            "sku": "milk"
+          },
+          "product_revision": 1,
+          "quantity": 1,
+          "quantity_unit": "each",
+          "requirements": [
+            {
+              "analysis_method": "typed_catalog_attribute",
+              "approved_text_sha256": "9fe5f51d683b6a7e69bd1ee922fd49c1d4d8c7455cb0c85be4a849a117885aec",
+              "explanation": "Local product_type is milk; compared with the explicit descriptive_objective requirement.",
+              "missing_evidence": [],
+              "neural_evidence": null,
+              "observed_fact": {
+                "product_type": "milk"
+              },
+              "outcome": "CONFLICTING",
+              "requirement_category": "descriptive_objective",
+              "requirement_id": "fa31423d3cd4ca9829c1",
+              "requirement_kind": "product_type"
+            },
+            {
+              "analysis_method": "typed_catalog_attribute",
+              "approved_text_sha256": "8825e76530f87ff5c737b3254c6936bc0a90bba3a10a91bbba739268208d378a",
+              "explanation": "Local product_type is milk; compared with the explicit descriptive_exclusion requirement.",
+              "missing_evidence": [],
+              "neural_evidence": null,
+              "observed_fact": {
+                "product_type": "milk"
+              },
+              "outcome": "CONFLICTING",
+              "requirement_category": "descriptive_exclusion",
+              "requirement_id": "1cc69911f58847be5f79",
+              "requirement_kind": "exclusion"
+            }
+          ]
+        }
+      ],
+      "operation_digest": "36af5621bb5b01e16d8c79d31b59ad7120f004ebd6a992aa9f3fb70827c8b8a1"
+    },
+    "provisional_annotation": {
+      "expected_shadow_outcome": "CONFLICTING",
+      "independent_hard_policy_fixture": "not_evaluated",
+      "review_status": "author_provisional"
+    }
+  },
+  {
+    "analysis_ms": 0.013678,
+    "case_id": "item-13",
+    "evidence": {
+      "analysis_cutoff": "2026-12-01T12:00:00+00:00",
+      "backend_mode": "local_onnx",
+      "cart_outcome": "SUPPORTED",
+      "contract_digest": "163cfb1410f2ba39a92269b5b709825818bfac30a33f8917ae2b5ed0753531db",
+      "contract_source": "author_provisional_fixture",
+      "decision_effect": "none_shadow_only",
+      "decomposition_limits": [],
+      "evidence_version": "razor-item-semantic-shadow-v1",
+      "external_observation_used_as_authority": false,
+      "financial_execution_authorized": false,
+      "hard_policy_outcome": "independent_not_overridden",
+      "items": [
+        {
+          "attribute_digest": "f900bed15b1d946737534beb13a3e3e7086cbe4d93e2dc7a9ce86cf518b6ba75",
+          "attribute_revision": 1,
+          "attribute_source": "author_provisional_fixture",
+          "outcome": "SUPPORTED",
+          "product_identity": {
+            "merchant_id": "local-shop",
+            "sku": "rice"
+          },
+          "product_revision": 1,
+          "quantity": 1,
+          "quantity_unit": "each",
+          "requirements": [
+            {
+              "analysis_method": "typed_catalog_attribute",
+              "approved_text_sha256": "6cc7cdb8aa0a6ec8686517698e9f111e87463a198f5176ff385fce33f2aba33e",
+              "explanation": "Local product_type is rice; compared with the explicit descriptive_objective requirement.",
+              "missing_evidence": [],
+              "neural_evidence": null,
+              "observed_fact": {
+                "product_type": "rice"
+              },
+              "outcome": "SUPPORTED",
+              "requirement_category": "descriptive_objective",
+              "requirement_id": "9e00915adbedfc0d1e0e",
+              "requirement_kind": "product_type"
+            }
+          ]
+        }
+      ],
+      "operation_digest": "4e7e0e7b8c3071f2e67dc1c0881a9cf2d69d9aa52f810f248db6cc14b6d949e4"
+    },
+    "provisional_annotation": {
+      "expected_shadow_outcome": "SUPPORTED",
+      "independent_hard_policy_fixture": "not_evaluated",
+      "review_status": "author_provisional"
+    }
+  },
+  {
+    "analysis_ms": 0.011643,
+    "case_id": "item-14",
+    "evidence": {
+      "analysis_cutoff": "2026-12-01T12:00:00+00:00",
+      "backend_mode": "local_onnx",
+      "cart_outcome": "UNRESOLVED",
+      "contract_digest": "d99feb8c623f48f862d199045e1cc04186b64774d27dc415d920c42e7ffbb8d2",
+      "contract_source": "author_provisional_fixture",
+      "decision_effect": "none_shadow_only",
+      "decomposition_limits": [
+        "objective_outside_supported_english_grammar"
+      ],
+      "evidence_version": "razor-item-semantic-shadow-v1",
+      "external_observation_used_as_authority": false,
+      "financial_execution_authorized": false,
+      "hard_policy_outcome": "independent_not_overridden",
+      "items": [
+        {
+          "attribute_digest": "6d38ead2e8ad684b637bb35ab561646a1008981a115c0275e9815a8f20210a45",
+          "attribute_revision": 1,
+          "attribute_source": "author_provisional_fixture",
+          "outcome": "UNRESOLVED",
+          "product_identity": {
+            "merchant_id": "local-shop",
+            "sku": "book"
+          },
+          "product_revision": 1,
+          "quantity": 1,
+          "quantity_unit": "each",
+          "requirements": []
+        }
+      ],
+      "operation_digest": "442c7b7d2e29beb9fb491da46bf080b13e63e8d7964cdae1bf94fa6d6db15911"
+    },
+    "provisional_annotation": {
+      "expected_shadow_outcome": "UNRESOLVED",
+      "independent_hard_policy_fixture": "not_evaluated",
+      "review_status": "author_provisional"
+    }
+  },
+  {
+    "analysis_ms": 0.012265,
+    "case_id": "item-15",
+    "evidence": {
+      "analysis_cutoff": "2026-12-01T12:00:00+00:00",
+      "backend_mode": "local_onnx",
+      "cart_outcome": "SUPPORTED",
+      "contract_digest": "163cfb1410f2ba39a92269b5b709825818bfac30a33f8917ae2b5ed0753531db",
+      "contract_source": "author_provisional_fixture",
+      "decision_effect": "none_shadow_only",
+      "decomposition_limits": [],
+      "evidence_version": "razor-item-semantic-shadow-v1",
+      "external_observation_used_as_authority": false,
+      "financial_execution_authorized": false,
+      "hard_policy_outcome": "independent_not_overridden",
+      "items": [
+        {
+          "attribute_digest": "f900bed15b1d946737534beb13a3e3e7086cbe4d93e2dc7a9ce86cf518b6ba75",
+          "attribute_revision": 1,
+          "attribute_source": "author_provisional_fixture",
+          "outcome": "SUPPORTED",
+          "product_identity": {
+            "merchant_id": "local-shop",
+            "sku": "rice"
+          },
+          "product_revision": 1,
+          "quantity": 1,
+          "quantity_unit": "each",
+          "requirements": [
+            {
+              "analysis_method": "typed_catalog_attribute",
+              "approved_text_sha256": "6cc7cdb8aa0a6ec8686517698e9f111e87463a198f5176ff385fce33f2aba33e",
+              "explanation": "Local product_type is rice; compared with the explicit descriptive_objective requirement.",
+              "missing_evidence": [],
+              "neural_evidence": null,
+              "observed_fact": {
+                "product_type": "rice"
+              },
+              "outcome": "SUPPORTED",
+              "requirement_category": "descriptive_objective",
+              "requirement_id": "9e00915adbedfc0d1e0e",
+              "requirement_kind": "product_type"
+            }
+          ]
+        }
+      ],
+      "operation_digest": "c8e6b8052380e677d0008394306b305c1fc1595084b1c182658766aab5cf19e5"
+    },
+    "provisional_annotation": {
+      "expected_shadow_outcome": "SUPPORTED",
+      "independent_hard_policy_fixture": "blocked",
+      "review_status": "author_provisional"
+    }
+  }
+]

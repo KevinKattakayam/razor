@@ -1,0 +1,42 @@
+{
+  "a6_package.json": {
+    "valid": true,
+    "reason": "local_content_integrity_verified",
+    "limitations": [
+      "A rehashed replacement needs comparison with a trusted stored package digest.",
+      "Integrity does not prove external authenticity or legal admissibility."
+    ]
+  },
+  "beneficiary_package.json": {
+    "valid": true,
+    "reason": "local_content_integrity_verified",
+    "limitations": [
+      "A rehashed replacement needs comparison with a trusted stored package digest.",
+      "Integrity does not prove external authenticity or legal admissibility."
+    ]
+  },
+  "duplicate_package.json": {
+    "valid": true,
+    "reason": "local_content_integrity_verified",
+    "limitations": [
+      "A rehashed replacement needs comparison with a trusted stored package digest.",
+      "Integrity does not prove external authenticity or legal admissibility."
+    ]
+  },
+  "provider_package.json": {
+    "valid": true,
+    "reason": "local_content_integrity_verified",
+    "limitations": [
+      "A rehashed replacement needs comparison with a trusted stored package digest.",
+      "Integrity does not prove external authenticity or legal admissibility."
+    ]
+  },
+  "provider_reversal_package.json": {
+    "valid": true,
+    "reason": "local_content_integrity_verified",
+    "limitations": [
+      "A rehashed replacement needs comparison with a trusted stored package digest.",
+      "Integrity does not prove external authenticity or legal admissibility."
+    ]
+  }
+}

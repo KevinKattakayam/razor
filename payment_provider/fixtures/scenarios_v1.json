@@ -1,0 +1,29 @@
+{
+  "fixture_version": "razor-payout-offline-fixtures-v1",
+  "classification": "synthetic_not_real_razorpay_responses",
+  "source_account_number": "0000000000000000",
+  "provider_account_id": "acc_fixtureA",
+  "fund_account_id": "fa_fixtureA",
+  "transport_plans": [
+    "processing",
+    "processed",
+    "timeout_before_accept",
+    "timeout_after_accept",
+    "auth_error",
+    "rate_limit"
+  ],
+  "states": [
+    "pending",
+    "queued",
+    "scheduled",
+    "processing",
+    "processed",
+    "failed",
+    "reversed",
+    "cancelled",
+    "rejected"
+  ],
+  "signature": "HMAC-SHA256 over original raw bytes using synthetic local secret",
+  "idempotency_header": "X-Payout-Idempotency",
+  "event_identity_header": "x-razorpay-event-id"
+}

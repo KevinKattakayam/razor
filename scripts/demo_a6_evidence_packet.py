@@ -12,7 +12,6 @@ from layer2_detector.model import BehavioralRiskModel
 from layer3_intent.detector import IntentIntegrityDetector
 from layer4_evidence.actions import apply_auto_response
 from layer4_evidence.assembler import EvidenceAssembler
-from layer4_evidence.narrative import generate_narrative
 from layer4_evidence.store import EvidenceStore
 
 def main():
@@ -38,16 +37,16 @@ def main():
     assembler = EvidenceAssembler(); packet = assembler.assemble(transaction=txn, mandate_snapshot=mandates_by_id[txn["mandate_id"]], layer1=l1, layer2=l2, layer3=l3, session_timeline=timeline, fulfillment_evidence=[{"type":"simulated_order_record", "reference":txn["transaction_id"], "status":"not_fulfilled_due_to_risk_hold"}])
     store = EvidenceStore(ROOT / "results/evidence_audit.sqlite"); store.save_packet(packet.to_dict())
     packet.auto_responder = apply_auto_response(packet.to_dict(), razorpay_client=None, store=store)
-    packet.narrative = generate_narrative(packet.to_dict())
+    packet.narrative = {"status": "not_generated"}
     output = ROOT / "results/a6_evidence_packet.json"; output.write_text(json.dumps(packet.to_dict(), indent=2, default=str) + "\n")
     print("\n" + "=" * 88); print(" A6 → LAYER 4 EVIDENCE PACKET (full worked example)"); print("=" * 88)
     print(f"Transaction: {txn['transaction_id']} | Cart: {txn['cart_items']}")
     print(f"Layer 1: {l1['verdict'].upper()} — mandate authority is intact")
     print(f"Layer 2: {l2['verdict'].upper()} — behavioral score {l2['risk_score']}")
     print(f"Layer 3: {l3['verdict'].upper()} — signals {', '.join(l3['signals_triggered'])}")
-    print(f"Liability: {packet.liability_determination} — {packet.liability_reason}")
+    print(f"Routing recommendation: {packet.liability_determination} — {packet.liability_reason}")
     print(f"Action: {packet.auto_responder['status']} ({packet.auto_responder.get('reason', '')})")
-    print(f"Narrative: {packet.narrative['status']} (exact prompt retained in packet)")
+    print(f"Narrative: {packet.narrative['status']}")
     print(f"Packet written: {output}"); print("=" * 88 + "\n")
 
 if __name__ == "__main__": main()

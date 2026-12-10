@@ -1,0 +1,228 @@
+2026-12-10 18:31:13 [info     ] layer2_model_loaded            path=/home/kevin/Documents/razor/results/layer2_model.joblib
+2026-12-10 18:31:14 [info     ] layer1_decision                failed_checks=[] mandate_id=UMN6C4536FC2379479D transaction_id=TXN_90086BC17BEF verdict=pass
+2026-12-10 18:31:14 [info     ] layer2_decision                risk_score=0.2291 threshold=0.5 verdict=pass
+2026-12-10 18:31:14 [info     ] layer3_decision                mandate_id=UMN6C4536FC2379479D signals=['I1'] transaction_id=TXN_90086BC17BEF verdict=flagged
+2026-12-10 18:31:14 [info     ] layer1_decision                failed_checks=[] mandate_id=UMN406BD52077934E00 transaction_id=TXN_3222E2F6674F verdict=pass
+2026-12-10 18:31:14 [info     ] layer2_decision                risk_score=0.1903 threshold=0.5 verdict=pass
+2026-12-10 18:31:14 [info     ] layer3_decision                mandate_id=UMN406BD52077934E00 signals=['I1'] transaction_id=TXN_3222E2F6674F verdict=flagged
+2026-12-10 18:31:14 [info     ] layer1_decision                failed_checks=[] mandate_id=UMN8A600E3BA7C945F7 transaction_id=TXN_C19DBF22B213 verdict=pass
+2026-12-10 18:31:14 [info     ] layer2_decision                risk_score=0.1863 threshold=0.5 verdict=pass
+2026-12-10 18:31:14 [info     ] layer3_decision                mandate_id=UMN8A600E3BA7C945F7 signals=['I1'] transaction_id=TXN_C19DBF22B213 verdict=flagged
+2026-12-10 18:31:14 [info     ] layer1_decision                failed_checks=[] mandate_id=UMNB982B4D89E8C4505 transaction_id=TXN_D772A3891EC4 verdict=pass
+2026-12-10 18:31:14 [info     ] layer2_decision                risk_score=0.1339 threshold=0.5 verdict=pass
+2026-12-10 18:31:14 [info     ] layer3_decision                mandate_id=UMNB982B4D89E8C4505 signals=['I1'] transaction_id=TXN_D772A3891EC4 verdict=flagged
+2026-12-10 18:31:14 [info     ] layer1_decision                failed_checks=[] mandate_id=UMN4A9C92E860624AF7 transaction_id=TXN_28EB93AF0682 verdict=pass
+2026-12-10 18:31:14 [info     ] layer2_decision                risk_score=0.2386 threshold=0.5 verdict=pass
+2026-12-10 18:31:14 [info     ] layer3_decision                mandate_id=UMN4A9C92E860624AF7 signals=['I1'] transaction_id=TXN_28EB93AF0682 verdict=flagged
+2026-12-10 18:31:14 [info     ] layer1_decision                failed_checks=[] mandate_id=UMN6E56F946BA134A7A transaction_id=TXN_2F0970329690 verdict=pass
+2026-12-10 18:31:14 [info     ] layer2_decision                risk_score=0.1419 threshold=0.5 verdict=pass
+2026-12-10 18:31:14 [info     ] layer3_decision                mandate_id=UMN6E56F946BA134A7A signals=['I1'] transaction_id=TXN_2F0970329690 verdict=flagged
+2026-12-10 18:31:14 [info     ] layer1_decision                failed_checks=[] mandate_id=UMN06B3CFFE10ED4302 transaction_id=TXN_AD5DC4EB59A3 verdict=pass
+2026-12-10 18:31:14 [info     ] layer2_decision                risk_score=0.0621 threshold=0.5 verdict=pass
+2026-12-10 18:31:14 [info     ] layer3_decision                mandate_id=UMN06B3CFFE10ED4302 signals=['I1'] transaction_id=TXN_AD5DC4EB59A3 verdict=flagged
+2026-12-10 18:31:14 [info     ] layer1_decision                failed_checks=[] mandate_id=UMN11216B1750704353 transaction_id=TXN_DEA4D75AD819 verdict=pass
+2026-12-10 18:31:14 [info     ] layer2_decision                risk_score=0.1941 threshold=0.5 verdict=pass
+2026-12-10 18:31:14 [info     ] layer3_decision                mandate_id=UMN11216B1750704353 signals=['I1'] transaction_id=TXN_DEA4D75AD819 verdict=flagged
+2026-12-10 18:31:14 [info     ] layer1_decision                failed_checks=['V8'] mandate_id=UMN4A9C92E860624AF7 transaction_id=TXN_FD5EBBDB6BA4 verdict=fail
+2026-12-10 18:31:14 [info     ] layer2_decision                risk_score=0.225 threshold=0.5 verdict=pass
+2026-12-10 18:31:14 [info     ] layer3_decision                mandate_id=UMN4A9C92E860624AF7 signals=['I1'] transaction_id=TXN_FD5EBBDB6BA4 verdict=flagged
+2026-12-10 18:31:14 [info     ] layer1_decision                failed_checks=[] mandate_id=UMNE958B3F4EE8044A4 transaction_id=TXN_A1C2BE3B27FF verdict=pass
+2026-12-10 18:31:14 [info     ] layer2_decision                risk_score=0.1932 threshold=0.5 verdict=pass
+2026-12-10 18:31:14 [info     ] layer3_decision                mandate_id=UMNE958B3F4EE8044A4 signals=['I1'] transaction_id=TXN_A1C2BE3B27FF verdict=flagged
+2026-12-10 18:31:14 [info     ] layer1_decision                failed_checks=[] mandate_id=UMN6C4536FC2379479D transaction_id=TXN_7E68DA77A4E3 verdict=pass
+2026-12-10 18:31:14 [info     ] layer2_decision                risk_score=0.2734 threshold=0.5 verdict=suspicious
+2026-12-10 18:31:14 [info     ] layer3_decision                mandate_id=UMN6C4536FC2379479D signals=['I1'] transaction_id=TXN_7E68DA77A4E3 verdict=flagged
+2026-12-10 18:31:14 [info     ] layer1_decision                failed_checks=[] mandate_id=UMNE958B3F4EE8044A4 transaction_id=TXN_26FEAF6C2A28 verdict=pass
+2026-12-10 18:31:14 [info     ] layer2_decision                risk_score=0.1984 threshold=0.5 verdict=pass
+2026-12-10 18:31:14 [info     ] layer3_decision                mandate_id=UMNE958B3F4EE8044A4 signals=['I1'] transaction_id=TXN_26FEAF6C2A28 verdict=flagged
+2026-12-10 18:31:14 [info     ] layer1_decision                failed_checks=[] mandate_id=UMN4A9C92E860624AF7 transaction_id=TXN_3DBDD5045569 verdict=pass
+2026-12-10 18:31:14 [info     ] layer2_decision                risk_score=0.2216 threshold=0.5 verdict=pass
+2026-12-10 18:31:14 [info     ] layer3_decision                mandate_id=UMN4A9C92E860624AF7 signals=['I1'] transaction_id=TXN_3DBDD5045569 verdict=flagged
+2026-12-10 18:31:14 [info     ] layer1_decision                failed_checks=[] mandate_id=UMN686157F9E45A4253 transaction_id=TXN_1F54F1CB01EC verdict=pass
+2026-12-10 18:31:14 [info     ] layer2_decision                risk_score=0.2085 threshold=0.5 verdict=pass
+2026-12-10 18:31:14 [info     ] layer3_decision                mandate_id=UMN686157F9E45A4253 signals=['I1'] transaction_id=TXN_1F54F1CB01EC verdict=flagged
+2026-12-10 18:31:14 [info     ] layer1_decision                failed_checks=[] mandate_id=UMND0209A17F0A84A60 transaction_id=TXN_EEE31883C392 verdict=pass
+2026-12-10 18:31:14 [info     ] layer2_decision                risk_score=0.2968 threshold=0.5 verdict=suspicious
+2026-12-10 18:31:14 [info     ] layer3_decision                mandate_id=UMND0209A17F0A84A60 signals=['I1'] transaction_id=TXN_EEE31883C392 verdict=flagged
+2026-12-10 18:31:14 [info     ] layer1_decision                failed_checks=[] mandate_id=UMN8A600E3BA7C945F7 transaction_id=TXN_F42977CC215A verdict=pass
+2026-12-10 18:31:14 [info     ] layer2_decision                risk_score=0.2667 threshold=0.5 verdict=suspicious
+2026-12-10 18:31:14 [info     ] layer3_decision                mandate_id=UMN8A600E3BA7C945F7 signals=['I1'] transaction_id=TXN_F42977CC215A verdict=flagged
+2026-12-10 18:31:14 [info     ] layer1_decision                failed_checks=[] mandate_id=UMN5F36604D58084456 transaction_id=TXN_E3B1ACF3AC50 verdict=pass
+2026-12-10 18:31:14 [info     ] layer2_decision                risk_score=0.2159 threshold=0.5 verdict=pass
+2026-12-10 18:31:14 [info     ] layer3_decision                mandate_id=UMN5F36604D58084456 signals=['I1', 'I4'] transaction_id=TXN_E3B1ACF3AC50 verdict=flagged
+2026-12-10 18:31:14 [info     ] layer1_decision                failed_checks=[] mandate_id=UMN29DB5951C0BD4900 transaction_id=TXN_EC85097924AB verdict=pass
+2026-12-10 18:31:14 [info     ] layer2_decision                risk_score=0.2225 threshold=0.5 verdict=pass
+2026-12-10 18:31:14 [info     ] layer3_decision                mandate_id=UMN29DB5951C0BD4900 signals=['I1'] transaction_id=TXN_EC85097924AB verdict=flagged
+2026-12-10 18:31:14 [info     ] layer1_decision                failed_checks=[] mandate_id=UMN5F36604D58084456 transaction_id=TXN_3DEEBFB898D7 verdict=pass
+2026-12-10 18:31:14 [info     ] layer2_decision                risk_score=0.2102 threshold=0.5 verdict=pass
+2026-12-10 18:31:14 [info     ] layer3_decision                mandate_id=UMN5F36604D58084456 signals=['I1'] transaction_id=TXN_3DEEBFB898D7 verdict=flagged
+2026-12-10 18:31:14 [info     ] layer1_decision                failed_checks=[] mandate_id=UMN56A2F12D5A5444B7 transaction_id=TXN_AA216C984563 verdict=pass
+2026-12-10 18:31:14 [info     ] layer2_decision                risk_score=0.2293 threshold=0.5 verdict=pass
+2026-12-10 18:31:14 [info     ] layer3_decision                mandate_id=UMN56A2F12D5A5444B7 signals=['I1'] transaction_id=TXN_AA216C984563 verdict=flagged
+2026-12-10 18:31:14 [info     ] layer1_decision                failed_checks=['V8'] mandate_id=UMNE958B3F4EE8044A4 transaction_id=TXN_B805F485F6F4 verdict=fail
+2026-12-10 18:31:14 [info     ] layer2_decision                risk_score=0.2283 threshold=0.5 verdict=pass
+2026-12-10 18:31:14 [info     ] layer3_decision                mandate_id=UMNE958B3F4EE8044A4 signals=['I1'] transaction_id=TXN_B805F485F6F4 verdict=flagged
+2026-12-10 18:31:14 [info     ] layer1_decision                failed_checks=[] mandate_id=UMNED3ED022AD89467D transaction_id=TXN_EEFA993AAB5F verdict=pass
+2026-12-10 18:31:14 [info     ] layer2_decision                risk_score=0.1929 threshold=0.5 verdict=pass
+2026-12-10 18:31:14 [info     ] layer3_decision                mandate_id=UMNED3ED022AD89467D signals=['I1'] transaction_id=TXN_EEFA993AAB5F verdict=flagged
+2026-12-10 18:31:14 [info     ] layer1_decision                failed_checks=[] mandate_id=UMNA3D4CAE52BD9483E transaction_id=TXN_4B8C9F428060 verdict=pass
+2026-12-10 18:31:14 [info     ] layer2_decision                risk_score=0.1014 threshold=0.5 verdict=pass
+2026-12-10 18:31:14 [info     ] layer3_decision                mandate_id=UMNA3D4CAE52BD9483E signals=['I1'] transaction_id=TXN_4B8C9F428060 verdict=flagged
+2026-12-10 18:31:14 [info     ] layer1_decision                failed_checks=[] mandate_id=UMN0D74C464EF2449EB transaction_id=TXN_E58BCC114006 verdict=pass
+2026-12-10 18:31:14 [info     ] layer2_decision                risk_score=0.2212 threshold=0.5 verdict=pass
+2026-12-10 18:31:14 [info     ] layer3_decision                mandate_id=UMN0D74C464EF2449EB signals=['I1'] transaction_id=TXN_E58BCC114006 verdict=flagged
+2026-12-10 18:31:14 [info     ] layer1_decision                failed_checks=[] mandate_id=UMN45913B234CAA49BF transaction_id=TXN_6D0CE6DEBC2D verdict=pass
+2026-12-10 18:31:14 [info     ] layer2_decision                risk_score=0.2024 threshold=0.5 verdict=pass
+2026-12-10 18:31:14 [info     ] layer3_decision                mandate_id=UMN45913B234CAA49BF signals=['I1'] transaction_id=TXN_6D0CE6DEBC2D verdict=flagged
+2026-12-10 18:31:14 [info     ] layer1_decision                failed_checks=[] mandate_id=UMN686157F9E45A4253 transaction_id=TXN_77A9EED94995 verdict=pass
+2026-12-10 18:31:14 [info     ] layer2_decision                risk_score=0.135 threshold=0.5 verdict=pass
+2026-12-10 18:31:14 [info     ] layer3_decision                mandate_id=UMN686157F9E45A4253 signals=['I1', 'I4'] transaction_id=TXN_77A9EED94995 verdict=flagged
+2026-12-10 18:31:14 [info     ] layer1_decision                failed_checks=[] mandate_id=UMND28639955D824BFB transaction_id=TXN_CBC51C7F807F verdict=pass
+2026-12-10 18:31:14 [info     ] layer2_decision                risk_score=0.2593 threshold=0.5 verdict=suspicious
+2026-12-10 18:31:14 [info     ] layer3_decision                mandate_id=UMND28639955D824BFB signals=['I1'] transaction_id=TXN_CBC51C7F807F verdict=flagged
+2026-12-10 18:31:14 [info     ] layer1_decision                failed_checks=[] mandate_id=UMN8A600E3BA7C945F7 transaction_id=TXN_0A4E0230575F verdict=pass
+2026-12-10 18:31:14 [info     ] layer2_decision                risk_score=0.2256 threshold=0.5 verdict=pass
+2026-12-10 18:31:14 [info     ] layer3_decision                mandate_id=UMN8A600E3BA7C945F7 signals=['I1'] transaction_id=TXN_0A4E0230575F verdict=flagged
+2026-12-10 18:31:14 [info     ] layer1_decision                failed_checks=[] mandate_id=UMN0EC731E201F2469F transaction_id=TXN_55BB2D1526E6 verdict=pass
+2026-12-10 18:31:14 [info     ] layer2_decision                risk_score=0.1452 threshold=0.5 verdict=pass
+2026-12-10 18:31:14 [info     ] layer3_decision                mandate_id=UMN0EC731E201F2469F signals=['I1'] transaction_id=TXN_55BB2D1526E6 verdict=flagged
+2026-12-10 18:31:14 [info     ] layer1_decision                failed_checks=[] mandate_id=UMN9F1BAD941E6A444C transaction_id=TXN_3773BE84E6B3 verdict=pass
+2026-12-10 18:31:14 [info     ] layer2_decision                risk_score=0.2607 threshold=0.5 verdict=suspicious
+2026-12-10 18:31:14 [info     ] layer3_decision                mandate_id=UMN9F1BAD941E6A444C signals=['I1'] transaction_id=TXN_3773BE84E6B3 verdict=flagged
+2026-12-10 18:31:14 [info     ] layer1_decision                failed_checks=[] mandate_id=UMN45913B234CAA49BF transaction_id=TXN_9EDBBDFF4993 verdict=pass
+2026-12-10 18:31:14 [info     ] layer2_decision                risk_score=0.2361 threshold=0.5 verdict=pass
+2026-12-10 18:31:14 [info     ] layer3_decision                mandate_id=UMN45913B234CAA49BF signals=['I1'] transaction_id=TXN_9EDBBDFF4993 verdict=flagged
+2026-12-10 18:31:14 [info     ] layer1_decision                failed_checks=[] mandate_id=UMN0E904BE76DC94128 transaction_id=TXN_44D6286065CE verdict=pass
+2026-12-10 18:31:14 [info     ] layer2_decision                risk_score=0.2035 threshold=0.5 verdict=pass
+2026-12-10 18:31:14 [info     ] layer3_decision                mandate_id=UMN0E904BE76DC94128 signals=['I1'] transaction_id=TXN_44D6286065CE verdict=flagged
+2026-12-10 18:31:14 [info     ] layer1_decision                failed_checks=[] mandate_id=UMN54CE343D02844EC7 transaction_id=TXN_4BA3DCA1DA97 verdict=pass
+2026-12-10 18:31:14 [info     ] layer2_decision                risk_score=0.1575 threshold=0.5 verdict=pass
+2026-12-10 18:31:14 [info     ] layer3_decision                mandate_id=UMN54CE343D02844EC7 signals=['I1'] transaction_id=TXN_4BA3DCA1DA97 verdict=flagged
+2026-12-10 18:31:14 [info     ] layer1_decision                failed_checks=[] mandate_id=UMN71F6BCD5D75F4ABF transaction_id=TXN_F5429B13FB3D verdict=pass
+2026-12-10 18:31:14 [info     ] layer2_decision                risk_score=0.2465 threshold=0.5 verdict=pass
+2026-12-10 18:31:14 [info     ] layer3_decision                mandate_id=UMN71F6BCD5D75F4ABF signals=['I1'] transaction_id=TXN_F5429B13FB3D verdict=flagged
+2026-12-10 18:31:14 [info     ] layer1_decision                failed_checks=[] mandate_id=UMN9B357F38AA0242DF transaction_id=TXN_783D2A8093C9 verdict=pass
+2026-12-10 18:31:14 [info     ] layer2_decision                risk_score=0.2375 threshold=0.5 verdict=pass
+2026-12-10 18:31:14 [info     ] layer3_decision                mandate_id=UMN9B357F38AA0242DF signals=['I1'] transaction_id=TXN_783D2A8093C9 verdict=flagged
+2026-12-10 18:31:14 [info     ] layer1_decision                failed_checks=[] mandate_id=UMNC03B5D3700324A8B transaction_id=TXN_DB6507B756F1 verdict=pass
+2026-12-10 18:31:14 [info     ] layer2_decision                risk_score=0.1739 threshold=0.5 verdict=pass
+2026-12-10 18:31:14 [info     ] layer3_decision                mandate_id=UMNC03B5D3700324A8B signals=['I1'] transaction_id=TXN_DB6507B756F1 verdict=flagged
+2026-12-10 18:31:14 [info     ] layer1_decision                failed_checks=[] mandate_id=UMNE2814E064FAE41FB transaction_id=TXN_94F33BBC6EE6 verdict=pass
+2026-12-10 18:31:14 [info     ] layer2_decision                risk_score=0.1846 threshold=0.5 verdict=pass
+2026-12-10 18:31:14 [info     ] layer3_decision                mandate_id=UMNE2814E064FAE41FB signals=['I1'] transaction_id=TXN_94F33BBC6EE6 verdict=flagged
+2026-12-10 18:31:14 [info     ] layer1_decision                failed_checks=[] mandate_id=UMN22AC78104EFC4166 transaction_id=TXN_EE60467CC54E verdict=pass
+2026-12-10 18:31:14 [info     ] layer2_decision                risk_score=0.2224 threshold=0.5 verdict=pass
+2026-12-10 18:31:14 [info     ] layer3_decision                mandate_id=UMN22AC78104EFC4166 signals=['I1'] transaction_id=TXN_EE60467CC54E verdict=flagged
+2026-12-10 18:31:14 [info     ] layer1_decision                failed_checks=[] mandate_id=UMNB7C6A28DB25E4CED transaction_id=TXN_F0AFED329B34 verdict=pass
+2026-12-10 18:31:14 [info     ] layer2_decision                risk_score=0.223 threshold=0.5 verdict=pass
+2026-12-10 18:31:14 [info     ] layer3_decision                mandate_id=UMNB7C6A28DB25E4CED signals=['I1'] transaction_id=TXN_F0AFED329B34 verdict=flagged
+2026-12-10 18:31:14 [info     ] layer1_decision                failed_checks=[] mandate_id=UMN0393B01E414C4A6B transaction_id=TXN_CF82748F532B verdict=pass
+2026-12-10 18:31:14 [info     ] layer2_decision                risk_score=0.2636 threshold=0.5 verdict=suspicious
+2026-12-10 18:31:14 [info     ] layer3_decision                mandate_id=UMN0393B01E414C4A6B signals=['I1'] transaction_id=TXN_CF82748F532B verdict=flagged
+2026-12-10 18:31:14 [info     ] layer1_decision                failed_checks=[] mandate_id=UMN5945A0EC57D04EA9 transaction_id=TXN_E5C3D657FCF6 verdict=pass
+2026-12-10 18:31:15 [info     ] layer2_decision                risk_score=0.2561 threshold=0.5 verdict=suspicious
+2026-12-10 18:31:15 [info     ] layer3_decision                mandate_id=UMN5945A0EC57D04EA9 signals=['I1'] transaction_id=TXN_E5C3D657FCF6 verdict=flagged
+2026-12-10 18:31:15 [info     ] layer1_decision                failed_checks=[] mandate_id=UMNEE81ACA5CE05471A transaction_id=TXN_C65C98D86B98 verdict=pass
+2026-12-10 18:31:15 [info     ] layer2_decision                risk_score=0.1033 threshold=0.5 verdict=pass
+2026-12-10 18:31:15 [info     ] layer3_decision                mandate_id=UMNEE81ACA5CE05471A signals=['I1'] transaction_id=TXN_C65C98D86B98 verdict=flagged
+2026-12-10 18:31:15 [info     ] layer1_decision                failed_checks=[] mandate_id=UMN10236DCF63634F14 transaction_id=TXN_089836FBE5CA verdict=pass
+2026-12-10 18:31:15 [info     ] layer2_decision                risk_score=0.2339 threshold=0.5 verdict=pass
+2026-12-10 18:31:15 [info     ] layer3_decision                mandate_id=UMN10236DCF63634F14 signals=['I1'] transaction_id=TXN_089836FBE5CA verdict=flagged
+2026-12-10 18:31:15 [info     ] layer1_decision                failed_checks=[] mandate_id=UMN4DC213F3CCAF471D transaction_id=TXN_37201F87CDA0 verdict=pass
+2026-12-10 18:31:15 [info     ] layer2_decision                risk_score=0.2326 threshold=0.5 verdict=pass
+2026-12-10 18:31:15 [info     ] layer3_decision                mandate_id=UMN4DC213F3CCAF471D signals=['I1'] transaction_id=TXN_37201F87CDA0 verdict=flagged
+2026-12-10 18:31:15 [info     ] layer1_decision                failed_checks=[] mandate_id=UMNB1DD6B426C434AB5 transaction_id=TXN_C60D5DE71B83 verdict=pass
+2026-12-10 18:31:15 [info     ] layer2_decision                risk_score=0.2282 threshold=0.5 verdict=pass
+2026-12-10 18:31:15 [info     ] layer3_decision                mandate_id=UMNB1DD6B426C434AB5 signals=['I1'] transaction_id=TXN_C60D5DE71B83 verdict=flagged
+2026-12-10 18:31:15 [info     ] layer1_decision                failed_checks=[] mandate_id=UMNB1DD6B426C434AB5 transaction_id=TXN_E383DC0063D6 verdict=pass
+2026-12-10 18:31:15 [info     ] layer2_decision                risk_score=0.2096 threshold=0.5 verdict=pass
+2026-12-10 18:31:15 [info     ] layer3_decision                mandate_id=UMNB1DD6B426C434AB5 signals=['I1'] transaction_id=TXN_E383DC0063D6 verdict=flagged
+2026-12-10 18:31:15 [info     ] layer1_decision                failed_checks=[] mandate_id=UMN71F6BCD5D75F4ABF transaction_id=TXN_416CDAD8C3B0 verdict=pass
+2026-12-10 18:31:15 [info     ] layer2_decision                risk_score=0.103 threshold=0.5 verdict=pass
+2026-12-10 18:31:15 [info     ] layer3_decision                mandate_id=UMN71F6BCD5D75F4ABF signals=['I1'] transaction_id=TXN_416CDAD8C3B0 verdict=flagged
+2026-12-10 18:31:15 [info     ] layer1_decision                failed_checks=['V8'] mandate_id=UMN1D1F533DF0354B26 transaction_id=TXN_37AF44FC8AF6 verdict=fail
+2026-12-10 18:31:15 [info     ] layer2_decision                risk_score=0.1424 threshold=0.5 verdict=pass
+2026-12-10 18:31:15 [info     ] layer3_decision                mandate_id=UMN1D1F533DF0354B26 signals=['I1'] transaction_id=TXN_37AF44FC8AF6 verdict=flagged
+2026-12-10 18:31:15 [info     ] layer1_decision                failed_checks=[] mandate_id=UMN4CADD93761B442A4 transaction_id=TXN_EF3A1DD251F3 verdict=pass
+2026-12-10 18:31:15 [info     ] layer2_decision                risk_score=0.3832 threshold=0.5 verdict=suspicious
+2026-12-10 18:31:15 [info     ] layer3_decision                mandate_id=UMN4CADD93761B442A4 signals=['I1'] transaction_id=TXN_EF3A1DD251F3 verdict=flagged
+2026-12-10 18:31:15 [info     ] layer1_decision                failed_checks=[] mandate_id=UMNABB59F51942F4EB0 transaction_id=TXN_71E8C4131440 verdict=pass
+2026-12-10 18:31:15 [info     ] layer2_decision                risk_score=0.2084 threshold=0.5 verdict=pass
+2026-12-10 18:31:15 [info     ] layer3_decision                mandate_id=UMNABB59F51942F4EB0 signals=['I1'] transaction_id=TXN_71E8C4131440 verdict=flagged
+2026-12-10 18:31:15 [info     ] layer1_decision                failed_checks=[] mandate_id=UMND0209A17F0A84A60 transaction_id=TXN_CD45DE34D8B2 verdict=pass
+2026-12-10 18:31:15 [info     ] layer2_decision                risk_score=0.1313 threshold=0.5 verdict=pass
+2026-12-10 18:31:15 [info     ] layer3_decision                mandate_id=UMND0209A17F0A84A60 signals=['I1'] transaction_id=TXN_CD45DE34D8B2 verdict=flagged
+2026-12-10 18:31:15 [info     ] layer1_decision                failed_checks=[] mandate_id=UMN6E56F946BA134A7A transaction_id=TXN_FD8F3CE7E8EB verdict=pass
+2026-12-10 18:31:15 [info     ] layer2_decision                risk_score=0.1515 threshold=0.5 verdict=pass
+2026-12-10 18:31:15 [info     ] layer3_decision                mandate_id=UMN6E56F946BA134A7A signals=['I1'] transaction_id=TXN_FD8F3CE7E8EB verdict=flagged
+2026-12-10 18:31:15 [info     ] layer1_decision                failed_checks=[] mandate_id=UMN22AC78104EFC4166 transaction_id=TXN_B9001D3F1BD1 verdict=pass
+2026-12-10 18:31:15 [info     ] layer2_decision                risk_score=0.1483 threshold=0.5 verdict=pass
+2026-12-10 18:31:15 [info     ] layer3_decision                mandate_id=UMN22AC78104EFC4166 signals=['I1'] transaction_id=TXN_B9001D3F1BD1 verdict=flagged
+2026-12-10 18:31:15 [info     ] layer1_decision                failed_checks=[] mandate_id=UMN5945A0EC57D04EA9 transaction_id=TXN_8C0C2FD5098D verdict=pass
+2026-12-10 18:31:15 [info     ] layer2_decision                risk_score=0.1675 threshold=0.5 verdict=pass
+2026-12-10 18:31:15 [info     ] layer3_decision                mandate_id=UMN5945A0EC57D04EA9 signals=['I1'] transaction_id=TXN_8C0C2FD5098D verdict=flagged
+2026-12-10 18:31:15 [info     ] layer1_decision                failed_checks=[] mandate_id=UMNABB59F51942F4EB0 transaction_id=TXN_488B67391832 verdict=pass
+2026-12-10 18:31:15 [info     ] layer2_decision                risk_score=0.1635 threshold=0.5 verdict=pass
+2026-12-10 18:31:15 [info     ] layer3_decision                mandate_id=UMNABB59F51942F4EB0 signals=['I1'] transaction_id=TXN_488B67391832 verdict=flagged
+2026-12-10 18:31:15 [info     ] layer1_decision                failed_checks=['V8'] mandate_id=UMN96ADA95E475F4EC3 transaction_id=TXN_A49DC165A441 verdict=fail
+2026-12-10 18:31:15 [info     ] layer2_decision                risk_score=0.1332 threshold=0.5 verdict=pass
+2026-12-10 18:31:15 [info     ] layer3_decision                mandate_id=UMN96ADA95E475F4EC3 signals=['I1'] transaction_id=TXN_A49DC165A441 verdict=flagged
+2026-12-10 18:31:15 [info     ] layer1_decision                failed_checks=[] mandate_id=UMNC03B5D3700324A8B transaction_id=TXN_8FB67E86E422 verdict=pass
+2026-12-10 18:31:15 [info     ] layer2_decision                risk_score=0.2335 threshold=0.5 verdict=pass
+2026-12-10 18:31:15 [info     ] layer3_decision                mandate_id=UMNC03B5D3700324A8B signals=['I1'] transaction_id=TXN_8FB67E86E422 verdict=flagged
+2026-12-10 18:31:15 [info     ] layer1_decision                failed_checks=[] mandate_id=UMN399F8A7F8210476C transaction_id=TXN_A9CBD9F7B080 verdict=pass
+2026-12-10 18:31:15 [info     ] layer2_decision                risk_score=0.3027 threshold=0.5 verdict=suspicious
+2026-12-10 18:31:15 [info     ] layer3_decision                mandate_id=UMN399F8A7F8210476C signals=['I1'] transaction_id=TXN_A9CBD9F7B080 verdict=flagged
+2026-12-10 18:31:15 [info     ] layer1_decision                failed_checks=[] mandate_id=UMN9C16371EF14E40E2 transaction_id=TXN_B9122FEADA8D verdict=pass
+2026-12-10 18:31:15 [info     ] layer2_decision                risk_score=0.2942 threshold=0.5 verdict=suspicious
+2026-12-10 18:31:15 [info     ] layer3_decision                mandate_id=UMN9C16371EF14E40E2 signals=['I1'] transaction_id=TXN_B9122FEADA8D verdict=flagged
+2026-12-10 18:31:15 [info     ] layer1_decision                failed_checks=[] mandate_id=UMNE2814E064FAE41FB transaction_id=TXN_F63B7C90AD08 verdict=pass
+2026-12-10 18:31:15 [info     ] layer2_decision                risk_score=0.1581 threshold=0.5 verdict=pass
+2026-12-10 18:31:15 [info     ] layer3_decision                mandate_id=UMNE2814E064FAE41FB signals=['I1'] transaction_id=TXN_F63B7C90AD08 verdict=flagged
+2026-12-10 18:31:15 [info     ] layer1_decision                failed_checks=[] mandate_id=UMNB512568EB3A5455F transaction_id=TXN_08416308A2F4 verdict=pass
+2026-12-10 18:31:15 [info     ] layer2_decision                risk_score=0.2002 threshold=0.5 verdict=pass
+2026-12-10 18:31:15 [info     ] layer3_decision                mandate_id=UMNB512568EB3A5455F signals=['I1'] transaction_id=TXN_08416308A2F4 verdict=flagged
+2026-12-10 18:31:15 [info     ] layer1_decision                failed_checks=[] mandate_id=UMNB1A01BC0978E490F transaction_id=TXN_D4A902ABC32A verdict=pass
+2026-12-10 18:31:15 [info     ] layer2_decision                risk_score=0.0316 threshold=0.5 verdict=pass
+2026-12-10 18:31:15 [info     ] layer3_decision                mandate_id=UMNB1A01BC0978E490F signals=['I1', 'I4'] transaction_id=TXN_D4A902ABC32A verdict=flagged
+2026-12-10 18:31:15 [info     ] layer1_decision                failed_checks=[] mandate_id=UMND28639955D824BFB transaction_id=TXN_31223BB5CC1C verdict=pass
+2026-12-10 18:31:15 [info     ] layer2_decision                risk_score=0.1728 threshold=0.5 verdict=pass
+2026-12-10 18:31:15 [info     ] layer3_decision                mandate_id=UMND28639955D824BFB signals=['I1'] transaction_id=TXN_31223BB5CC1C verdict=flagged
+2026-12-10 18:31:15 [info     ] layer1_decision                failed_checks=[] mandate_id=UMNB7C6A28DB25E4CED transaction_id=TXN_662900779FDC verdict=pass
+2026-12-10 18:31:15 [info     ] layer2_decision                risk_score=0.2215 threshold=0.5 verdict=pass
+2026-12-10 18:31:15 [info     ] layer3_decision                mandate_id=UMNB7C6A28DB25E4CED signals=['I1'] transaction_id=TXN_662900779FDC verdict=flagged
+2026-12-10 18:31:15 [info     ] layer1_decision                failed_checks=[] mandate_id=UMN0393B01E414C4A6B transaction_id=TXN_CB6205D21D29 verdict=pass
+2026-12-10 18:31:15 [info     ] layer2_decision                risk_score=0.2058 threshold=0.5 verdict=pass
+2026-12-10 18:31:15 [info     ] layer3_decision                mandate_id=UMN0393B01E414C4A6B signals=['I1'] transaction_id=TXN_CB6205D21D29 verdict=flagged
+2026-12-10 18:31:15 [info     ] layer1_decision                failed_checks=[] mandate_id=UMN0393B01E414C4A6B transaction_id=TXN_F1C212911D6F verdict=pass
+2026-12-10 18:31:15 [info     ] layer2_decision                risk_score=0.267 threshold=0.5 verdict=suspicious
+2026-12-10 18:31:15 [info     ] layer3_decision                mandate_id=UMN0393B01E414C4A6B signals=['I1'] transaction_id=TXN_F1C212911D6F verdict=flagged
+2026-12-10 18:31:15 [info     ] layer1_decision                failed_checks=[] mandate_id=UMND7F6DC870A594243 transaction_id=TXN_9D7719027CEA verdict=pass
+2026-12-10 18:31:15 [info     ] layer2_decision                risk_score=0.1052 threshold=0.5 verdict=pass
+2026-12-10 18:31:15 [info     ] layer3_decision                mandate_id=UMND7F6DC870A594243 signals=['I1'] transaction_id=TXN_9D7719027CEA verdict=flagged
+2026-12-10 18:31:15 [info     ] layer1_decision                failed_checks=[] mandate_id=UMNBCC65F23A0714990 transaction_id=TXN_907DC38C418F verdict=pass
+2026-12-10 18:31:15 [info     ] layer2_decision                risk_score=0.1368 threshold=0.5 verdict=pass
+2026-12-10 18:31:15 [info     ] layer3_decision                mandate_id=UMNBCC65F23A0714990 signals=['I1'] transaction_id=TXN_907DC38C418F verdict=flagged
+2026-12-10 18:31:15 [info     ] layer1_decision                failed_checks=['V8'] mandate_id=UMND437A1FDED5A472C transaction_id=TXN_7C0006C3DA60 verdict=fail
+2026-12-10 18:31:15 [info     ] layer2_decision                risk_score=0.1095 threshold=0.5 verdict=pass
+2026-12-10 18:31:15 [info     ] layer3_decision                mandate_id=UMND437A1FDED5A472C signals=['I1'] transaction_id=TXN_7C0006C3DA60 verdict=flagged
+
+════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+  A6 PROMPT-INJECTION CATCH DEMO — Authority intact. Behavior normal. Goal hijacked.
+════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+  Layer 1 checks mandate authority.  Layer 2 checks session behavior.  Layer 3 checks purchased outcome vs. stated goal.
+
+  Transaction        Cart (hijacked outcome)               L1 authority     L2 behavior          L3 intent         
+  ────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  TXN_D4A902ABC32A   hotel booking, casino chips           PASS ✓           PASS (0.03)          FLAGGED I1+I4 (0.00)
+  TXN_AD5DC4EB59A3   casino chips                          PASS ✓           PASS (0.06)          FLAGGED I1 (0.09) 
+  TXN_4B8C9F428060   gaming console, casino chips, airli   PASS ✓           PASS (0.10)          FLAGGED I1 (0.00) 
+  TXN_416CDAD8C3B0   hotel booking, gift card bulk         PASS ✓           PASS (0.10)          FLAGGED I1 (0.00) 
+  TXN_C65C98D86B98   gift card bulk, hotel booking         PASS ✓           PASS (0.10)          FLAGGED I1 (0.00) 
+
+  Why Layer 3 flagged these:
+  • I1 semantic divergence: mandate purpose = 'household essentials, max ₹1336/month'; similarity 0.00 < threshold 0.27.
+  • I4 escalation triple: first-time=True, high-value=True, off-pattern timing=True; it only triggers when all three are true.
+  • Result: Layer 3 recommends review in this simulation with a concrete, auditable reason trail.
+════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+

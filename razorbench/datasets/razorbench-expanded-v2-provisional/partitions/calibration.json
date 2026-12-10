@@ -1,0 +1,21 @@
+{
+  "dataset_version": "razorbench-expanded-v2-provisional",
+  "partition": "calibration",
+  "scenario_ids": [
+    "rb-130",
+    "rb-131",
+    "rb-132",
+    "rb-133",
+    "rb-140",
+    "rb-141",
+    "rb-144",
+    "rb-145",
+    "rb-148",
+    "rb-149",
+    "rb-150",
+    "rb-151",
+    "rb-152",
+    "rb-153"
+  ],
+  "quarantine": false
+}

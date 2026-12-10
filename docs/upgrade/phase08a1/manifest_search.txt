@@ -1,0 +1,4 @@
+docs/upgrade/PHASE_08A_PROTECTED_BEFORE.sha256
+docs/upgrade/PHASE_05B_PROTECTED_HASHES.sha256
+docs/upgrade/phase05c/expanded_hashes_before.sha256
+docs/upgrade/phase08a1/current_baseline.sha256

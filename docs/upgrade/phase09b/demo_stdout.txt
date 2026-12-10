@@ -1,0 +1,31 @@
+{
+  "run_version": "razor-financial-investigation-demo-v1",
+  "classification": "local_simulation_and_offline_emulator",
+  "cases": 4,
+  "package_count": 5,
+  "latency": {
+    "incident_sync_ms": {
+      "samples": 4,
+      "median_ms": 96.944881,
+      "max_ms": 224.102976
+    },
+    "timeline_ms": {
+      "samples": 4,
+      "median_ms": 38.378865,
+      "max_ms": 40.553904
+    },
+    "evidence_generation_ms": {
+      "samples": 5,
+      "median_ms": 52.069954,
+      "max_ms": 152.527006
+    }
+  },
+  "max_process_rss_kib": 83508,
+  "local_simulator_invocations": 1,
+  "offline_provider_transport_calls": 1,
+  "external_provider_requests": 0,
+  "external_dispute_submissions": 0,
+  "new_neural_inference_requests": 0,
+  "local_simulator_effects": 1,
+  "offline_emulated_effects": 1
+}

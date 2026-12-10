@@ -1,0 +1,8 @@
+{
+  "version": "razor-evidence-binding-demo-v1",
+  "workflow": "local_catalog_purchase_not_bank_transfer",
+  "external_provider_writes": 0,
+  "neural_requests": 0,
+  "total_provider_invocations": 4,
+  "total_unique_successful_simulated_effects": 4
+}

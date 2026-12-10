@@ -1,0 +1,11 @@
+{
+  "unchanged": 286,
+  "authorized_changes": [
+    {
+      "path": "docs/upgrade/DISPUTE_INTELLIGENCE_REQUIREMENTS.md",
+      "match": false,
+      "expected": "3bc5955671fbff87c09fca57c6b24805062f3acd0a1c6589f331489bbb034820",
+      "actual": "ef039f8fd48ee4c4e235105f84a170b5ba0c7d9d44dbff23e921827a3bbd1d9b"
+    }
+  ]
+}

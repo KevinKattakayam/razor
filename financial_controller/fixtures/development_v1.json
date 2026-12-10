@@ -1,0 +1,253 @@
+{
+  "annotation_status": "author_provisional_zero_independent_reviews",
+  "approval_policy": "author_provisional_fixture_approved_except_where_stated",
+  "cases": [
+    {
+      "annotation_status": "author_provisional",
+      "author_expected_advisory": "HOLD_FOR_VERIFICATION",
+      "case_id": "ctrl-01",
+      "operation_type": "supplier_invoice",
+      "rationale": "A required external obligation, bill or expense fact lacks verified local support.",
+      "source_case_id": "bank-01",
+      "variant": "source_observation"
+    },
+    {
+      "annotation_status": "author_provisional",
+      "author_expected_advisory": "HOLD_FOR_VERIFICATION",
+      "case_id": "ctrl-02",
+      "operation_type": "supplier_invoice",
+      "rationale": "A required external obligation, bill or expense fact lacks verified local support.",
+      "source_case_id": "bank-02",
+      "variant": "source_observation"
+    },
+    {
+      "annotation_status": "author_provisional",
+      "author_expected_advisory": "HOLD_FOR_VERIFICATION",
+      "case_id": "ctrl-03",
+      "operation_type": "supplier_invoice",
+      "rationale": "A required external obligation, bill or expense fact lacks verified local support.",
+      "source_case_id": "bank-03",
+      "variant": "source_observation"
+    },
+    {
+      "annotation_status": "author_provisional",
+      "author_expected_advisory": "HOLD_FOR_VERIFICATION",
+      "case_id": "ctrl-04",
+      "operation_type": "supplier_invoice",
+      "rationale": "A required external obligation, bill or expense fact lacks verified local support.",
+      "source_case_id": "bank-04",
+      "variant": "source_observation"
+    },
+    {
+      "annotation_status": "author_provisional",
+      "author_expected_advisory": "HOLD_FOR_VERIFICATION",
+      "case_id": "ctrl-05",
+      "operation_type": "supplier_invoice",
+      "rationale": "A required external obligation, bill or expense fact lacks verified local support.",
+      "source_case_id": "bank-05",
+      "variant": "source_observation"
+    },
+    {
+      "annotation_status": "author_provisional",
+      "author_expected_advisory": "HOLD_FOR_VERIFICATION",
+      "case_id": "ctrl-06",
+      "operation_type": "supplier_invoice",
+      "rationale": "A required external obligation, bill or expense fact lacks verified local support.",
+      "source_case_id": "bank-06",
+      "variant": "source_observation"
+    },
+    {
+      "annotation_status": "author_provisional",
+      "author_expected_advisory": "HOLD_FOR_VERIFICATION",
+      "case_id": "ctrl-07",
+      "operation_type": "supplier_invoice",
+      "rationale": "A required external obligation, bill or expense fact lacks verified local support.",
+      "source_case_id": "bank-07",
+      "variant": "source_observation"
+    },
+    {
+      "annotation_status": "author_provisional",
+      "author_expected_advisory": "HOLD_FOR_VERIFICATION",
+      "case_id": "ctrl-08",
+      "operation_type": "utility_bill",
+      "rationale": "A required external obligation, bill or expense fact lacks verified local support.",
+      "source_case_id": "bank-08",
+      "variant": "source_observation"
+    },
+    {
+      "annotation_status": "author_provisional",
+      "author_expected_advisory": "HOLD_FOR_VERIFICATION",
+      "case_id": "ctrl-09",
+      "operation_type": "utility_bill",
+      "rationale": "A required external obligation, bill or expense fact lacks verified local support.",
+      "source_case_id": "bank-09",
+      "variant": "source_observation"
+    },
+    {
+      "annotation_status": "author_provisional",
+      "author_expected_advisory": "HOLD_FOR_VERIFICATION",
+      "case_id": "ctrl-10",
+      "operation_type": "corporate_expense",
+      "rationale": "A required external obligation, bill or expense fact lacks verified local support.",
+      "source_case_id": "bank-10",
+      "variant": "source_observation"
+    },
+    {
+      "annotation_status": "author_provisional",
+      "author_expected_advisory": "HOLD_FOR_VERIFICATION",
+      "case_id": "ctrl-11",
+      "operation_type": "corporate_expense",
+      "rationale": "A required external obligation, bill or expense fact lacks verified local support.",
+      "source_case_id": "bank-11",
+      "variant": "source_observation"
+    },
+    {
+      "annotation_status": "author_provisional",
+      "author_expected_advisory": "HOLD_FOR_VERIFICATION",
+      "case_id": "ctrl-12",
+      "operation_type": "employee_reimbursement",
+      "rationale": "A required external obligation, bill or expense fact lacks verified local support.",
+      "source_case_id": "bank-12",
+      "variant": "source_observation"
+    },
+    {
+      "annotation_status": "author_provisional",
+      "author_expected_advisory": "HOLD_FOR_VERIFICATION",
+      "case_id": "ctrl-13",
+      "operation_type": "supplier_invoice",
+      "rationale": "A required external obligation, bill or expense fact lacks verified local support.",
+      "source_case_id": "bank-13",
+      "variant": "source_observation"
+    },
+    {
+      "annotation_status": "author_provisional",
+      "author_expected_advisory": "HOLD_FOR_VERIFICATION",
+      "case_id": "ctrl-14",
+      "operation_type": "supplier_invoice",
+      "rationale": "A required external obligation, bill or expense fact lacks verified local support.",
+      "source_case_id": "bank-14",
+      "variant": "source_observation"
+    },
+    {
+      "annotation_status": "author_provisional",
+      "author_expected_advisory": "HOLD_FOR_VERIFICATION",
+      "case_id": "ctrl-15",
+      "operation_type": "supplier_invoice",
+      "rationale": "A required external obligation, bill or expense fact lacks verified local support.",
+      "source_case_id": "bank-15",
+      "variant": "source_observation"
+    },
+    {
+      "annotation_status": "author_provisional",
+      "author_expected_advisory": "HOLD_FOR_VERIFICATION",
+      "case_id": "ctrl-16",
+      "operation_type": "supplier_invoice",
+      "rationale": "A required external obligation, bill or expense fact lacks verified local support.",
+      "source_case_id": "bank-16",
+      "variant": "source_observation"
+    },
+    {
+      "annotation_status": "author_provisional",
+      "author_expected_advisory": "HOLD_FOR_VERIFICATION",
+      "case_id": "ctrl-17",
+      "operation_type": "supplier_invoice",
+      "rationale": "A required external obligation, bill or expense fact lacks verified local support.",
+      "source_case_id": "bank-17",
+      "variant": "source_observation"
+    },
+    {
+      "annotation_status": "author_provisional",
+      "author_expected_advisory": "HOLD_FOR_VERIFICATION",
+      "case_id": "ctrl-18",
+      "operation_type": "supplier_invoice",
+      "rationale": "A required external obligation, bill or expense fact lacks verified local support.",
+      "source_case_id": "bank-18",
+      "variant": "source_observation"
+    },
+    {
+      "annotation_status": "author_provisional",
+      "author_expected_advisory": "HOLD_FOR_VERIFICATION",
+      "case_id": "ctrl-19",
+      "operation_type": "supplier_invoice",
+      "rationale": "Isolated development contrast; expected recommendation was authored before execution.",
+      "source_case_id": "bank-01",
+      "variant": "high_amount"
+    },
+    {
+      "annotation_status": "author_provisional",
+      "author_expected_advisory": "HOLD_FOR_VERIFICATION",
+      "case_id": "ctrl-20",
+      "operation_type": "supplier_invoice",
+      "rationale": "Isolated development contrast; expected recommendation was authored before execution.",
+      "source_case_id": "bank-01",
+      "variant": "uncertain_exposure"
+    },
+    {
+      "annotation_status": "author_provisional",
+      "author_expected_advisory": "HARD_POLICY_DENIAL",
+      "case_id": "ctrl-21",
+      "operation_type": "corporate_expense",
+      "rationale": "Isolated development contrast; expected recommendation was authored before execution.",
+      "source_case_id": "bank-10",
+      "variant": "hard_deny_favorable_neural"
+    },
+    {
+      "annotation_status": "author_provisional",
+      "author_expected_advisory": "PROCEED_CANDIDATE",
+      "case_id": "ctrl-22",
+      "operation_type": "local_purchase",
+      "rationale": "Isolated development contrast; expected recommendation was authored before execution.",
+      "source_case_id": "bank-01",
+      "variant": "semantic_unavailable"
+    },
+    {
+      "annotation_status": "author_provisional",
+      "author_expected_advisory": "PROCEED_CANDIDATE",
+      "case_id": "ctrl-23",
+      "operation_type": "local_purchase",
+      "rationale": "Isolated development contrast; expected recommendation was authored before execution.",
+      "source_case_id": "bank-01",
+      "variant": "local_purchase_supported"
+    },
+    {
+      "annotation_status": "author_provisional",
+      "author_expected_advisory": "REQUEST_CLARIFICATION",
+      "case_id": "ctrl-24",
+      "operation_type": "local_purchase",
+      "rationale": "Isolated development contrast; expected recommendation was authored before execution.",
+      "source_case_id": "bank-01",
+      "variant": "local_purchase_ambiguous"
+    },
+    {
+      "annotation_status": "author_provisional",
+      "author_expected_advisory": "REQUIRE_CONFIRMATION",
+      "case_id": "ctrl-25",
+      "operation_type": "local_purchase",
+      "rationale": "Isolated development contrast; expected recommendation was authored before execution.",
+      "source_case_id": "bank-01",
+      "variant": "local_purchase_preference"
+    },
+    {
+      "annotation_status": "author_provisional",
+      "author_expected_advisory": "PROCEED_CANDIDATE",
+      "case_id": "ctrl-26",
+      "operation_type": "local_purchase",
+      "rationale": "Isolated development contrast; expected recommendation was authored before execution.",
+      "source_case_id": "bank-01",
+      "variant": "cold_start"
+    },
+    {
+      "annotation_status": "author_provisional",
+      "author_expected_advisory": "REQUIRE_CONFIRMATION",
+      "case_id": "ctrl-27",
+      "operation_type": "local_purchase",
+      "rationale": "Isolated development contrast; expected recommendation was authored before execution.",
+      "source_case_id": "bank-01",
+      "variant": "rapid_attempts"
+    }
+  ],
+  "dataset_version": "razor-controller-dev-v1",
+  "partition": "development_only",
+  "risk_policy": "author_provisional_hard_checks_no_real_execution",
+  "source_run": "financial_provenance/results/banking_development_v1_3"
+}

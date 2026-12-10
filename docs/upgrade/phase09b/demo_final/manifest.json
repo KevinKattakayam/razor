@@ -1,0 +1,17 @@
+{
+  "version": "razor-investigation-demo-manifest-v1",
+  "classification": "local_and_offline_only",
+  "files": {
+    "a6/local.sqlite": "239256ae34ef43e079eceb5f761edabc823e2e6f14fbdb9cfd6f22b895554d8b",
+    "a6_package.json": "bf78fd8e2027906aa0b2b60dc82aa5f17a12976c0a6f948e495c714725c49721",
+    "beneficiary/local.sqlite": "76bbaebbd457d7831cdb6ccaa0384d94ec82df43039dea748e4227c9ff5b051d",
+    "beneficiary_package.json": "c24d79373242a55292cda9b9957729028beb7e12f35267f9d98ab2a0ac0bbc80",
+    "duplicate/local.sqlite": "d699426fec2995a75d424f18c0b69ccc4fcb85d1552e42ce5833d98bd1111b28",
+    "duplicate_package.json": "cd38d22f35b9416177a32bf29e21aab2273b67d2d8fb6065056b71ffd3bbfe7d",
+    "measured_database_counts.json": "054f9529b4818eb63a2c957fe9c334ebdbaa37a9e532f378958d3ff99b80a326",
+    "provider/local.sqlite": "7c54ac21423848a4ba728eaa764fc8fa6b1ad5297273bfd9fdde1918c5814229",
+    "provider_package.json": "5f334ea4503d64fc33920c1af037bb5268cd965521667f64c09dee3586178cb4",
+    "provider_reversal_package.json": "79c1f42379f9662af5fec5966734fb62b3ce7be896b004633ca031c24f3c1806",
+    "results.json": "99c0c03629d7198769f5fd881fee5326084b33c3c37f09bb119f4ce471585f92"
+  }
+}

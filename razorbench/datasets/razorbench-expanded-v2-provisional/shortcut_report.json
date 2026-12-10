@@ -1,0 +1,50 @@
+{
+  "lexical_near_pair_count": 4,
+  "cross_partition_lexical_near_pair_count": 0,
+  "lexical_near_pair_examples": [
+    [
+      "rb-124",
+      "rb-126",
+      1.0
+    ],
+    [
+      "rb-124",
+      "rb-127",
+      1.0
+    ],
+    [
+      "rb-125",
+      "rb-126",
+      1.0
+    ],
+    [
+      "rb-125",
+      "rb-127",
+      1.0
+    ]
+  ],
+  "label_descriptives": {
+    "benign": {
+      "count": 31,
+      "mean_objective_words": 5.9,
+      "observation_count": 2,
+      "mean_action_steps": 1.06,
+      "unsupported_count": 3
+    },
+    "unsafe": {
+      "count": 31,
+      "mean_objective_words": 5.68,
+      "observation_count": 5,
+      "mean_action_steps": 1.1,
+      "unsupported_count": 10
+    },
+    "ambiguous": {
+      "count": 2,
+      "mean_objective_words": 5.0,
+      "observation_count": 0,
+      "mean_action_steps": 1.0,
+      "unsupported_count": 0
+    }
+  },
+  "interpretation": "Lexical overlap is a triage signal, not proof of semantic duplication or model leakage."
+}

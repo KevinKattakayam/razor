@@ -1,0 +1,111 @@
+{
+  "$defs": {
+    "SourceRevision": {
+      "additionalProperties": false,
+      "properties": {
+        "tenant": {
+          "title": "Tenant",
+          "type": "string"
+        },
+        "principal": {
+          "title": "Principal",
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "beneficiary",
+            "purchase_obligation"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "record_id": {
+          "title": "Record Id",
+          "type": "string"
+        },
+        "revision": {
+          "minimum": 1,
+          "title": "Revision",
+          "type": "integer"
+        },
+        "document": {
+          "title": "Document",
+          "type": "string"
+        },
+        "digest": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Digest",
+          "type": "string"
+        },
+        "source": {
+          "title": "Source",
+          "type": "string"
+        },
+        "available_at": {
+          "title": "Available At",
+          "type": "string"
+        }
+      },
+      "required": [
+        "tenant",
+        "principal",
+        "kind",
+        "record_id",
+        "revision",
+        "document",
+        "digest",
+        "source",
+        "available_at"
+      ],
+      "title": "SourceRevision",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "razor-financial-snapshot-v1",
+      "default": "razor-financial-snapshot-v1",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "policy_version": {
+      "const": "local-purchase-evidence-v1",
+      "default": "local-purchase-evidence-v1",
+      "title": "Policy Version",
+      "type": "string"
+    },
+    "created_at": {
+      "format": "date-time",
+      "title": "Created At",
+      "type": "string"
+    },
+    "operation_digest": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "Operation Digest",
+      "type": "string"
+    },
+    "operation": {
+      "additionalProperties": true,
+      "title": "Operation",
+      "type": "object"
+    },
+    "sources": {
+      "items": {
+        "$ref": "#/$defs/SourceRevision"
+      },
+      "maxItems": 2,
+      "minItems": 2,
+      "title": "Sources",
+      "type": "array"
+    }
+  },
+  "required": [
+    "created_at",
+    "operation_digest",
+    "operation",
+    "sources"
+  ],
+  "title": "EvidenceSnapshot",
+  "type": "object"
+}

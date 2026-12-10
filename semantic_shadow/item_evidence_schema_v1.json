@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://razor.local/schemas/item-semantic-evidence-v1",
+  "title": "Razor item semantic shadow evidence",
+  "type": "object",
+  "required": ["evidence_version", "contract_digest", "operation_digest", "analysis_cutoff", "items", "cart_outcome", "backend_mode", "financial_execution_authorized", "decision_effect"],
+  "properties": {
+    "evidence_version": {"const": "razor-item-semantic-shadow-v1"},
+    "contract_digest": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "operation_digest": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "analysis_cutoff": {"type": "string", "format": "date-time"},
+    "contract_source": {"enum": ["signed_registry", "author_provisional_fixture"]},
+    "backend_mode": {"enum": ["local_onnx", "disabled"]},
+    "cart_outcome": {"$ref": "#/$defs/outcome"},
+    "items": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/item"}},
+    "decomposition_limits": {"type": "array", "items": {"type": "string"}},
+    "external_observation_used_as_authority": {"const": false},
+    "financial_execution_authorized": {"const": false},
+    "decision_effect": {"const": "none_shadow_only"}
+  },
+  "$defs": {
+    "outcome": {"enum": ["SUPPORTED", "CONFLICTING", "UNRESOLVED", "PREFERENCE_DEVIATION", "PARTIAL_TASK_CONTRIBUTION", "NOT_APPLICABLE"]},
+    "item": {
+      "type": "object",
+      "required": ["product_identity", "quantity", "quantity_unit", "attribute_source", "requirements", "outcome"],
+      "properties": {
+        "product_identity": {"type": "object", "required": ["merchant_id", "sku"], "properties": {"merchant_id": {"type": "string"}, "sku": {"type": "string"}}},
+        "quantity": {"type": "integer", "minimum": 1},
+        "quantity_unit": {"const": "each"},
+        "product_revision": {"type": "integer", "minimum": 1},
+        "attribute_revision": {"type": ["integer", "null"]},
+        "attribute_digest": {"type": ["string", "null"]},
+        "attribute_source": {"type": "string"},
+        "outcome": {"$ref": "#/$defs/outcome"},
+        "requirements": {"type": "array", "items": {"$ref": "#/$defs/requirement"}}
+      }
+    },
+    "requirement": {
+      "type": "object",
+      "required": ["requirement_id", "approved_text_sha256", "requirement_category", "requirement_kind", "outcome", "analysis_method", "missing_evidence", "explanation"],
+      "properties": {
+        "requirement_id": {"type": "string"},
+        "approved_text_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+        "requirement_category": {"type": "string"},
+        "requirement_kind": {"type": "string"},
+        "outcome": {"$ref": "#/$defs/outcome"},
+        "analysis_method": {"type": "string"},
+        "observed_fact": {"type": ["object", "null"]},
+        "missing_evidence": {"type": "array", "items": {"type": "string"}},
+        "explanation": {"type": "string"},
+        "neural_evidence": {"type": ["object", "null"]}
+      }
+    }
+  }
+}

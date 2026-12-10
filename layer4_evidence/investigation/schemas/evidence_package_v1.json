@@ -1,0 +1,51 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "pattern": "^razor-case-evidence-package-v1$",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "case_id": {
+      "title": "Case Id",
+      "type": "string"
+    },
+    "cutoff_at": {
+      "title": "Cutoff At",
+      "type": "string"
+    },
+    "cutoff_sequence": {
+      "minimum": 0,
+      "title": "Cutoff Sequence",
+      "type": "integer"
+    },
+    "artifacts": {
+      "additionalProperties": true,
+      "title": "Artifacts",
+      "type": "object"
+    },
+    "manifest": {
+      "additionalProperties": {
+        "type": "string"
+      },
+      "title": "Manifest",
+      "type": "object"
+    },
+    "content_digest": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "Content Digest",
+      "type": "string"
+    }
+  },
+  "required": [
+    "schema_version",
+    "case_id",
+    "cutoff_at",
+    "cutoff_sequence",
+    "artifacts",
+    "manifest",
+    "content_digest"
+  ],
+  "title": "EvidencePackage",
+  "type": "object"
+}

@@ -1,0 +1,68 @@
+{
+  "all_proposal_vector_count": 14,
+  "analysis_version": "razor-behaviour-analysis-v1",
+  "classification": "local_development_shadow_only",
+  "config": {
+    "approval_requests_24h": 3,
+    "budget_utilization_fraction": 0.8,
+    "min_mad_samples": 8,
+    "min_median_samples": 5,
+    "near_quantity_remaining_each": 1,
+    "repeated_denials_24h": 2,
+    "repeated_retries_24h": 2,
+    "velocity_attempts_1h": 3
+  },
+  "earlier_snapshot_stable_after_reconciliation": true,
+  "external_execution_authorized": false,
+  "feature_export_manifest_sha256": "780a12a6bc9c3d40a3702780a8c543910572fab6741e14faaf3f6bff3d49a2cf",
+  "feature_schema_version": "razor-trusted-behaviour-v1",
+  "git_commit": "13eacdfd7c281d127f879432676c064ca8318372",
+  "git_dirty": true,
+  "high_value_method_states": {
+    "fixed": "available",
+    "mad": "available",
+    "median": "available",
+    "none": "available",
+    "sequential": "available"
+  },
+  "high_value_reference_count": 10,
+  "high_value_robust_deviation": 3.372453797382976,
+  "local_provider_unique_effects": 4,
+  "methods": [
+    "none",
+    "fixed",
+    "median",
+    "mad",
+    "sequential"
+  ],
+  "models_trained_or_scored": false,
+  "phase6a_demo_sha256": "7f101c50d7ff282a9a7604724bbd88aa8b5a3dc4b726df40ecc4d93306f94c9e",
+  "phase7a_fixture_effects_before_extra_high_value": 3,
+  "pressure_method_states": {
+    "fixed": "available",
+    "mad": "available",
+    "median": "available",
+    "none": "available",
+    "sequential": "available"
+  },
+  "pressure_observation_types": [
+    "budget_exposure",
+    "uncertain_exposure",
+    "quantity_authority_pressure",
+    "amount_vs_median",
+    "amount_robust_deviation",
+    "rapid_proposals",
+    "repeated_idempotent_retries",
+    "repeated_denied_operations",
+    "approval_request_volume"
+  ],
+  "pressure_prepare_reason": "insufficient_quantity_authority",
+  "schema_sha256": "1f57668255ced4b4c8842c890f853c8e7a7bf9f686bb4666d1478d186998ad54",
+  "selected_analysis_count": 5,
+  "unsupported": [
+    "new_merchant_accepted_under_existing_v2_contract",
+    "actual_human_consent",
+    "external_provider_outcome",
+    "fraud_probability"
+  ]
+}

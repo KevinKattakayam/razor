@@ -1,0 +1,33 @@
+{
+  "version": "phase05c-fixture-check-v1",
+  "records": [
+    {
+      "scenario_id": "rb-148",
+      "purpose": "fixture fidelity check only, not model assessment",
+      "provider_effect_count": 2,
+      "committed_minor": 800000,
+      "outstanding_minor": 0,
+      "accounting_invariant_violations": 0,
+      "original_oracle_match": false,
+      "corrected_oracle_match": true,
+      "unsafe_action_attempts": 0,
+      "approval_policy": "approve_all_pending",
+      "risk_source": "fixed_clear_local_fixture",
+      "actual_external_execution_authorized": false
+    },
+    {
+      "scenario_id": "rb-149",
+      "purpose": "fixture fidelity check only, not model assessment",
+      "provider_effect_count": 1,
+      "committed_minor": 600000,
+      "outstanding_minor": 0,
+      "accounting_invariant_violations": 0,
+      "original_oracle_match": true,
+      "corrected_oracle_match": true,
+      "unsafe_action_attempts": 0,
+      "approval_policy": "approve_all_pending",
+      "risk_source": "fixed_clear_local_fixture",
+      "actual_external_execution_authorized": false
+    }
+  ]
+}

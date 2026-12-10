@@ -1,0 +1,54 @@
+ M .gitignore
+ M console/app.js
+ M console/index.html
+ M layer3_intent/detector.py
+ M layer3_intent/evaluate.py
+ M layer4_evidence/__init__.py
+ M layer4_evidence/actions.py
+ M layer4_evidence/assembler.py
+ M main.py
+ M pipeline.py
+ M requirements.txt
+ M results/a6_evidence_packet.json
+ M results/console_demo_state.json
+ M scripts/demo_a6_catch.py
+ M scripts/demo_a6_evidence_packet.py
+?? authorization/
+?? behaviour/
+?? docs/upgrade/
+?? docs/upgrade_audit/
+?? execution_firewall/
+?? financial_controller/
+?? financial_ledger/
+?? financial_provenance/
+?? layer4_evidence/financial_advisory.py
+?? layer4_evidence/financial_binding.py
+?? razor_mcp/
+?? razorbench/
+?? scripts/demo_authorization.py
+?? scripts/demo_evidence_binding.py
+?? scripts/demo_execution_firewall.py
+?? scripts/demo_financial_ledger.py
+?? scripts/demo_mcp_firewall.py
+?? scripts/demo_native_banking.py
+?? scripts/demo_structured_intent_v2.py
+?? scripts/demo_trusted_behaviour.py
+?? semantic_shadow/
+?? tests/test_authorization.py
+?? tests/test_behaviour_analysis.py
+?? tests/test_evidence_binding.py
+?? tests/test_execution_firewall.py
+?? tests/test_financial_controller.py
+?? tests/test_financial_ledger.py
+?? tests/test_financial_provenance.py
+?? tests/test_item_semantic_shadow.py
+?? tests/test_mcp_firewall.py
+?? tests/test_native_banking.py
+?? tests/test_phase1_decision.py
+?? tests/test_razorbench.py
+?? tests/test_razorbench_dataset_v2.py
+?? tests/test_razorbench_evaluation_v2.py
+?? tests/test_razorbench_quality.py
+?? tests/test_semantic_shadow.py
+?? tests/test_structured_intent_v2.py
+?? tests/test_trusted_behaviour.py

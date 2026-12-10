@@ -56,6 +56,8 @@ class RazorpayClient:
 
     def _request(self, method: str, path: str, *, payload: dict | None = None, params: dict | None = None,
                  files: Any = None, tpap: bool = False, idempotency_key: str | None = None) -> dict:
+        from payment_provider.policy import require_offline
+        require_offline(self.session)  # Before URLs, retries or any external session invocation.
         changing = method.upper() in {"POST", "PATCH", "PUT", "DELETE"}
         if changing:
             idempotency_key = idempotency_key or str(uuid.uuid4())

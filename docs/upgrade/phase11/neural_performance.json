@@ -1,0 +1,13 @@
+{
+  "model_id": "cross-encoder/nli-deberta-v3-xsmall",
+  "revision": "a150876415327c80daeff35ca6f68f5ed8cf5c24",
+  "cold_total_load_ms": 788.88,
+  "onnx_session_load_ms": 524.67,
+  "uncached_inference_n": 5,
+  "uncached_median_ms": 9.67,
+  "uncached_max_ms": 10.73,
+  "cached_call_ms": 0.006,
+  "cache_hit": true,
+  "peak_rss_kib": 736980,
+  "external_requests": 0
+}

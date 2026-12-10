@@ -1,0 +1,31 @@
+{
+  "dictionary_version": "razor-financial-provenance-reasons-v1",
+  "outcomes": {
+    "VERIFIED_WITHIN_LOCAL_TRUST_BOUNDARY": "Required facts have eligible, locally verified support and no observed conflict at the cutoff; this does not verify external banks or invoices.",
+    "CONSISTENT_BUT_UNVERIFIED": "Required local facts are supported, but at least one visible external claim has not been independently verified.",
+    "CONFLICTING_EVIDENCE": "Material values, a digest, or an approval-bound snapshot disagree; this is not a fraud verdict.",
+    "MISSING_REQUIRED_EVIDENCE": "At least one required fact lacks eligible verified support at the cutoff.",
+    "STALE_EVIDENCE": "At least one considered source expired or was superseded; all issues remain listed.",
+    "UNTRUSTED_SOURCE": "An unknown, agent, or model-generated source attempted to support a financial fact.",
+    "UNSUPPORTED_VERIFICATION": "The requested check has no supported authoritative local evidence source.",
+    "UNRESOLVED": "Dependencies or other evidence defects prevent a stronger conclusion."
+  },
+  "reasons": {
+    "DIGEST_MISMATCH": "Stored assertion fields no longer match the content digest.",
+    "CROSS_TENANT_REFERENCE": "Evidence tenant or principal differs from the requested scope.",
+    "FUTURE_EVIDENCE": "Evidence occurred or became available after the analysis cutoff.",
+    "STALE_EVIDENCE": "Evidence validity ended before the cutoff.",
+    "SUPERSEDED_REVISION": "A later available revision exists for the same source and fact.",
+    "UNKNOWN_SOURCE": "No active, scope-matching internal source grant exists.",
+    "SOURCE_TYPE_MISMATCH": "Assertion source category differs from the trusted source grant.",
+    "UNAUTHORIZED_FACT_SOURCE": "The source lacks authority for this specific fact type.",
+    "UNVERIFIED_SOURCE": "The claim has not passed the relevant local verification method.",
+    "BROKEN_DEPENDENCY": "A referenced supporting assertion is missing or cyclic.",
+    "DERIVED_FROM_UNTRUSTED": "A derived assertion depends on a non-authoritative assertion.",
+    "CONFLICTING_FACT": "Available assertions disagree on a normalized fact value.",
+    "MISSING_REQUIRED_EVIDENCE": "No authoritative assertion supports a required fact.",
+    "DUPLICATE_CLAIM_ORIGIN": "Copies share a source origin and are not independent corroboration.",
+    "APPROVAL_EVIDENCE_CHANGED": "Current authoritative value differs from the recorded approval snapshot.",
+    "UNSUPPORTED_VERIFICATION": "No supported check establishes the requested property."
+  }
+}

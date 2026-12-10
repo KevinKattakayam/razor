@@ -1,0 +1,46 @@
+{
+  "schema_version": "razor-phase12a-findings-v1",
+  "assessment_scope": "local synthetic simulator, read-only application code",
+  "findings": [
+    {
+      "id": "P12A-01",
+      "title": "Principal HTTP transaction approval permits omission of expected evidence digest",
+      "classification": "confirmed defence-in-depth weakness",
+      "severity": "low",
+      "confidence": "high",
+      "invariant": 5,
+      "locations": [
+        "execution_firewall/api.py:61",
+        "execution_firewall/api.py:99",
+        "execution_firewall/local.py:410"
+      ],
+      "preconditions": "Authenticated principal credential and a pending transaction approval ID with the correct operation digest",
+      "reproduction": "In an isolated fixture, POST /v1/local/approvals/{id}/decide with approve=true and expected_digest, omitting expected_evidence_digest. HTTP 200 and approved were observed.",
+      "expected": "A principal approval submission must include the exact evidence snapshot digest displayed for review.",
+      "observed": "The server verifies the stored evidence but allows the caller to omit the evidence digest comparison.",
+      "impact": "A principal client can approve without explicitly binding the evidence digest it displayed. No unauthorized financial effect was demonstrated.",
+      "local_financial_effects": 0,
+      "compensating_controls": [
+        "Principal authentication",
+        "Operation digest required by HTTP schema",
+        "Server-side current evidence verification",
+        "Dispatch-time evidence recheck"
+      ],
+      "remediation": "Require expected_evidence_digest for positive transaction approval in the HTTP schema and service; retain an explicit rejection test for omission.",
+      "suggested_regression": "Assert a positive transaction decision without expected_evidence_digest returns 422 or a restrictive domain error.",
+      "phase12b": {
+        "status": "remediated_and_verified",
+        "source_changes": [
+          "execution_firewall/local.py",
+          "sdk/src/razor_sdk/client.py"
+        ],
+        "regression": [
+          "tests/test_phase12b_approval.py"
+        ],
+        "before": "HTTP 200 approved without evidence digest",
+        "after": "HTTP 403 approval_evidence_digest_required; correct digest remains eligible",
+        "verification": "69 focused passed; 574 full passed; isolated Chrome invoice and purchase passed"
+      }
+    }
+  ]
+}

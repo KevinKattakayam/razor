@@ -1,7 +1,7 @@
 /* ==========================================================================
    ATRL Console — Design System
    Palette: audit-ledger / trading-terminal
-   Typography: IBM Plex Sans (UI) + IBM Plex Mono (data)
+   Typography: system UI and local monospace stacks (no network fonts)
    ========================================================================== */
 
 /* --- Tokens ------------------------------------------------------------ */
@@ -37,8 +37,8 @@
     --sp-7: 48px;
 
     /* Typography */
-    --sans: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, sans-serif;
-    --mono: 'IBM Plex Mono', 'Consolas', monospace;
+    --sans: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    --mono: ui-monospace, SFMono-Regular, 'Consolas', monospace;
 
     /* Border radius — single value, used everywhere */
     --radius: 3px;

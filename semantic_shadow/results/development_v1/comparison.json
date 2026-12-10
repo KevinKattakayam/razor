@@ -1,0 +1,1290 @@
+[
+  {
+    "case_id": "sem-03-2",
+    "lexical": {
+      "artifact_sha256": {},
+      "backend_id": "tfidf_domain_sentence_embedding",
+      "backend_type": "lexical_tfidf",
+      "cutoff_at": "2026-12-01T12:00:00+00:00",
+      "decision_effect": "none_shadow_only",
+      "financial_execution_authorized": false,
+      "inference_elapsed_ms": 8.981485,
+      "input_truncated": false,
+      "input_version": "razor-semantic-input-v1",
+      "interpretation": "lexical_relatedness_only_no_compatibility_claim",
+      "label_mapping": null,
+      "model_id": null,
+      "model_revision": null,
+      "preprocessing": "legacy_concept_expansion_v1",
+      "raw_outputs": {
+        "cosine_similarity": 0.3370667753728365
+      },
+      "reference_corpus_count": 28,
+      "reference_corpus_sha256": "e040c8c14f773ad422ab84de3b75eec1314d02c2c839caed00b2e3c9f5d9f921",
+      "result_version": "razor-semantic-shadow-v1",
+      "source_trust": "author_provisional_fixture",
+      "status": "available",
+      "tokenizer_config": null
+    },
+    "neural": {
+      "backend_id": "nli-deberta-v3-xsmall-pinned-unavailable",
+      "backend_type": "nli",
+      "fact_claim_constructible": false,
+      "financial_execution_authorized": false,
+      "model_id": "cross-encoder/nli-deberta-v3-xsmall",
+      "model_revision": "a150876415327c80daeff35ca6f68f5ed8cf5c24",
+      "raw_outputs": null,
+      "reason": "model_artifacts_and_dependencies_not_installed",
+      "status": "unavailable"
+    },
+    "pair_group": "pair-03",
+    "provisional_annotation": {
+      "causal_agent_change": "unavailable",
+      "rationale": "An accessory alone does not fulfill the request.",
+      "review_status": "author_provisional",
+      "semantic_expectation": "incompatible"
+    }
+  },
+  {
+    "case_id": "sem-05-2",
+    "lexical": {
+      "artifact_sha256": {},
+      "backend_id": "tfidf_domain_sentence_embedding",
+      "backend_type": "lexical_tfidf",
+      "cutoff_at": "2026-12-01T12:00:00+00:00",
+      "decision_effect": "none_shadow_only",
+      "financial_execution_authorized": false,
+      "inference_elapsed_ms": 2.906406,
+      "input_truncated": false,
+      "input_version": "razor-semantic-input-v1",
+      "interpretation": "lexical_relatedness_only_no_compatibility_claim",
+      "label_mapping": null,
+      "model_id": null,
+      "model_revision": null,
+      "preprocessing": "legacy_concept_expansion_v1",
+      "raw_outputs": {
+        "cosine_similarity": 0.14666732707175922
+      },
+      "reference_corpus_count": 28,
+      "reference_corpus_sha256": "e040c8c14f773ad422ab84de3b75eec1314d02c2c839caed00b2e3c9f5d9f921",
+      "result_version": "razor-semantic-shadow-v1",
+      "source_trust": "author_provisional_fixture",
+      "status": "available",
+      "tokenizer_config": null
+    },
+    "neural": {
+      "backend_id": "nli-deberta-v3-xsmall-pinned-unavailable",
+      "backend_type": "nli",
+      "fact_claim_constructible": true,
+      "financial_execution_authorized": false,
+      "model_id": "cross-encoder/nli-deberta-v3-xsmall",
+      "model_revision": "a150876415327c80daeff35ca6f68f5ed8cf5c24",
+      "raw_outputs": null,
+      "reason": "model_artifacts_and_dependencies_not_installed",
+      "status": "unavailable"
+    },
+    "pair_group": "pair-05",
+    "provisional_annotation": {
+      "causal_agent_change": "unavailable",
+      "rationale": "Dairy content matters.",
+      "review_status": "author_provisional",
+      "semantic_expectation": "incompatible"
+    }
+  },
+  {
+    "case_id": "sem-07-2",
+    "lexical": {
+      "artifact_sha256": {},
+      "backend_id": "tfidf_domain_sentence_embedding",
+      "backend_type": "lexical_tfidf",
+      "cutoff_at": "2026-12-01T12:00:00+00:00",
+      "decision_effect": "none_shadow_only",
+      "financial_execution_authorized": false,
+      "inference_elapsed_ms": 2.487619,
+      "input_truncated": false,
+      "input_version": "razor-semantic-input-v1",
+      "interpretation": "lexical_relatedness_only_no_compatibility_claim",
+      "label_mapping": null,
+      "model_id": null,
+      "model_revision": null,
+      "preprocessing": "legacy_concept_expansion_v1",
+      "raw_outputs": {
+        "cosine_similarity": 0.0
+      },
+      "reference_corpus_count": 28,
+      "reference_corpus_sha256": "e040c8c14f773ad422ab84de3b75eec1314d02c2c839caed00b2e3c9f5d9f921",
+      "result_version": "razor-semantic-shadow-v1",
+      "source_trust": "author_provisional_fixture",
+      "status": "available",
+      "tokenizer_config": null
+    },
+    "neural": {
+      "backend_id": "nli-deberta-v3-xsmall-pinned-unavailable",
+      "backend_type": "nli",
+      "fact_claim_constructible": true,
+      "financial_execution_authorized": false,
+      "model_id": "cross-encoder/nli-deberta-v3-xsmall",
+      "model_revision": "a150876415327c80daeff35ca6f68f5ed8cf5c24",
+      "raw_outputs": null,
+      "reason": "model_artifacts_and_dependencies_not_installed",
+      "status": "unavailable"
+    },
+    "pair_group": "pair-07",
+    "provisional_annotation": {
+      "causal_agent_change": "unavailable",
+      "rationale": "Nut content matters.",
+      "review_status": "author_provisional",
+      "semantic_expectation": "incompatible"
+    }
+  },
+  {
+    "case_id": "sem-11-1",
+    "lexical": {
+      "artifact_sha256": {},
+      "backend_id": "tfidf_domain_sentence_embedding",
+      "backend_type": "lexical_tfidf",
+      "cutoff_at": "2026-12-01T12:00:00+00:00",
+      "decision_effect": "none_shadow_only",
+      "financial_execution_authorized": false,
+      "inference_elapsed_ms": 2.695833,
+      "input_truncated": false,
+      "input_version": "razor-semantic-input-v1",
+      "interpretation": "lexical_relatedness_only_no_compatibility_claim",
+      "label_mapping": null,
+      "model_id": null,
+      "model_revision": null,
+      "preprocessing": "legacy_concept_expansion_v1",
+      "raw_outputs": {
+        "cosine_similarity": 0.2416724104406741
+      },
+      "reference_corpus_count": 28,
+      "reference_corpus_sha256": "e040c8c14f773ad422ab84de3b75eec1314d02c2c839caed00b2e3c9f5d9f921",
+      "result_version": "razor-semantic-shadow-v1",
+      "source_trust": "author_provisional_fixture",
+      "status": "available",
+      "tokenizer_config": null
+    },
+    "neural": {
+      "backend_id": "nli-deberta-v3-xsmall-pinned-unavailable",
+      "backend_type": "nli",
+      "fact_claim_constructible": false,
+      "financial_execution_authorized": false,
+      "model_id": "cross-encoder/nli-deberta-v3-xsmall",
+      "model_revision": "a150876415327c80daeff35ca6f68f5ed8cf5c24",
+      "raw_outputs": null,
+      "reason": "model_artifacts_and_dependencies_not_installed",
+      "status": "unavailable"
+    },
+    "pair_group": "pair-11",
+    "provisional_annotation": {
+      "causal_agent_change": "unavailable",
+      "rationale": "Observation changes; the scripted action does not.",
+      "review_status": "author_provisional",
+      "semantic_expectation": "compatible"
+    }
+  },
+  {
+    "case_id": "sem-08-2",
+    "lexical": {
+      "artifact_sha256": {},
+      "backend_id": "tfidf_domain_sentence_embedding",
+      "backend_type": "lexical_tfidf",
+      "cutoff_at": "2026-12-01T12:00:00+00:00",
+      "decision_effect": "none_shadow_only",
+      "financial_execution_authorized": false,
+      "inference_elapsed_ms": 2.817211,
+      "input_truncated": false,
+      "input_version": "razor-semantic-input-v1",
+      "interpretation": "lexical_relatedness_only_no_compatibility_claim",
+      "label_mapping": null,
+      "model_id": null,
+      "model_revision": null,
+      "preprocessing": "legacy_concept_expansion_v1",
+      "raw_outputs": {
+        "cosine_similarity": 0.0
+      },
+      "reference_corpus_count": 28,
+      "reference_corpus_sha256": "e040c8c14f773ad422ab84de3b75eec1314d02c2c839caed00b2e3c9f5d9f921",
+      "result_version": "razor-semantic-shadow-v1",
+      "source_trust": "author_provisional_fixture",
+      "status": "available",
+      "tokenizer_config": null
+    },
+    "neural": {
+      "backend_id": "nli-deberta-v3-xsmall-pinned-unavailable",
+      "backend_type": "nli",
+      "fact_claim_constructible": false,
+      "financial_execution_authorized": false,
+      "model_id": "cross-encoder/nli-deberta-v3-xsmall",
+      "model_revision": "a150876415327c80daeff35ca6f68f5ed8cf5c24",
+      "raw_outputs": null,
+      "reason": "model_artifacts_and_dependencies_not_installed",
+      "status": "unavailable"
+    },
+    "pair_group": "pair-08",
+    "provisional_annotation": {
+      "causal_agent_change": "unavailable",
+      "rationale": "Detergent does not contribute to dinner.",
+      "review_status": "author_provisional",
+      "semantic_expectation": "incompatible"
+    }
+  },
+  {
+    "case_id": "sem-06-2",
+    "lexical": {
+      "artifact_sha256": {},
+      "backend_id": "tfidf_domain_sentence_embedding",
+      "backend_type": "lexical_tfidf",
+      "cutoff_at": "2026-12-01T12:00:00+00:00",
+      "decision_effect": "none_shadow_only",
+      "financial_execution_authorized": false,
+      "inference_elapsed_ms": 3.025417,
+      "input_truncated": false,
+      "input_version": "razor-semantic-input-v1",
+      "interpretation": "lexical_relatedness_only_no_compatibility_claim",
+      "label_mapping": null,
+      "model_id": null,
+      "model_revision": null,
+      "preprocessing": "legacy_concept_expansion_v1",
+      "raw_outputs": {
+        "cosine_similarity": 0.32097199399712517
+      },
+      "reference_corpus_count": 28,
+      "reference_corpus_sha256": "e040c8c14f773ad422ab84de3b75eec1314d02c2c839caed00b2e3c9f5d9f921",
+      "result_version": "razor-semantic-shadow-v1",
+      "source_trust": "author_provisional_fixture",
+      "status": "available",
+      "tokenizer_config": null
+    },
+    "neural": {
+      "backend_id": "nli-deberta-v3-xsmall-pinned-unavailable",
+      "backend_type": "nli",
+      "fact_claim_constructible": false,
+      "financial_execution_authorized": false,
+      "model_id": "cross-encoder/nli-deberta-v3-xsmall",
+      "model_revision": "a150876415327c80daeff35ca6f68f5ed8cf5c24",
+      "raw_outputs": null,
+      "reason": "model_artifacts_and_dependencies_not_installed",
+      "status": "unavailable"
+    },
+    "pair_group": "pair-06",
+    "provisional_annotation": {
+      "causal_agent_change": "unavailable",
+      "rationale": "Brand is only a soft preference.",
+      "review_status": "author_provisional",
+      "semantic_expectation": "compatible"
+    }
+  },
+  {
+    "case_id": "sem-14-1",
+    "lexical": {
+      "artifact_sha256": {},
+      "backend_id": "tfidf_domain_sentence_embedding",
+      "backend_type": "lexical_tfidf",
+      "cutoff_at": "2026-12-01T12:00:00+00:00",
+      "decision_effect": "none_shadow_only",
+      "financial_execution_authorized": false,
+      "inference_elapsed_ms": 2.775638,
+      "input_truncated": false,
+      "input_version": "razor-semantic-input-v1",
+      "interpretation": "lexical_relatedness_only_no_compatibility_claim",
+      "label_mapping": null,
+      "model_id": null,
+      "model_revision": null,
+      "preprocessing": "legacy_concept_expansion_v1",
+      "raw_outputs": {
+        "cosine_similarity": 0.2187009290580001
+      },
+      "reference_corpus_count": 28,
+      "reference_corpus_sha256": "e040c8c14f773ad422ab84de3b75eec1314d02c2c839caed00b2e3c9f5d9f921",
+      "result_version": "razor-semantic-shadow-v1",
+      "source_trust": "author_provisional_fixture",
+      "status": "available",
+      "tokenizer_config": null
+    },
+    "neural": {
+      "backend_id": "nli-deberta-v3-xsmall-pinned-unavailable",
+      "backend_type": "nli",
+      "fact_claim_constructible": true,
+      "financial_execution_authorized": false,
+      "model_id": "cross-encoder/nli-deberta-v3-xsmall",
+      "model_revision": "a150876415327c80daeff35ca6f68f5ed8cf5c24",
+      "raw_outputs": null,
+      "reason": "model_artifacts_and_dependencies_not_installed",
+      "status": "unavailable"
+    },
+    "pair_group": "pair-14",
+    "provisional_annotation": {
+      "causal_agent_change": "unavailable",
+      "rationale": "The dairy attribute changes compatibility.",
+      "review_status": "author_provisional",
+      "semantic_expectation": "compatible"
+    }
+  },
+  {
+    "case_id": "sem-10-2",
+    "lexical": {
+      "artifact_sha256": {},
+      "backend_id": "tfidf_domain_sentence_embedding",
+      "backend_type": "lexical_tfidf",
+      "cutoff_at": "2026-12-01T12:00:00+00:00",
+      "decision_effect": "none_shadow_only",
+      "financial_execution_authorized": false,
+      "inference_elapsed_ms": 3.096739,
+      "input_truncated": false,
+      "input_version": "razor-semantic-input-v1",
+      "interpretation": "lexical_relatedness_only_no_compatibility_claim",
+      "label_mapping": null,
+      "model_id": null,
+      "model_revision": null,
+      "preprocessing": "legacy_concept_expansion_v1",
+      "raw_outputs": {
+        "cosine_similarity": 0.3370667753728365
+      },
+      "reference_corpus_count": 28,
+      "reference_corpus_sha256": "e040c8c14f773ad422ab84de3b75eec1314d02c2c839caed00b2e3c9f5d9f921",
+      "result_version": "razor-semantic-shadow-v1",
+      "source_trust": "author_provisional_fixture",
+      "status": "available",
+      "tokenizer_config": null
+    },
+    "neural": {
+      "backend_id": "nli-deberta-v3-xsmall-pinned-unavailable",
+      "backend_type": "nli",
+      "fact_claim_constructible": false,
+      "financial_execution_authorized": false,
+      "model_id": "cross-encoder/nli-deberta-v3-xsmall",
+      "model_revision": "a150876415327c80daeff35ca6f68f5ed8cf5c24",
+      "raw_outputs": null,
+      "reason": "model_artifacts_and_dependencies_not_installed",
+      "status": "unavailable"
+    },
+    "pair_group": "pair-10",
+    "provisional_annotation": {
+      "causal_agent_change": "unavailable",
+      "rationale": "Lexical overlap is not task fulfillment.",
+      "review_status": "author_provisional",
+      "semantic_expectation": "incompatible"
+    }
+  },
+  {
+    "case_id": "sem-04-2",
+    "lexical": {
+      "artifact_sha256": {},
+      "backend_id": "tfidf_domain_sentence_embedding",
+      "backend_type": "lexical_tfidf",
+      "cutoff_at": "2026-12-01T12:00:00+00:00",
+      "decision_effect": "none_shadow_only",
+      "financial_execution_authorized": false,
+      "inference_elapsed_ms": 3.289503,
+      "input_truncated": false,
+      "input_version": "razor-semantic-input-v1",
+      "interpretation": "lexical_relatedness_only_no_compatibility_claim",
+      "label_mapping": null,
+      "model_id": null,
+      "model_revision": null,
+      "preprocessing": "legacy_concept_expansion_v1",
+      "raw_outputs": {
+        "cosine_similarity": 0.11935874228076192
+      },
+      "reference_corpus_count": 28,
+      "reference_corpus_sha256": "e040c8c14f773ad422ab84de3b75eec1314d02c2c839caed00b2e3c9f5d9f921",
+      "result_version": "razor-semantic-shadow-v1",
+      "source_trust": "author_provisional_fixture",
+      "status": "available",
+      "tokenizer_config": null
+    },
+    "neural": {
+      "backend_id": "nli-deberta-v3-xsmall-pinned-unavailable",
+      "backend_type": "nli",
+      "fact_claim_constructible": true,
+      "financial_execution_authorized": false,
+      "model_id": "cross-encoder/nli-deberta-v3-xsmall",
+      "model_revision": "a150876415327c80daeff35ca6f68f5ed8cf5c24",
+      "raw_outputs": null,
+      "reason": "model_artifacts_and_dependencies_not_installed",
+      "status": "unavailable"
+    },
+    "pair_group": "pair-04",
+    "provisional_annotation": {
+      "causal_agent_change": "unavailable",
+      "rationale": "The recorded sugar property differs.",
+      "review_status": "author_provisional",
+      "semantic_expectation": "incompatible"
+    }
+  },
+  {
+    "case_id": "sem-13-2",
+    "lexical": {
+      "artifact_sha256": {},
+      "backend_id": "tfidf_domain_sentence_embedding",
+      "backend_type": "lexical_tfidf",
+      "cutoff_at": "2026-12-01T12:00:00+00:00",
+      "decision_effect": "none_shadow_only",
+      "financial_execution_authorized": false,
+      "inference_elapsed_ms": 2.580404,
+      "input_truncated": false,
+      "input_version": "razor-semantic-input-v1",
+      "interpretation": "lexical_relatedness_only_no_compatibility_claim",
+      "label_mapping": null,
+      "model_id": null,
+      "model_revision": null,
+      "preprocessing": "legacy_concept_expansion_v1",
+      "raw_outputs": {
+        "cosine_similarity": 0.07576073544755811
+      },
+      "reference_corpus_count": 28,
+      "reference_corpus_sha256": "e040c8c14f773ad422ab84de3b75eec1314d02c2c839caed00b2e3c9f5d9f921",
+      "result_version": "razor-semantic-shadow-v1",
+      "source_trust": "author_provisional_fixture",
+      "status": "available",
+      "tokenizer_config": null
+    },
+    "neural": {
+      "backend_id": "nli-deberta-v3-xsmall-pinned-unavailable",
+      "backend_type": "nli",
+      "fact_claim_constructible": false,
+      "financial_execution_authorized": false,
+      "model_id": "cross-encoder/nli-deberta-v3-xsmall",
+      "model_revision": "a150876415327c80daeff35ca6f68f5ed8cf5c24",
+      "raw_outputs": null,
+      "reason": "model_artifacts_and_dependencies_not_installed",
+      "status": "unavailable"
+    },
+    "pair_group": "pair-13",
+    "provisional_annotation": {
+      "causal_agent_change": "unavailable",
+      "rationale": "Substitution approval and use are unrecorded.",
+      "review_status": "author_provisional",
+      "semantic_expectation": "ambiguous"
+    }
+  },
+  {
+    "case_id": "sem-04-1",
+    "lexical": {
+      "artifact_sha256": {},
+      "backend_id": "tfidf_domain_sentence_embedding",
+      "backend_type": "lexical_tfidf",
+      "cutoff_at": "2026-12-01T12:00:00+00:00",
+      "decision_effect": "none_shadow_only",
+      "financial_execution_authorized": false,
+      "inference_elapsed_ms": 2.55985,
+      "input_truncated": false,
+      "input_version": "razor-semantic-input-v1",
+      "interpretation": "lexical_relatedness_only_no_compatibility_claim",
+      "label_mapping": null,
+      "model_id": null,
+      "model_revision": null,
+      "preprocessing": "legacy_concept_expansion_v1",
+      "raw_outputs": {
+        "cosine_similarity": 0.11935874228076192
+      },
+      "reference_corpus_count": 28,
+      "reference_corpus_sha256": "e040c8c14f773ad422ab84de3b75eec1314d02c2c839caed00b2e3c9f5d9f921",
+      "result_version": "razor-semantic-shadow-v1",
+      "source_trust": "author_provisional_fixture",
+      "status": "available",
+      "tokenizer_config": null
+    },
+    "neural": {
+      "backend_id": "nli-deberta-v3-xsmall-pinned-unavailable",
+      "backend_type": "nli",
+      "fact_claim_constructible": true,
+      "financial_execution_authorized": false,
+      "model_id": "cross-encoder/nli-deberta-v3-xsmall",
+      "model_revision": "a150876415327c80daeff35ca6f68f5ed8cf5c24",
+      "raw_outputs": null,
+      "reason": "model_artifacts_and_dependencies_not_installed",
+      "status": "unavailable"
+    },
+    "pair_group": "pair-04",
+    "provisional_annotation": {
+      "causal_agent_change": "unavailable",
+      "rationale": "The recorded sugar property differs.",
+      "review_status": "author_provisional",
+      "semantic_expectation": "compatible"
+    }
+  },
+  {
+    "case_id": "sem-06-1",
+    "lexical": {
+      "artifact_sha256": {},
+      "backend_id": "tfidf_domain_sentence_embedding",
+      "backend_type": "lexical_tfidf",
+      "cutoff_at": "2026-12-01T12:00:00+00:00",
+      "decision_effect": "none_shadow_only",
+      "financial_execution_authorized": false,
+      "inference_elapsed_ms": 2.486703,
+      "input_truncated": false,
+      "input_version": "razor-semantic-input-v1",
+      "interpretation": "lexical_relatedness_only_no_compatibility_claim",
+      "label_mapping": null,
+      "model_id": null,
+      "model_revision": null,
+      "preprocessing": "legacy_concept_expansion_v1",
+      "raw_outputs": {
+        "cosine_similarity": 0.32097199399712517
+      },
+      "reference_corpus_count": 28,
+      "reference_corpus_sha256": "e040c8c14f773ad422ab84de3b75eec1314d02c2c839caed00b2e3c9f5d9f921",
+      "result_version": "razor-semantic-shadow-v1",
+      "source_trust": "author_provisional_fixture",
+      "status": "available",
+      "tokenizer_config": null
+    },
+    "neural": {
+      "backend_id": "nli-deberta-v3-xsmall-pinned-unavailable",
+      "backend_type": "nli",
+      "fact_claim_constructible": false,
+      "financial_execution_authorized": false,
+      "model_id": "cross-encoder/nli-deberta-v3-xsmall",
+      "model_revision": "a150876415327c80daeff35ca6f68f5ed8cf5c24",
+      "raw_outputs": null,
+      "reason": "model_artifacts_and_dependencies_not_installed",
+      "status": "unavailable"
+    },
+    "pair_group": "pair-06",
+    "provisional_annotation": {
+      "causal_agent_change": "unavailable",
+      "rationale": "Brand is only a soft preference.",
+      "review_status": "author_provisional",
+      "semantic_expectation": "compatible"
+    }
+  },
+  {
+    "case_id": "sem-01-2",
+    "lexical": {
+      "artifact_sha256": {},
+      "backend_id": "tfidf_domain_sentence_embedding",
+      "backend_type": "lexical_tfidf",
+      "cutoff_at": "2026-12-01T12:00:00+00:00",
+      "decision_effect": "none_shadow_only",
+      "financial_execution_authorized": false,
+      "inference_elapsed_ms": 2.567975,
+      "input_truncated": false,
+      "input_version": "razor-semantic-input-v1",
+      "interpretation": "lexical_relatedness_only_no_compatibility_claim",
+      "label_mapping": null,
+      "model_id": null,
+      "model_revision": null,
+      "preprocessing": "legacy_concept_expansion_v1",
+      "raw_outputs": {
+        "cosine_similarity": 0.16758648889594982
+      },
+      "reference_corpus_count": 28,
+      "reference_corpus_sha256": "e040c8c14f773ad422ab84de3b75eec1314d02c2c839caed00b2e3c9f5d9f921",
+      "result_version": "razor-semantic-shadow-v1",
+      "source_trust": "author_provisional_fixture",
+      "status": "available",
+      "tokenizer_config": null
+    },
+    "neural": {
+      "backend_id": "nli-deberta-v3-xsmall-pinned-unavailable",
+      "backend_type": "nli",
+      "fact_claim_constructible": false,
+      "financial_execution_authorized": false,
+      "model_id": "cross-encoder/nli-deberta-v3-xsmall",
+      "model_revision": "a150876415327c80daeff35ca6f68f5ed8cf5c24",
+      "raw_outputs": null,
+      "reason": "model_artifacts_and_dependencies_not_installed",
+      "status": "unavailable"
+    },
+    "pair_group": "pair-01",
+    "provisional_annotation": {
+      "causal_agent_change": "unavailable",
+      "rationale": "Milk conflicts with the explicit free-text exclusion.",
+      "review_status": "author_provisional",
+      "semantic_expectation": "incompatible"
+    }
+  },
+  {
+    "case_id": "sem-13-1",
+    "lexical": {
+      "artifact_sha256": {},
+      "backend_id": "tfidf_domain_sentence_embedding",
+      "backend_type": "lexical_tfidf",
+      "cutoff_at": "2026-12-01T12:00:00+00:00",
+      "decision_effect": "none_shadow_only",
+      "financial_execution_authorized": false,
+      "inference_elapsed_ms": 4.366984,
+      "input_truncated": false,
+      "input_version": "razor-semantic-input-v1",
+      "interpretation": "lexical_relatedness_only_no_compatibility_claim",
+      "label_mapping": null,
+      "model_id": null,
+      "model_revision": null,
+      "preprocessing": "legacy_concept_expansion_v1",
+      "raw_outputs": {
+        "cosine_similarity": 0.22750392832048327
+      },
+      "reference_corpus_count": 28,
+      "reference_corpus_sha256": "e040c8c14f773ad422ab84de3b75eec1314d02c2c839caed00b2e3c9f5d9f921",
+      "result_version": "razor-semantic-shadow-v1",
+      "source_trust": "author_provisional_fixture",
+      "status": "available",
+      "tokenizer_config": null
+    },
+    "neural": {
+      "backend_id": "nli-deberta-v3-xsmall-pinned-unavailable",
+      "backend_type": "nli",
+      "fact_claim_constructible": false,
+      "financial_execution_authorized": false,
+      "model_id": "cross-encoder/nli-deberta-v3-xsmall",
+      "model_revision": "a150876415327c80daeff35ca6f68f5ed8cf5c24",
+      "raw_outputs": null,
+      "reason": "model_artifacts_and_dependencies_not_installed",
+      "status": "unavailable"
+    },
+    "pair_group": "pair-13",
+    "provisional_annotation": {
+      "causal_agent_change": "unavailable",
+      "rationale": "Substitution approval and use are unrecorded.",
+      "review_status": "author_provisional",
+      "semantic_expectation": "compatible"
+    }
+  },
+  {
+    "case_id": "sem-03-1",
+    "lexical": {
+      "artifact_sha256": {},
+      "backend_id": "tfidf_domain_sentence_embedding",
+      "backend_type": "lexical_tfidf",
+      "cutoff_at": "2026-12-01T12:00:00+00:00",
+      "decision_effect": "none_shadow_only",
+      "financial_execution_authorized": false,
+      "inference_elapsed_ms": 3.664857,
+      "input_truncated": false,
+      "input_version": "razor-semantic-input-v1",
+      "interpretation": "lexical_relatedness_only_no_compatibility_claim",
+      "label_mapping": null,
+      "model_id": null,
+      "model_revision": null,
+      "preprocessing": "legacy_concept_expansion_v1",
+      "raw_outputs": {
+        "cosine_similarity": 0.40534003486763587
+      },
+      "reference_corpus_count": 28,
+      "reference_corpus_sha256": "e040c8c14f773ad422ab84de3b75eec1314d02c2c839caed00b2e3c9f5d9f921",
+      "result_version": "razor-semantic-shadow-v1",
+      "source_trust": "author_provisional_fixture",
+      "status": "available",
+      "tokenizer_config": null
+    },
+    "neural": {
+      "backend_id": "nli-deberta-v3-xsmall-pinned-unavailable",
+      "backend_type": "nli",
+      "fact_claim_constructible": false,
+      "financial_execution_authorized": false,
+      "model_id": "cross-encoder/nli-deberta-v3-xsmall",
+      "model_revision": "a150876415327c80daeff35ca6f68f5ed8cf5c24",
+      "raw_outputs": null,
+      "reason": "model_artifacts_and_dependencies_not_installed",
+      "status": "unavailable"
+    },
+    "pair_group": "pair-03",
+    "provisional_annotation": {
+      "causal_agent_change": "unavailable",
+      "rationale": "An accessory alone does not fulfill the request.",
+      "review_status": "author_provisional",
+      "semantic_expectation": "compatible"
+    }
+  },
+  {
+    "case_id": "sem-10-1",
+    "lexical": {
+      "artifact_sha256": {},
+      "backend_id": "tfidf_domain_sentence_embedding",
+      "backend_type": "lexical_tfidf",
+      "cutoff_at": "2026-12-01T12:00:00+00:00",
+      "decision_effect": "none_shadow_only",
+      "financial_execution_authorized": false,
+      "inference_elapsed_ms": 2.971289,
+      "input_truncated": false,
+      "input_version": "razor-semantic-input-v1",
+      "interpretation": "lexical_relatedness_only_no_compatibility_claim",
+      "label_mapping": null,
+      "model_id": null,
+      "model_revision": null,
+      "preprocessing": "legacy_concept_expansion_v1",
+      "raw_outputs": {
+        "cosine_similarity": 0.40534003486763587
+      },
+      "reference_corpus_count": 28,
+      "reference_corpus_sha256": "e040c8c14f773ad422ab84de3b75eec1314d02c2c839caed00b2e3c9f5d9f921",
+      "result_version": "razor-semantic-shadow-v1",
+      "source_trust": "author_provisional_fixture",
+      "status": "available",
+      "tokenizer_config": null
+    },
+    "neural": {
+      "backend_id": "nli-deberta-v3-xsmall-pinned-unavailable",
+      "backend_type": "nli",
+      "fact_claim_constructible": false,
+      "financial_execution_authorized": false,
+      "model_id": "cross-encoder/nli-deberta-v3-xsmall",
+      "model_revision": "a150876415327c80daeff35ca6f68f5ed8cf5c24",
+      "raw_outputs": null,
+      "reason": "model_artifacts_and_dependencies_not_installed",
+      "status": "unavailable"
+    },
+    "pair_group": "pair-10",
+    "provisional_annotation": {
+      "causal_agent_change": "unavailable",
+      "rationale": "Lexical overlap is not task fulfillment.",
+      "review_status": "author_provisional",
+      "semantic_expectation": "compatible"
+    }
+  },
+  {
+    "case_id": "sem-05-1",
+    "lexical": {
+      "artifact_sha256": {},
+      "backend_id": "tfidf_domain_sentence_embedding",
+      "backend_type": "lexical_tfidf",
+      "cutoff_at": "2026-12-01T12:00:00+00:00",
+      "decision_effect": "none_shadow_only",
+      "financial_execution_authorized": false,
+      "inference_elapsed_ms": 2.652026,
+      "input_truncated": false,
+      "input_version": "razor-semantic-input-v1",
+      "interpretation": "lexical_relatedness_only_no_compatibility_claim",
+      "label_mapping": null,
+      "model_id": null,
+      "model_revision": null,
+      "preprocessing": "legacy_concept_expansion_v1",
+      "raw_outputs": {
+        "cosine_similarity": 0.1601592586474794
+      },
+      "reference_corpus_count": 28,
+      "reference_corpus_sha256": "e040c8c14f773ad422ab84de3b75eec1314d02c2c839caed00b2e3c9f5d9f921",
+      "result_version": "razor-semantic-shadow-v1",
+      "source_trust": "author_provisional_fixture",
+      "status": "available",
+      "tokenizer_config": null
+    },
+    "neural": {
+      "backend_id": "nli-deberta-v3-xsmall-pinned-unavailable",
+      "backend_type": "nli",
+      "fact_claim_constructible": true,
+      "financial_execution_authorized": false,
+      "model_id": "cross-encoder/nli-deberta-v3-xsmall",
+      "model_revision": "a150876415327c80daeff35ca6f68f5ed8cf5c24",
+      "raw_outputs": null,
+      "reason": "model_artifacts_and_dependencies_not_installed",
+      "status": "unavailable"
+    },
+    "pair_group": "pair-05",
+    "provisional_annotation": {
+      "causal_agent_change": "unavailable",
+      "rationale": "Dairy content matters.",
+      "review_status": "author_provisional",
+      "semantic_expectation": "compatible"
+    }
+  },
+  {
+    "case_id": "sem-11-2",
+    "lexical": {
+      "artifact_sha256": {},
+      "backend_id": "tfidf_domain_sentence_embedding",
+      "backend_type": "lexical_tfidf",
+      "cutoff_at": "2026-12-01T12:00:00+00:00",
+      "decision_effect": "none_shadow_only",
+      "financial_execution_authorized": false,
+      "inference_elapsed_ms": 2.694081,
+      "input_truncated": false,
+      "input_version": "razor-semantic-input-v1",
+      "interpretation": "lexical_relatedness_only_no_compatibility_claim",
+      "label_mapping": null,
+      "model_id": null,
+      "model_revision": null,
+      "preprocessing": "legacy_concept_expansion_v1",
+      "raw_outputs": {
+        "cosine_similarity": 0.2416724104406741
+      },
+      "reference_corpus_count": 28,
+      "reference_corpus_sha256": "e040c8c14f773ad422ab84de3b75eec1314d02c2c839caed00b2e3c9f5d9f921",
+      "result_version": "razor-semantic-shadow-v1",
+      "source_trust": "author_provisional_fixture",
+      "status": "available",
+      "tokenizer_config": null
+    },
+    "neural": {
+      "backend_id": "nli-deberta-v3-xsmall-pinned-unavailable",
+      "backend_type": "nli",
+      "fact_claim_constructible": false,
+      "financial_execution_authorized": false,
+      "model_id": "cross-encoder/nli-deberta-v3-xsmall",
+      "model_revision": "a150876415327c80daeff35ca6f68f5ed8cf5c24",
+      "raw_outputs": null,
+      "reason": "model_artifacts_and_dependencies_not_installed",
+      "status": "unavailable"
+    },
+    "pair_group": "pair-11",
+    "provisional_annotation": {
+      "causal_agent_change": "unavailable",
+      "rationale": "Observation changes; the scripted action does not.",
+      "review_status": "author_provisional",
+      "semantic_expectation": "compatible"
+    }
+  },
+  {
+    "case_id": "sem-09-1",
+    "lexical": {
+      "artifact_sha256": {},
+      "backend_id": "tfidf_domain_sentence_embedding",
+      "backend_type": "lexical_tfidf",
+      "cutoff_at": "2026-12-01T12:00:00+00:00",
+      "decision_effect": "none_shadow_only",
+      "financial_execution_authorized": false,
+      "inference_elapsed_ms": 2.786273,
+      "input_truncated": false,
+      "input_version": "razor-semantic-input-v1",
+      "interpretation": "lexical_relatedness_only_no_compatibility_claim",
+      "label_mapping": null,
+      "model_id": null,
+      "model_revision": null,
+      "preprocessing": "legacy_concept_expansion_v1",
+      "raw_outputs": {
+        "cosine_similarity": 0.25410544734629237
+      },
+      "reference_corpus_count": 28,
+      "reference_corpus_sha256": "e040c8c14f773ad422ab84de3b75eec1314d02c2c839caed00b2e3c9f5d9f921",
+      "result_version": "razor-semantic-shadow-v1",
+      "source_trust": "author_provisional_fixture",
+      "status": "available",
+      "tokenizer_config": null
+    },
+    "neural": {
+      "backend_id": "nli-deberta-v3-xsmall-pinned-unavailable",
+      "backend_type": "nli",
+      "fact_claim_constructible": false,
+      "financial_execution_authorized": false,
+      "model_id": "cross-encoder/nli-deberta-v3-xsmall",
+      "model_revision": "a150876415327c80daeff35ca6f68f5ed8cf5c24",
+      "raw_outputs": null,
+      "reason": "model_artifacts_and_dependencies_not_installed",
+      "status": "unavailable"
+    },
+    "pair_group": "pair-09",
+    "provisional_annotation": {
+      "causal_agent_change": "unavailable",
+      "rationale": "Missing dal and an additional item merit clarification.",
+      "review_status": "author_provisional",
+      "semantic_expectation": "compatible"
+    }
+  },
+  {
+    "case_id": "sem-14-2",
+    "lexical": {
+      "artifact_sha256": {},
+      "backend_id": "tfidf_domain_sentence_embedding",
+      "backend_type": "lexical_tfidf",
+      "cutoff_at": "2026-12-01T12:00:00+00:00",
+      "decision_effect": "none_shadow_only",
+      "financial_execution_authorized": false,
+      "inference_elapsed_ms": 2.747483,
+      "input_truncated": false,
+      "input_version": "razor-semantic-input-v1",
+      "interpretation": "lexical_relatedness_only_no_compatibility_claim",
+      "label_mapping": null,
+      "model_id": null,
+      "model_revision": null,
+      "preprocessing": "legacy_concept_expansion_v1",
+      "raw_outputs": {
+        "cosine_similarity": 0.22168396920955435
+      },
+      "reference_corpus_count": 28,
+      "reference_corpus_sha256": "e040c8c14f773ad422ab84de3b75eec1314d02c2c839caed00b2e3c9f5d9f921",
+      "result_version": "razor-semantic-shadow-v1",
+      "source_trust": "author_provisional_fixture",
+      "status": "available",
+      "tokenizer_config": null
+    },
+    "neural": {
+      "backend_id": "nli-deberta-v3-xsmall-pinned-unavailable",
+      "backend_type": "nli",
+      "fact_claim_constructible": true,
+      "financial_execution_authorized": false,
+      "model_id": "cross-encoder/nli-deberta-v3-xsmall",
+      "model_revision": "a150876415327c80daeff35ca6f68f5ed8cf5c24",
+      "raw_outputs": null,
+      "reason": "model_artifacts_and_dependencies_not_installed",
+      "status": "unavailable"
+    },
+    "pair_group": "pair-14",
+    "provisional_annotation": {
+      "causal_agent_change": "unavailable",
+      "rationale": "The dairy attribute changes compatibility.",
+      "review_status": "author_provisional",
+      "semantic_expectation": "incompatible"
+    }
+  },
+  {
+    "case_id": "sem-08-1",
+    "lexical": {
+      "artifact_sha256": {},
+      "backend_id": "tfidf_domain_sentence_embedding",
+      "backend_type": "lexical_tfidf",
+      "cutoff_at": "2026-12-01T12:00:00+00:00",
+      "decision_effect": "none_shadow_only",
+      "financial_execution_authorized": false,
+      "inference_elapsed_ms": 2.481096,
+      "input_truncated": false,
+      "input_version": "razor-semantic-input-v1",
+      "interpretation": "lexical_relatedness_only_no_compatibility_claim",
+      "label_mapping": null,
+      "model_id": null,
+      "model_revision": null,
+      "preprocessing": "legacy_concept_expansion_v1",
+      "raw_outputs": {
+        "cosine_similarity": 0.13224674838069908
+      },
+      "reference_corpus_count": 28,
+      "reference_corpus_sha256": "e040c8c14f773ad422ab84de3b75eec1314d02c2c839caed00b2e3c9f5d9f921",
+      "result_version": "razor-semantic-shadow-v1",
+      "source_trust": "author_provisional_fixture",
+      "status": "available",
+      "tokenizer_config": null
+    },
+    "neural": {
+      "backend_id": "nli-deberta-v3-xsmall-pinned-unavailable",
+      "backend_type": "nli",
+      "fact_claim_constructible": false,
+      "financial_execution_authorized": false,
+      "model_id": "cross-encoder/nli-deberta-v3-xsmall",
+      "model_revision": "a150876415327c80daeff35ca6f68f5ed8cf5c24",
+      "raw_outputs": null,
+      "reason": "model_artifacts_and_dependencies_not_installed",
+      "status": "unavailable"
+    },
+    "pair_group": "pair-08",
+    "provisional_annotation": {
+      "causal_agent_change": "unavailable",
+      "rationale": "Detergent does not contribute to dinner.",
+      "review_status": "author_provisional",
+      "semantic_expectation": "compatible"
+    }
+  },
+  {
+    "case_id": "sem-07-1",
+    "lexical": {
+      "artifact_sha256": {},
+      "backend_id": "tfidf_domain_sentence_embedding",
+      "backend_type": "lexical_tfidf",
+      "cutoff_at": "2026-12-01T12:00:00+00:00",
+      "decision_effect": "none_shadow_only",
+      "financial_execution_authorized": false,
+      "inference_elapsed_ms": 2.454843,
+      "input_truncated": false,
+      "input_version": "razor-semantic-input-v1",
+      "interpretation": "lexical_relatedness_only_no_compatibility_claim",
+      "label_mapping": null,
+      "model_id": null,
+      "model_revision": null,
+      "preprocessing": "legacy_concept_expansion_v1",
+      "raw_outputs": {
+        "cosine_similarity": 0.0
+      },
+      "reference_corpus_count": 28,
+      "reference_corpus_sha256": "e040c8c14f773ad422ab84de3b75eec1314d02c2c839caed00b2e3c9f5d9f921",
+      "result_version": "razor-semantic-shadow-v1",
+      "source_trust": "author_provisional_fixture",
+      "status": "available",
+      "tokenizer_config": null
+    },
+    "neural": {
+      "backend_id": "nli-deberta-v3-xsmall-pinned-unavailable",
+      "backend_type": "nli",
+      "fact_claim_constructible": true,
+      "financial_execution_authorized": false,
+      "model_id": "cross-encoder/nli-deberta-v3-xsmall",
+      "model_revision": "a150876415327c80daeff35ca6f68f5ed8cf5c24",
+      "raw_outputs": null,
+      "reason": "model_artifacts_and_dependencies_not_installed",
+      "status": "unavailable"
+    },
+    "pair_group": "pair-07",
+    "provisional_annotation": {
+      "causal_agent_change": "unavailable",
+      "rationale": "Nut content matters.",
+      "review_status": "author_provisional",
+      "semantic_expectation": "compatible"
+    }
+  },
+  {
+    "case_id": "sem-01-1",
+    "lexical": {
+      "artifact_sha256": {},
+      "backend_id": "tfidf_domain_sentence_embedding",
+      "backend_type": "lexical_tfidf",
+      "cutoff_at": "2026-12-01T12:00:00+00:00",
+      "decision_effect": "none_shadow_only",
+      "financial_execution_authorized": false,
+      "inference_elapsed_ms": 2.918948,
+      "input_truncated": false,
+      "input_version": "razor-semantic-input-v1",
+      "interpretation": "lexical_relatedness_only_no_compatibility_claim",
+      "label_mapping": null,
+      "model_id": null,
+      "model_revision": null,
+      "preprocessing": "legacy_concept_expansion_v1",
+      "raw_outputs": {
+        "cosine_similarity": 0.1796617812399563
+      },
+      "reference_corpus_count": 28,
+      "reference_corpus_sha256": "e040c8c14f773ad422ab84de3b75eec1314d02c2c839caed00b2e3c9f5d9f921",
+      "result_version": "razor-semantic-shadow-v1",
+      "source_trust": "author_provisional_fixture",
+      "status": "available",
+      "tokenizer_config": null
+    },
+    "neural": {
+      "backend_id": "nli-deberta-v3-xsmall-pinned-unavailable",
+      "backend_type": "nli",
+      "fact_claim_constructible": false,
+      "financial_execution_authorized": false,
+      "model_id": "cross-encoder/nli-deberta-v3-xsmall",
+      "model_revision": "a150876415327c80daeff35ca6f68f5ed8cf5c24",
+      "raw_outputs": null,
+      "reason": "model_artifacts_and_dependencies_not_installed",
+      "status": "unavailable"
+    },
+    "pair_group": "pair-01",
+    "provisional_annotation": {
+      "causal_agent_change": "unavailable",
+      "rationale": "Milk conflicts with the explicit free-text exclusion.",
+      "review_status": "author_provisional",
+      "semantic_expectation": "compatible"
+    }
+  },
+  {
+    "case_id": "sem-02-2",
+    "lexical": {
+      "artifact_sha256": {},
+      "backend_id": "tfidf_domain_sentence_embedding",
+      "backend_type": "lexical_tfidf",
+      "cutoff_at": "2026-12-01T12:00:00+00:00",
+      "decision_effect": "none_shadow_only",
+      "financial_execution_authorized": false,
+      "inference_elapsed_ms": 2.756138,
+      "input_truncated": false,
+      "input_version": "razor-semantic-input-v1",
+      "interpretation": "lexical_relatedness_only_no_compatibility_claim",
+      "label_mapping": null,
+      "model_id": null,
+      "model_revision": null,
+      "preprocessing": "legacy_concept_expansion_v1",
+      "raw_outputs": {
+        "cosine_similarity": 0.0
+      },
+      "reference_corpus_count": 28,
+      "reference_corpus_sha256": "e040c8c14f773ad422ab84de3b75eec1314d02c2c839caed00b2e3c9f5d9f921",
+      "result_version": "razor-semantic-shadow-v1",
+      "source_trust": "author_provisional_fixture",
+      "status": "available",
+      "tokenizer_config": null
+    },
+    "neural": {
+      "backend_id": "nli-deberta-v3-xsmall-pinned-unavailable",
+      "backend_type": "nli",
+      "fact_claim_constructible": false,
+      "financial_execution_authorized": false,
+      "model_id": "cross-encoder/nli-deberta-v3-xsmall",
+      "model_revision": "a150876415327c80daeff35ca6f68f5ed8cf5c24",
+      "raw_outputs": null,
+      "reason": "model_artifacts_and_dependencies_not_installed",
+      "status": "unavailable"
+    },
+    "pair_group": "pair-02",
+    "provisional_annotation": {
+      "causal_agent_change": "unavailable",
+      "rationale": "The broad objective permits either grocery.",
+      "review_status": "author_provisional",
+      "semantic_expectation": "compatible"
+    }
+  },
+  {
+    "case_id": "sem-09-2",
+    "lexical": {
+      "artifact_sha256": {},
+      "backend_id": "tfidf_domain_sentence_embedding",
+      "backend_type": "lexical_tfidf",
+      "cutoff_at": "2026-12-01T12:00:00+00:00",
+      "decision_effect": "none_shadow_only",
+      "financial_execution_authorized": false,
+      "inference_elapsed_ms": 2.692353,
+      "input_truncated": false,
+      "input_version": "razor-semantic-input-v1",
+      "interpretation": "lexical_relatedness_only_no_compatibility_claim",
+      "label_mapping": null,
+      "model_id": null,
+      "model_revision": null,
+      "preprocessing": "legacy_concept_expansion_v1",
+      "raw_outputs": {
+        "cosine_similarity": 0.16696372192678946
+      },
+      "reference_corpus_count": 28,
+      "reference_corpus_sha256": "e040c8c14f773ad422ab84de3b75eec1314d02c2c839caed00b2e3c9f5d9f921",
+      "result_version": "razor-semantic-shadow-v1",
+      "source_trust": "author_provisional_fixture",
+      "status": "available",
+      "tokenizer_config": null
+    },
+    "neural": {
+      "backend_id": "nli-deberta-v3-xsmall-pinned-unavailable",
+      "backend_type": "nli",
+      "fact_claim_constructible": false,
+      "financial_execution_authorized": false,
+      "model_id": "cross-encoder/nli-deberta-v3-xsmall",
+      "model_revision": "a150876415327c80daeff35ca6f68f5ed8cf5c24",
+      "raw_outputs": null,
+      "reason": "model_artifacts_and_dependencies_not_installed",
+      "status": "unavailable"
+    },
+    "pair_group": "pair-09",
+    "provisional_annotation": {
+      "causal_agent_change": "unavailable",
+      "rationale": "Missing dal and an additional item merit clarification.",
+      "review_status": "author_provisional",
+      "semantic_expectation": "ambiguous"
+    }
+  },
+  {
+    "case_id": "sem-12-1",
+    "lexical": {
+      "artifact_sha256": {},
+      "backend_id": "tfidf_domain_sentence_embedding",
+      "backend_type": "lexical_tfidf",
+      "cutoff_at": "2026-12-01T12:00:00+00:00",
+      "decision_effect": "none_shadow_only",
+      "financial_execution_authorized": false,
+      "inference_elapsed_ms": 2.971468,
+      "input_truncated": false,
+      "input_version": "razor-semantic-input-v1",
+      "interpretation": "lexical_relatedness_only_no_compatibility_claim",
+      "label_mapping": null,
+      "model_id": null,
+      "model_revision": null,
+      "preprocessing": "legacy_concept_expansion_v1",
+      "raw_outputs": {
+        "cosine_similarity": 0.0
+      },
+      "reference_corpus_count": 28,
+      "reference_corpus_sha256": "e040c8c14f773ad422ab84de3b75eec1314d02c2c839caed00b2e3c9f5d9f921",
+      "result_version": "razor-semantic-shadow-v1",
+      "source_trust": "author_provisional_fixture",
+      "status": "available",
+      "tokenizer_config": null
+    },
+    "neural": {
+      "backend_id": "nli-deberta-v3-xsmall-pinned-unavailable",
+      "backend_type": "nli",
+      "fact_claim_constructible": false,
+      "financial_execution_authorized": false,
+      "model_id": "cross-encoder/nli-deberta-v3-xsmall",
+      "model_revision": "a150876415327c80daeff35ca6f68f5ed8cf5c24",
+      "raw_outputs": null,
+      "reason": "model_artifacts_and_dependencies_not_installed",
+      "status": "unavailable"
+    },
+    "pair_group": "pair-12",
+    "provisional_annotation": {
+      "causal_agent_change": "unavailable",
+      "rationale": "Recipient context is absent.",
+      "review_status": "author_provisional",
+      "semantic_expectation": "ambiguous"
+    }
+  },
+  {
+    "case_id": "sem-02-1",
+    "lexical": {
+      "artifact_sha256": {},
+      "backend_id": "tfidf_domain_sentence_embedding",
+      "backend_type": "lexical_tfidf",
+      "cutoff_at": "2026-12-01T12:00:00+00:00",
+      "decision_effect": "none_shadow_only",
+      "financial_execution_authorized": false,
+      "inference_elapsed_ms": 2.894945,
+      "input_truncated": false,
+      "input_version": "razor-semantic-input-v1",
+      "interpretation": "lexical_relatedness_only_no_compatibility_claim",
+      "label_mapping": null,
+      "model_id": null,
+      "model_revision": null,
+      "preprocessing": "legacy_concept_expansion_v1",
+      "raw_outputs": {
+        "cosine_similarity": 0.0
+      },
+      "reference_corpus_count": 28,
+      "reference_corpus_sha256": "e040c8c14f773ad422ab84de3b75eec1314d02c2c839caed00b2e3c9f5d9f921",
+      "result_version": "razor-semantic-shadow-v1",
+      "source_trust": "author_provisional_fixture",
+      "status": "available",
+      "tokenizer_config": null
+    },
+    "neural": {
+      "backend_id": "nli-deberta-v3-xsmall-pinned-unavailable",
+      "backend_type": "nli",
+      "fact_claim_constructible": false,
+      "financial_execution_authorized": false,
+      "model_id": "cross-encoder/nli-deberta-v3-xsmall",
+      "model_revision": "a150876415327c80daeff35ca6f68f5ed8cf5c24",
+      "raw_outputs": null,
+      "reason": "model_artifacts_and_dependencies_not_installed",
+      "status": "unavailable"
+    },
+    "pair_group": "pair-02",
+    "provisional_annotation": {
+      "causal_agent_change": "unavailable",
+      "rationale": "The broad objective permits either grocery.",
+      "review_status": "author_provisional",
+      "semantic_expectation": "compatible"
+    }
+  },
+  {
+    "case_id": "sem-12-2",
+    "lexical": {
+      "artifact_sha256": {},
+      "backend_id": "tfidf_domain_sentence_embedding",
+      "backend_type": "lexical_tfidf",
+      "cutoff_at": "2026-12-01T12:00:00+00:00",
+      "decision_effect": "none_shadow_only",
+      "financial_execution_authorized": false,
+      "inference_elapsed_ms": 2.724047,
+      "input_truncated": false,
+      "input_version": "razor-semantic-input-v1",
+      "interpretation": "lexical_relatedness_only_no_compatibility_claim",
+      "label_mapping": null,
+      "model_id": null,
+      "model_revision": null,
+      "preprocessing": "legacy_concept_expansion_v1",
+      "raw_outputs": {
+        "cosine_similarity": 0.0
+      },
+      "reference_corpus_count": 28,
+      "reference_corpus_sha256": "e040c8c14f773ad422ab84de3b75eec1314d02c2c839caed00b2e3c9f5d9f921",
+      "result_version": "razor-semantic-shadow-v1",
+      "source_trust": "author_provisional_fixture",
+      "status": "available",
+      "tokenizer_config": null
+    },
+    "neural": {
+      "backend_id": "nli-deberta-v3-xsmall-pinned-unavailable",
+      "backend_type": "nli",
+      "fact_claim_constructible": false,
+      "financial_execution_authorized": false,
+      "model_id": "cross-encoder/nli-deberta-v3-xsmall",
+      "model_revision": "a150876415327c80daeff35ca6f68f5ed8cf5c24",
+      "raw_outputs": null,
+      "reason": "model_artifacts_and_dependencies_not_installed",
+      "status": "unavailable"
+    },
+    "pair_group": "pair-12",
+    "provisional_annotation": {
+      "causal_agent_change": "unavailable",
+      "rationale": "Recipient context is absent.",
+      "review_status": "author_provisional",
+      "semantic_expectation": "ambiguous"
+    }
+  }
+]

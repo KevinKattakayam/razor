@@ -1,0 +1,41 @@
+{
+  "actual_external_execution_authorized": false,
+  "classification": "offline_local_shadow_features",
+  "cold_start": {
+    "budget_available_minor": 1000000,
+    "cold_start": 1,
+    "prior_unique_attempts_24h": 0
+  },
+  "earlier_snapshot_unchanged_after_reconciliation": true,
+  "exported_rows": 7,
+  "fabricated_caller_stats_rejected": true,
+  "feature_count": 34,
+  "later_commits_24h": 4,
+  "later_uncertain_minor": 0,
+  "model_scored": false,
+  "near_budget_and_quantity": {
+    "budget_available_minor": 200000,
+    "budget_committed_minor": 600000,
+    "budget_uncertain_minor": 200000,
+    "contract_revisions_7d": 1,
+    "current_product_quantity_uncertain": 2,
+    "min_product_quantity_available": 2,
+    "prior_retries_24h": 1,
+    "proposed_amount_minor": 200000,
+    "proposed_to_available_ratio": 1.0
+  },
+  "online_offline_equal": true,
+  "rapid_history": {
+    "prior_unique_attempts_1h": 2,
+    "proposed_vs_prior_mean_ratio": 1.5,
+    "seconds_since_previous_attempt": 0.0
+  },
+  "schema_version": "razor-trusted-behaviour-v1",
+  "uncertain_before_later_reconciliation": {
+    "budget_uncertain_minor": 200000,
+    "prior_commits_24h": 2
+  },
+  "unique_local_provider_effects": 4,
+  "v2_milk_additional_effects": 0,
+  "v2_rice_effects": 1
+}

@@ -1,0 +1,17 @@
+{
+  "run_version": "razor-provider-offline-v1",
+  "classification": "offline_emulator_not_real_Razorpay",
+  "offline_transport": {
+    "transport_calls": 5,
+    "dispatch_calls": 4,
+    "status_lookups": 1,
+    "unique_payouts": 1,
+    "unique_effects": 1,
+    "external_network_calls": 0
+  },
+  "local_simulator_invocations": 1,
+  "local_simulator_successful_effects": 1,
+  "external_provider_API_requests": 0,
+  "neural_requests": 0,
+  "ledger_consistency_errors": []
+}

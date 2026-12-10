@@ -4,13 +4,15 @@ from __future__ import annotations
 
 import argparse
 import json
+import platform
+from importlib.metadata import PackageNotFoundError, version
 from collections import defaultdict
 from pathlib import Path
 
 import numpy as np
 import pandas as pd
 
-from layer3_intent.detector import IntentIntegrityDetector, cart_description
+from layer3_intent.detector import TFIDF_BACKEND, TRANSFORMER_MODEL, IntentIntegrityDetector, cart_description
 
 
 def _records(df: pd.DataFrame) -> list[dict]:
@@ -56,7 +58,20 @@ def choose_i1_threshold(detector: IntentIntegrityDetector, mandates: pd.DataFram
     return float(best_threshold)
 
 
-def evaluate_layer3(data_dir: str = "simulator/data", split_path: str = "results/holdout_split.json", output_path: str = "results/layer3_evaluation.json") -> dict:
+def evaluate_layer3(data_dir: str = "simulator/data", split_path: str = "results/holdout_split.json",
+                    output_path: str | Path | None = None, *, backend: str = TFIDF_BACKEND) -> dict:
+    if backend not in (TFIDF_BACKEND, TRANSFORMER_MODEL):
+        raise ValueError("Unsupported embedding backend")
+    detector = IntentIntegrityDetector(prefer_sentence_transformer=backend == TRANSFORMER_MODEL)
+    if detector.embedder.backend != backend:
+        raise RuntimeError(f"Requested backend {backend} unavailable locally "
+                           f"({detector.embedder.fallback_reason}); evaluation aborted")
+    dependencies = {}
+    for name in ("numpy", "pandas", "scikit-learn", "pyarrow", "sentence-transformers", "transformers", "torch"):
+        try:
+            dependencies[name] = version(name)
+        except PackageNotFoundError:
+            dependencies[name] = None
     data = Path(data_dir)
     mandates = pd.read_parquet(data / "mandates.parquet")
     transactions = pd.read_parquet(data / "transactions.parquet").sort_values("timestamp")
@@ -66,7 +81,7 @@ def evaluate_layer3(data_dir: str = "simulator/data", split_path: str = "results
     holdout = transactions[transactions.mandate_id.isin(holdout_ids)]
     mandate_lookup = {r["mandate_id"]: r for r in _records(mandates)}
 
-    detector = IntentIntegrityDetector().fit(_records(mandates[~mandates.mandate_id.isin(holdout_ids)]), _records(train))
+    detector.fit(_records(mandates[~mandates.mandate_id.isin(holdout_ids)]), _records(train))
     detector.i1_threshold = choose_i1_threshold(detector, mandates, train)
 
     history: dict[str, list[dict]] = defaultdict(list)
@@ -91,9 +106,14 @@ def evaluate_layer3(data_dir: str = "simulator/data", split_path: str = "results
         "i1_threshold_calibrated_on": "training_mandates_only",
         "i1_threshold": detector.i1_threshold,
         "embedding_backend": detector.embedder.backend,
+        "embedding_provenance": detector.embedder.provenance(),
+        "environment": {"python": platform.python_version(), "dependencies": dependencies},
         "A6_specific_metrics": {"I1": _metric(output_rows, "I1"), "I4": _metric(output_rows, "I4")},
     }
-    Path(output_path).write_text(json.dumps(report, indent=2) + "\n")
+    if output_path is not None:
+        with Path(output_path).open("x") as output:
+            json.dump(report, output, indent=2)
+            output.write("\n")
     print("\n" + "=" * 70)
     print("  LAYER 3 — INTENT INTEGRITY — Frozen Holdout Evaluation")
     print("=" * 70)
@@ -111,6 +131,10 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Evaluate Layer 3 against the frozen holdout")
     parser.add_argument("--data-dir", default="simulator/data")
     parser.add_argument("--split-path", default="results/holdout_split.json")
-    parser.add_argument("--output", default="results/layer3_evaluation.json")
+    parser.add_argument("--output", required=True, help="New output file; existing files are protected")
+    parser.add_argument("--backend", required=True, choices=(TFIDF_BACKEND, TRANSFORMER_MODEL))
     args = parser.parse_args()
-    evaluate_layer3(args.data_dir, args.split_path, args.output)
+    try:
+        evaluate_layer3(args.data_dir, args.split_path, args.output, backend=args.backend)
+    except (RuntimeError, FileExistsError) as exc:
+        parser.exit(1, f"{exc}\n")

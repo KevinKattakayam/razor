@@ -1,0 +1,32 @@
+{
+  "version": "razor-financial-controller-reasons-v1",
+  "dispositions": {
+    "PROCEED_CANDIDATE": "Advisory only; existing approval, reservation, risk and dispatch checks remain mandatory.",
+    "REQUIRE_CONFIRMATION": "Seek independent principal confirmation; this record is not approval.",
+    "REQUEST_CLARIFICATION": "Intent or contribution is unresolved and needs clarification.",
+    "HOLD_FOR_VERIFICATION": "Material or required financial evidence needs authoritative verification.",
+    "HARD_POLICY_DENIAL": "An existing mandatory check denied the operation; no advisory signal can override it.",
+    "ANALYSIS_UNAVAILABLE": "Mandatory authorization or financial state could not be established."
+  },
+  "reason_codes": {
+    "MANDATORY_POLICY_DENIED": "At least one existing hard check returned DENY.",
+    "MANDATORY_CHECK_UNAVAILABLE": "A required hard check was absent.",
+    "MANDATORY_CHECK_UNRESOLVED": "A required hard check returned UNRESOLVED.",
+    "REQUIRED_FINANCIAL_EVIDENCE_MISSING": "An operation-specific fact lacked locally authoritative support.",
+    "MATERIAL_PROVENANCE_ISSUE": "A material provenance conflict, stale fact, broken dependency or scope issue exists.",
+    "PROVENANCE_RESTRICTIVE_OR_UNSUPPORTED": "The provenance result cannot establish the requested fact.",
+    "PROVENANCE_UNAVAILABLE": "No valid provenance evidence was supplied.",
+    "SEMANTIC_CONFLICT": "Item-level semantic evidence reported a conflict.",
+    "SEMANTIC_UNRESOLVED": "Item-level semantic evidence was unresolved.",
+    "PREFERENCE_DEVIATION": "A soft preference differed; no hard-policy meaning is inferred.",
+    "PARTIAL_TASK_CONTRIBUTION": "An item may contribute without completing the objective.",
+    "BEHAVIOUR_HISTORY_UNAVAILABLE": "Trusted prior history is unavailable or incomplete.",
+    "BEHAVIOURAL_REVIEW_INDICATOR": "Repeated denied attempts or rapid proposals were observed; this is not a fraud verdict.",
+    "PRINCIPAL_APPROVAL_STILL_REQUIRED": "The independent principal transaction approval is not present.",
+    "UNCERTAIN_EXPOSURE_PRESENT": "Uncertain financial obligation remains allocated.",
+    "ILLUSTRATIVE_HIGH_AMOUNT": "Amount exceeds an explicitly unvalidated INR development parameter.",
+    "NEAR_AVAILABLE_AUTHORITY": "Proposed amount consumes a configured fraction of remaining local authority.",
+    "EXPOSURE_HISTORY_UNAVAILABLE": "No authoritative budget exposure was available in this context.",
+    "QUANTITY_AUTHORITY_PRESSURE": "Remaining supported item quantity is near the configured illustrative level."
+  }
+}

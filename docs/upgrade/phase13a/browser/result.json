@@ -1,0 +1,50 @@
+{
+  "browser_workflow": "agent -> separate principal contract and transaction approvals -> invoice and catalog proposals -> reservation and local simulated execution",
+  "counts": {
+    "committed": 2,
+    "successful_local_effects": 2
+  },
+  "external_provider_requests": 0,
+  "browser_errors": 0,
+  "external_font_load_failures": 0,
+  "browser_error_types": [],
+  "http_requests": 178,
+  "legacy_a6_console_visible": true,
+  "legacy_a6_outcomes": [
+    "pass \u2014 simulated mandate checks",
+    "pass \u2014 behaviour normal",
+    "flagged \u2014 intent diverges",
+    "recommend escalation"
+  ],
+  "legacy_local_action_recorded": true,
+  "wrong_role_server_status": 403,
+  "unauthorized_purchase_denied": true,
+  "purchase_transport_failure": "unknown outcome shown; same operation ID remained PREPARED before retry",
+  "evidence_package_verified_in_browser": true,
+  "expected_duplicate_denial": {
+    "path": "/v1/local/invoice-payments",
+    "status": 403,
+    "reason": "invoice_already_allocated_or_settled"
+  },
+  "failed_application_http": [],
+  "viewport_body_overflow": {
+    "1366": false,
+    "1920": false,
+    "768": false,
+    "390": false
+  },
+  "screenshots": [
+    "investigation-1366x768.png",
+    "principal-approval-1366x768.png",
+    "catalog-selector-1366x768.png",
+    "operations-768x1024.png",
+    "operations-390x844.png",
+    "evidence-package-1366x768.png",
+    "operations-1920x1080.png",
+    "duplicate-denied-1366x768.png",
+    "catalog-purchase-1366x768.png",
+    "operations-1366x768.png",
+    "contract-approval-1366x768.png",
+    "legacy-a6-1366x768.png"
+  ]
+}

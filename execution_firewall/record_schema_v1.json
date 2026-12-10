@@ -1,0 +1,113 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "razor-financial-record-v1",
+      "default": "razor-financial-record-v1",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "record_id": {
+      "maxLength": 128,
+      "minLength": 1,
+      "title": "Record Id",
+      "type": "string"
+    },
+    "kind": {
+      "enum": [
+        "beneficiary",
+        "purchase_obligation"
+      ],
+      "title": "Kind",
+      "type": "string"
+    },
+    "beneficiary_id": {
+      "maxLength": 128,
+      "minLength": 1,
+      "title": "Beneficiary Id",
+      "type": "string"
+    },
+    "destination_ref": {
+      "anyOf": [
+        {
+          "pattern": "^synthetic:[a-zA-Z0-9_-]{1,80}$",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Destination Ref"
+    },
+    "operation_id": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Operation Id"
+    },
+    "amount_minor": {
+      "anyOf": [
+        {
+          "maximum": 1000000000000,
+          "minimum": 1,
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Amount Minor"
+    },
+    "currency": {
+      "const": "INR",
+      "default": "INR",
+      "title": "Currency",
+      "type": "string"
+    },
+    "purpose": {
+      "anyOf": [
+        {
+          "maxLength": 200,
+          "minLength": 1,
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Purpose"
+    },
+    "status": {
+      "default": "eligible",
+      "enum": [
+        "eligible",
+        "revoked",
+        "settled"
+      ],
+      "title": "Status",
+      "type": "string"
+    },
+    "valid_until": {
+      "format": "date-time",
+      "title": "Valid Until",
+      "type": "string"
+    }
+  },
+  "required": [
+    "record_id",
+    "kind",
+    "beneficiary_id",
+    "valid_until"
+  ],
+  "title": "FinancialRecord",
+  "type": "object"
+}

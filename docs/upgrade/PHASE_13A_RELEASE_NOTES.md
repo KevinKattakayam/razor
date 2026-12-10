@@ -1,0 +1,9 @@
+# Draft local release notes — unpublished
+
+Razor's intended local release candidate combines signed versioned financial authority, server-controlled invoice and catalog evidence, separately authenticated principal approval bound to an evidence digest, atomic local reservation, single-use dispatch permits and simulated execution. It also provides four-layer advisory risk trails, persistent investigations, timelines, versioned evidence packages, a lightweight browser workspace, Python SDK and local MCP interface. The original A6 intent-hijack demonstration remains available.
+
+The Phase 12A low-severity P12A-01 finding was remediated and verified in Phase 12B: a positive evidence-bound transaction approval requires the digest presented for principal review. Bounded object-scope and concurrency checks did not establish comprehensive assurance. Final Phase 13A regression and measurements are recorded in [the evaluation](PHASE_13A_FINAL_ENGINEERING_EVALUATION.md), not inferred from the earlier 574-pass baseline.
+
+Supported environment: Python 3.11+, native loopback local simulator, isolated SQLite stores and development identities. Use [the demonstration guide](PHASE_13A_DEMO_GUIDE.md). The optional pinned local ONNX model is separate from normal startup. No external payment or dispute write is enabled. Fresh full dependency installation, container build, production authentication, live provider interoperability, real-traffic model validity and independent security review are not established unless the evaluation explicitly records them.
+
+This draft is not a published release. No Git tag, package, public push or software license has been selected. A reviewed commit of the intended dirty working tree and a maintainer license decision are required before a conventional open-source release.

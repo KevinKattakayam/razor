@@ -1,0 +1,18 @@
+[
+  {
+    "tenant": "t",
+    "event_id": "sim-3f8526e2053aad9317282d7246f1ae7d:unknown",
+    "event_digest": "9e347374480f8505b8328a5faa3ec09de1fa5339f1230b5b0674399a38fed08f",
+    "reservation_id": "3dfa94941a1a4825883ae5f3942261b1",
+    "outcome": "unknown",
+    "recorded_at": "2026-01-01T00:00:00+00:00"
+  },
+  {
+    "tenant": "t",
+    "event_id": "sim-3f8526e2053aad9317282d7246f1ae7d:success",
+    "event_digest": "31e57a8bb42d21f36132b9e67f3e38dc327a8a95a30ab38543919c011dc7c394",
+    "reservation_id": "3dfa94941a1a4825883ae5f3942261b1",
+    "outcome": "success",
+    "recorded_at": "2026-01-01T00:00:00+00:00"
+  }
+]

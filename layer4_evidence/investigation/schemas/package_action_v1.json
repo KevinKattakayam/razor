@@ -1,0 +1,52 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "expected_version": {
+      "minimum": 1,
+      "title": "Expected Version",
+      "type": "integer"
+    },
+    "request_key": {
+      "maxLength": 128,
+      "minLength": 1,
+      "pattern": "^[A-Za-z0-9_-]+$",
+      "title": "Request Key",
+      "type": "string"
+    },
+    "action": {
+      "enum": [
+        "REVIEW",
+        "RETURN_FOR_REVISION",
+        "SIMULATE_SUBMISSION"
+      ],
+      "title": "Action",
+      "type": "string"
+    },
+    "expected_digest": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "Expected Digest",
+      "type": "string"
+    },
+    "confirmed": {
+      "const": true,
+      "title": "Confirmed",
+      "type": "boolean"
+    },
+    "reason": {
+      "maxLength": 2000,
+      "minLength": 1,
+      "title": "Reason",
+      "type": "string"
+    }
+  },
+  "required": [
+    "expected_version",
+    "request_key",
+    "action",
+    "expected_digest",
+    "confirmed",
+    "reason"
+  ],
+  "title": "PackageAction",
+  "type": "object"
+}

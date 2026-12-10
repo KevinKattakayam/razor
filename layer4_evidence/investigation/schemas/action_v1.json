@@ -1,0 +1,56 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "expected_version": {
+      "minimum": 1,
+      "title": "Expected Version",
+      "type": "integer"
+    },
+    "request_key": {
+      "maxLength": 128,
+      "minLength": 1,
+      "pattern": "^[A-Za-z0-9_-]+$",
+      "title": "Request Key",
+      "type": "string"
+    },
+    "action": {
+      "enum": [
+        "TRANSITION",
+        "NOTE",
+        "FINDING",
+        "REQUEST_VERIFICATION",
+        "ASSIGN",
+        "PRIORITY"
+      ],
+      "title": "Action",
+      "type": "string"
+    },
+    "reason": {
+      "maxLength": 2000,
+      "minLength": 1,
+      "title": "Reason",
+      "type": "string"
+    },
+    "target": {
+      "anyOf": [
+        {
+          "maxLength": 128,
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Target"
+    }
+  },
+  "required": [
+    "expected_version",
+    "request_key",
+    "action",
+    "reason"
+  ],
+  "title": "ActionRequest",
+  "type": "object"
+}

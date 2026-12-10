@@ -1,0 +1,9 @@
+# ADR 007 · Field-specific financial provenance in shadow mode
+
+**Status:** Phase 7C local development decision.
+
+Razor's banking-oriented evidence layer uses typed, versioned assertions and field-specific source grants. An assertion records normalized value, source, verification, tenant/principal, revision, content digest, observation/availability times and dependency IDs. The checker evaluates it at a cutoff and propagates lack of authority through derivations. Source labels in an ordinary document or tool response do not grant trust. The existing SQLite purchase gateway and simulator remain the only executable local financial path; this module is read-only for operational inspection and has no API or MCP mutation route.
+
+An internally assembled local operation snapshot can establish what Razor proposed in its local simulation. A local merchant registry can establish its current locally configured beneficiary. Neither proves external account ownership, invoice validity, outstanding debt or payment settlement. Invoice/email/webpage/MCP text is a claim, even if transmitted over an authenticated channel. A model interpretation is analytical evidence and cannot become authorization. Signed intent proves issuer attestation of bytes, not external truth.
+
+Derived evidence cannot exceed the authority of its supporting records. Different copies with the same origin are not independent corroboration. Conflict, staleness, missing facts and unsupported checks remain distinct. The present approval binds a canonical operation and quote, not a snapshot of every banking document. Before financial evidence becomes an execution gate, future work must bind authoritative evidence digests/revisions to authenticated approval and permit, then recheck freshness at dispatch. This phase records changes without changing execution.

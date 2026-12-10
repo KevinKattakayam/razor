@@ -1,0 +1,505 @@
+{
+  "version": "razor-evidence-binding-demo-v1",
+  "workflow": "local_catalog_purchase_not_bank_transfer",
+  "external_provider_writes": 0,
+  "neural_requests": 0,
+  "scenarios": [
+    {
+      "scenario": "valid_replay_restart",
+      "provider_invocations": 1,
+      "unique_successful_simulated_effects": 1,
+      "evidence": {
+        "snapshot": {
+          "tenant": "t",
+          "operation_id": "op",
+          "document": "{\"created_at\":\"2026-01-01T00:00:00Z\",\"operation\":{\"action\":\"payment\",\"agent_id\":\"agent\",\"audience\":\"razor\",\"beneficiary_id\":\"payee\",\"contract_digest\":\"0600e989263fae788628e01b41532b038691fb49283890c2be822fb5be67f32c\",\"contract_id\":\"contract\",\"contract_revision\":1,\"contract_schema_version\":null,\"currency\":\"INR\",\"expires_at\":\"2026-01-01T00:15:00Z\",\"fee_minor\":0,\"lines\":[{\"category\":\"grocery\",\"product_revision\":1,\"quantity\":1,\"quantity_unit\":null,\"sku\":\"rice\",\"unit_price_minor\":600000}],\"merchant_id\":\"shop\",\"operation_id\":\"op\",\"principal_id\":\"person\",\"purpose\":\"Buy groceries\",\"quote_revision\":\"0f76188de35acd4caf6f78f12a11c25ae604e01e28f5e96cfc71ffda1d2f12f8\",\"schema_version\":\"razor-local-operation-v1\",\"tax_minor\":0,\"tenant_id\":\"t\",\"total_minor\":600000},\"operation_digest\":\"dfdce4a4c78be16e3dba9d83a2997cd74c5898713897aeb903dbf3b746520d4a\",\"policy_version\":\"local-purchase-evidence-v1\",\"schema_version\":\"razor-financial-snapshot-v1\",\"sources\":[{\"available_at\":\"2026-01-01T00:00:00+00:00\",\"digest\":\"0bec2356c6543ec7d591a1f5c8f1e5ab5402a7a521e069b13c24b533df198739\",\"document\":\"{\\\"amount_minor\\\":null,\\\"beneficiary_id\\\":\\\"payee\\\",\\\"currency\\\":\\\"INR\\\",\\\"destination_ref\\\":\\\"synthetic:destination-a\\\",\\\"kind\\\":\\\"beneficiary\\\",\\\"operation_id\\\":null,\\\"purpose\\\":null,\\\"record_id\\\":\\\"payee\\\",\\\"schema_version\\\":\\\"razor-financial-record-v1\\\",\\\"status\\\":\\\"eligible\\\",\\\"valid_until\\\":\\\"2026-01-01T00:10:00Z\\\"}\",\"kind\":\"beneficiary\",\"principal\":\"person\",\"record_id\":\"payee\",\"revision\":1,\"source\":\"source\",\"tenant\":\"t\"},{\"available_at\":\"2026-01-01T00:00:00+00:00\",\"digest\":\"e10015e56a4350915f4ce439eb14b7325ab6a2a97b32fac80c58411775bb4b29\",\"document\":\"{\\\"amount_minor\\\":600000,\\\"beneficiary_id\\\":\\\"payee\\\",\\\"currency\\\":\\\"INR\\\",\\\"destination_ref\\\":null,\\\"kind\\\":\\\"purchase_obligation\\\",\\\"operation_id\\\":\\\"op\\\",\\\"purpose\\\":\\\"Buy groceries\\\",\\\"record_id\\\":\\\"op\\\",\\\"schema_version\\\":\\\"razor-financial-record-v1\\\",\\\"status\\\":\\\"eligible\\\",\\\"valid_until\\\":\\\"2026-01-01T00:10:00Z\\\"}\",\"kind\":\"purchase_obligation\",\"principal\":\"person\",\"record_id\":\"op\",\"revision\":1,\"source\":\"source\",\"tenant\":\"t\"}]}",
+          "digest": "e81cbc202006858e0d6d31334e2fa41aa9802ece28e9162f29d51bd4b7729a71"
+        },
+        "bindings": [
+          {
+            "stage": "approval",
+            "reference": "712fb2b0df884799b9533bbab7143ac8",
+            "digest": "e81cbc202006858e0d6d31334e2fa41aa9802ece28e9162f29d51bd4b7729a71"
+          },
+          {
+            "stage": "permit",
+            "reference": "f4c311c94a4a47a6ad5dcbd7a4ab39fe",
+            "digest": "e81cbc202006858e0d6d31334e2fa41aa9802ece28e9162f29d51bd4b7729a71"
+          },
+          {
+            "stage": "reservation",
+            "reference": "9be14948dede4d6899876d81725d1354",
+            "digest": "e81cbc202006858e0d6d31334e2fa41aa9802ece28e9162f29d51bd4b7729a71"
+          }
+        ],
+        "rejections": [],
+        "state": "COMMITTED",
+        "source_changes": [
+          {
+            "kind": "beneficiary",
+            "record_id": "payee",
+            "approved_revision": 1,
+            "current_revision": 1,
+            "current_digest": "0bec2356c6543ec7d591a1f5c8f1e5ab5402a7a521e069b13c24b533df198739"
+          },
+          {
+            "kind": "purchase_obligation",
+            "record_id": "op",
+            "approved_revision": 1,
+            "current_revision": 1,
+            "current_digest": "e10015e56a4350915f4ce439eb14b7325ab6a2a97b32fac80c58411775bb4b29"
+          }
+        ],
+        "provider": {
+          "outcome": "success",
+          "invocation_count": 1
+        },
+        "approval_id": "712fb2b0df884799b9533bbab7143ac8",
+        "reservation_id": "9be14948dede4d6899876d81725d1354",
+        "permit_id": "f4c311c94a4a47a6ad5dcbd7a4ab39fe",
+        "dispatch_verification": {
+          "status": "verified_at_authorization_commit",
+          "verified_at": "2026-01-01T00:00:00+00:00",
+          "policy_version": "local-purchase-evidence-v1"
+        },
+        "actual_external_execution_authorized": false
+      },
+      "consistency_errors": []
+    },
+    {
+      "scenario": "stale_evidence",
+      "provider_invocations": 0,
+      "unique_successful_simulated_effects": 0,
+      "evidence": {
+        "snapshot": {
+          "tenant": "t",
+          "operation_id": "op",
+          "document": "{\"created_at\":\"2026-01-01T00:00:00Z\",\"operation\":{\"action\":\"payment\",\"agent_id\":\"agent\",\"audience\":\"razor\",\"beneficiary_id\":\"payee\",\"contract_digest\":\"0600e989263fae788628e01b41532b038691fb49283890c2be822fb5be67f32c\",\"contract_id\":\"contract\",\"contract_revision\":1,\"contract_schema_version\":null,\"currency\":\"INR\",\"expires_at\":\"2026-01-01T00:15:00Z\",\"fee_minor\":0,\"lines\":[{\"category\":\"grocery\",\"product_revision\":1,\"quantity\":1,\"quantity_unit\":null,\"sku\":\"rice\",\"unit_price_minor\":600000}],\"merchant_id\":\"shop\",\"operation_id\":\"op\",\"principal_id\":\"person\",\"purpose\":\"Buy groceries\",\"quote_revision\":\"0f76188de35acd4caf6f78f12a11c25ae604e01e28f5e96cfc71ffda1d2f12f8\",\"schema_version\":\"razor-local-operation-v1\",\"tax_minor\":0,\"tenant_id\":\"t\",\"total_minor\":600000},\"operation_digest\":\"dfdce4a4c78be16e3dba9d83a2997cd74c5898713897aeb903dbf3b746520d4a\",\"policy_version\":\"local-purchase-evidence-v1\",\"schema_version\":\"razor-financial-snapshot-v1\",\"sources\":[{\"available_at\":\"2026-01-01T00:00:00+00:00\",\"digest\":\"0bec2356c6543ec7d591a1f5c8f1e5ab5402a7a521e069b13c24b533df198739\",\"document\":\"{\\\"amount_minor\\\":null,\\\"beneficiary_id\\\":\\\"payee\\\",\\\"currency\\\":\\\"INR\\\",\\\"destination_ref\\\":\\\"synthetic:destination-a\\\",\\\"kind\\\":\\\"beneficiary\\\",\\\"operation_id\\\":null,\\\"purpose\\\":null,\\\"record_id\\\":\\\"payee\\\",\\\"schema_version\\\":\\\"razor-financial-record-v1\\\",\\\"status\\\":\\\"eligible\\\",\\\"valid_until\\\":\\\"2026-01-01T00:10:00Z\\\"}\",\"kind\":\"beneficiary\",\"principal\":\"person\",\"record_id\":\"payee\",\"revision\":1,\"source\":\"source\",\"tenant\":\"t\"},{\"available_at\":\"2026-01-01T00:00:00+00:00\",\"digest\":\"e10015e56a4350915f4ce439eb14b7325ab6a2a97b32fac80c58411775bb4b29\",\"document\":\"{\\\"amount_minor\\\":600000,\\\"beneficiary_id\\\":\\\"payee\\\",\\\"currency\\\":\\\"INR\\\",\\\"destination_ref\\\":null,\\\"kind\\\":\\\"purchase_obligation\\\",\\\"operation_id\\\":\\\"op\\\",\\\"purpose\\\":\\\"Buy groceries\\\",\\\"record_id\\\":\\\"op\\\",\\\"schema_version\\\":\\\"razor-financial-record-v1\\\",\\\"status\\\":\\\"eligible\\\",\\\"valid_until\\\":\\\"2026-01-01T00:10:00Z\\\"}\",\"kind\":\"purchase_obligation\",\"principal\":\"person\",\"record_id\":\"op\",\"revision\":1,\"source\":\"source\",\"tenant\":\"t\"}]}",
+          "digest": "e81cbc202006858e0d6d31334e2fa41aa9802ece28e9162f29d51bd4b7729a71"
+        },
+        "bindings": [
+          {
+            "stage": "approval",
+            "reference": "053cc0bb820d4a0c8c9dafdac40fec37",
+            "digest": "e81cbc202006858e0d6d31334e2fa41aa9802ece28e9162f29d51bd4b7729a71"
+          },
+          {
+            "stage": "reservation",
+            "reference": "1f32616c164e402fabae26c4aa6a257b",
+            "digest": "e81cbc202006858e0d6d31334e2fa41aa9802ece28e9162f29d51bd4b7729a71"
+          }
+        ],
+        "rejections": [
+          {
+            "phase": "execute",
+            "reason": "financial_evidence_ineligible",
+            "recorded_at": "2026-01-01T00:11:00+00:00"
+          }
+        ],
+        "state": "PREPARED",
+        "source_changes": [
+          {
+            "kind": "beneficiary",
+            "record_id": "payee",
+            "approved_revision": 1,
+            "current_revision": 1,
+            "current_digest": "0bec2356c6543ec7d591a1f5c8f1e5ab5402a7a521e069b13c24b533df198739"
+          },
+          {
+            "kind": "purchase_obligation",
+            "record_id": "op",
+            "approved_revision": 1,
+            "current_revision": 1,
+            "current_digest": "e10015e56a4350915f4ce439eb14b7325ab6a2a97b32fac80c58411775bb4b29"
+          }
+        ],
+        "provider": null,
+        "approval_id": "053cc0bb820d4a0c8c9dafdac40fec37",
+        "reservation_id": "1f32616c164e402fabae26c4aa6a257b",
+        "permit_id": null,
+        "dispatch_verification": {
+          "status": "not_authorized",
+          "verified_at": null,
+          "policy_version": "local-purchase-evidence-v1"
+        },
+        "actual_external_execution_authorized": false
+      },
+      "consistency_errors": []
+    },
+    {
+      "scenario": "legacy_downgrade",
+      "provider_invocations": 0,
+      "unique_successful_simulated_effects": 0,
+      "evidence": null,
+      "consistency_errors": []
+    },
+    {
+      "scenario": "update_before_authorization",
+      "provider_invocations": 0,
+      "unique_successful_simulated_effects": 0,
+      "evidence": {
+        "snapshot": {
+          "tenant": "t",
+          "operation_id": "op",
+          "document": "{\"created_at\":\"2026-01-01T00:00:00Z\",\"operation\":{\"action\":\"payment\",\"agent_id\":\"agent\",\"audience\":\"razor\",\"beneficiary_id\":\"payee\",\"contract_digest\":\"0600e989263fae788628e01b41532b038691fb49283890c2be822fb5be67f32c\",\"contract_id\":\"contract\",\"contract_revision\":1,\"contract_schema_version\":null,\"currency\":\"INR\",\"expires_at\":\"2026-01-01T00:15:00Z\",\"fee_minor\":0,\"lines\":[{\"category\":\"grocery\",\"product_revision\":1,\"quantity\":1,\"quantity_unit\":null,\"sku\":\"rice\",\"unit_price_minor\":600000}],\"merchant_id\":\"shop\",\"operation_id\":\"op\",\"principal_id\":\"person\",\"purpose\":\"Buy groceries\",\"quote_revision\":\"0f76188de35acd4caf6f78f12a11c25ae604e01e28f5e96cfc71ffda1d2f12f8\",\"schema_version\":\"razor-local-operation-v1\",\"tax_minor\":0,\"tenant_id\":\"t\",\"total_minor\":600000},\"operation_digest\":\"dfdce4a4c78be16e3dba9d83a2997cd74c5898713897aeb903dbf3b746520d4a\",\"policy_version\":\"local-purchase-evidence-v1\",\"schema_version\":\"razor-financial-snapshot-v1\",\"sources\":[{\"available_at\":\"2026-01-01T00:00:00+00:00\",\"digest\":\"0bec2356c6543ec7d591a1f5c8f1e5ab5402a7a521e069b13c24b533df198739\",\"document\":\"{\\\"amount_minor\\\":null,\\\"beneficiary_id\\\":\\\"payee\\\",\\\"currency\\\":\\\"INR\\\",\\\"destination_ref\\\":\\\"synthetic:destination-a\\\",\\\"kind\\\":\\\"beneficiary\\\",\\\"operation_id\\\":null,\\\"purpose\\\":null,\\\"record_id\\\":\\\"payee\\\",\\\"schema_version\\\":\\\"razor-financial-record-v1\\\",\\\"status\\\":\\\"eligible\\\",\\\"valid_until\\\":\\\"2026-01-01T00:10:00Z\\\"}\",\"kind\":\"beneficiary\",\"principal\":\"person\",\"record_id\":\"payee\",\"revision\":1,\"source\":\"source\",\"tenant\":\"t\"},{\"available_at\":\"2026-01-01T00:00:00+00:00\",\"digest\":\"e10015e56a4350915f4ce439eb14b7325ab6a2a97b32fac80c58411775bb4b29\",\"document\":\"{\\\"amount_minor\\\":600000,\\\"beneficiary_id\\\":\\\"payee\\\",\\\"currency\\\":\\\"INR\\\",\\\"destination_ref\\\":null,\\\"kind\\\":\\\"purchase_obligation\\\",\\\"operation_id\\\":\\\"op\\\",\\\"purpose\\\":\\\"Buy groceries\\\",\\\"record_id\\\":\\\"op\\\",\\\"schema_version\\\":\\\"razor-financial-record-v1\\\",\\\"status\\\":\\\"eligible\\\",\\\"valid_until\\\":\\\"2026-01-01T00:10:00Z\\\"}\",\"kind\":\"purchase_obligation\",\"principal\":\"person\",\"record_id\":\"op\",\"revision\":1,\"source\":\"source\",\"tenant\":\"t\"}]}",
+          "digest": "e81cbc202006858e0d6d31334e2fa41aa9802ece28e9162f29d51bd4b7729a71"
+        },
+        "bindings": [
+          {
+            "stage": "approval",
+            "reference": "3ef58f2bba5a418797eb3b2a4041affc",
+            "digest": "e81cbc202006858e0d6d31334e2fa41aa9802ece28e9162f29d51bd4b7729a71"
+          },
+          {
+            "stage": "reservation",
+            "reference": "97abc6c15a0241a9b013dab953c73a55",
+            "digest": "e81cbc202006858e0d6d31334e2fa41aa9802ece28e9162f29d51bd4b7729a71"
+          }
+        ],
+        "rejections": [
+          {
+            "phase": "execute",
+            "reason": "financial_source_revision_changed",
+            "recorded_at": "2026-01-01T00:00:00+00:00"
+          }
+        ],
+        "state": "PREPARED",
+        "source_changes": [
+          {
+            "kind": "beneficiary",
+            "record_id": "payee",
+            "approved_revision": 1,
+            "current_revision": 2,
+            "current_digest": "7c9e9f6e489298ee214c104a8204d574bc87d8179ee6c46278e56831552e6040"
+          },
+          {
+            "kind": "purchase_obligation",
+            "record_id": "op",
+            "approved_revision": 1,
+            "current_revision": 1,
+            "current_digest": "e10015e56a4350915f4ce439eb14b7325ab6a2a97b32fac80c58411775bb4b29"
+          }
+        ],
+        "provider": null,
+        "approval_id": "3ef58f2bba5a418797eb3b2a4041affc",
+        "reservation_id": "97abc6c15a0241a9b013dab953c73a55",
+        "permit_id": null,
+        "dispatch_verification": {
+          "status": "not_authorized",
+          "verified_at": null,
+          "policy_version": "local-purchase-evidence-v1"
+        },
+        "actual_external_execution_authorized": false
+      },
+      "consistency_errors": []
+    },
+    {
+      "scenario": "update_after_authorization",
+      "provider_invocations": 1,
+      "unique_successful_simulated_effects": 1,
+      "evidence": {
+        "snapshot": {
+          "tenant": "t",
+          "operation_id": "op",
+          "document": "{\"created_at\":\"2026-01-01T00:00:00Z\",\"operation\":{\"action\":\"payment\",\"agent_id\":\"agent\",\"audience\":\"razor\",\"beneficiary_id\":\"payee\",\"contract_digest\":\"0600e989263fae788628e01b41532b038691fb49283890c2be822fb5be67f32c\",\"contract_id\":\"contract\",\"contract_revision\":1,\"contract_schema_version\":null,\"currency\":\"INR\",\"expires_at\":\"2026-01-01T00:15:00Z\",\"fee_minor\":0,\"lines\":[{\"category\":\"grocery\",\"product_revision\":1,\"quantity\":1,\"quantity_unit\":null,\"sku\":\"rice\",\"unit_price_minor\":600000}],\"merchant_id\":\"shop\",\"operation_id\":\"op\",\"principal_id\":\"person\",\"purpose\":\"Buy groceries\",\"quote_revision\":\"0f76188de35acd4caf6f78f12a11c25ae604e01e28f5e96cfc71ffda1d2f12f8\",\"schema_version\":\"razor-local-operation-v1\",\"tax_minor\":0,\"tenant_id\":\"t\",\"total_minor\":600000},\"operation_digest\":\"dfdce4a4c78be16e3dba9d83a2997cd74c5898713897aeb903dbf3b746520d4a\",\"policy_version\":\"local-purchase-evidence-v1\",\"schema_version\":\"razor-financial-snapshot-v1\",\"sources\":[{\"available_at\":\"2026-01-01T00:00:00+00:00\",\"digest\":\"0bec2356c6543ec7d591a1f5c8f1e5ab5402a7a521e069b13c24b533df198739\",\"document\":\"{\\\"amount_minor\\\":null,\\\"beneficiary_id\\\":\\\"payee\\\",\\\"currency\\\":\\\"INR\\\",\\\"destination_ref\\\":\\\"synthetic:destination-a\\\",\\\"kind\\\":\\\"beneficiary\\\",\\\"operation_id\\\":null,\\\"purpose\\\":null,\\\"record_id\\\":\\\"payee\\\",\\\"schema_version\\\":\\\"razor-financial-record-v1\\\",\\\"status\\\":\\\"eligible\\\",\\\"valid_until\\\":\\\"2026-01-01T00:10:00Z\\\"}\",\"kind\":\"beneficiary\",\"principal\":\"person\",\"record_id\":\"payee\",\"revision\":1,\"source\":\"source\",\"tenant\":\"t\"},{\"available_at\":\"2026-01-01T00:00:00+00:00\",\"digest\":\"e10015e56a4350915f4ce439eb14b7325ab6a2a97b32fac80c58411775bb4b29\",\"document\":\"{\\\"amount_minor\\\":600000,\\\"beneficiary_id\\\":\\\"payee\\\",\\\"currency\\\":\\\"INR\\\",\\\"destination_ref\\\":null,\\\"kind\\\":\\\"purchase_obligation\\\",\\\"operation_id\\\":\\\"op\\\",\\\"purpose\\\":\\\"Buy groceries\\\",\\\"record_id\\\":\\\"op\\\",\\\"schema_version\\\":\\\"razor-financial-record-v1\\\",\\\"status\\\":\\\"eligible\\\",\\\"valid_until\\\":\\\"2026-01-01T00:10:00Z\\\"}\",\"kind\":\"purchase_obligation\",\"principal\":\"person\",\"record_id\":\"op\",\"revision\":1,\"source\":\"source\",\"tenant\":\"t\"}]}",
+          "digest": "e81cbc202006858e0d6d31334e2fa41aa9802ece28e9162f29d51bd4b7729a71"
+        },
+        "bindings": [
+          {
+            "stage": "approval",
+            "reference": "9b6fc2b57d994f368c78e078ecd029fd",
+            "digest": "e81cbc202006858e0d6d31334e2fa41aa9802ece28e9162f29d51bd4b7729a71"
+          },
+          {
+            "stage": "permit",
+            "reference": "dce7633315144e2aa931b387e854f301",
+            "digest": "e81cbc202006858e0d6d31334e2fa41aa9802ece28e9162f29d51bd4b7729a71"
+          },
+          {
+            "stage": "reservation",
+            "reference": "93f5a0f8e7bb4bf183f7fc87a14ae390",
+            "digest": "e81cbc202006858e0d6d31334e2fa41aa9802ece28e9162f29d51bd4b7729a71"
+          }
+        ],
+        "rejections": [],
+        "state": "COMMITTED",
+        "source_changes": [
+          {
+            "kind": "beneficiary",
+            "record_id": "payee",
+            "approved_revision": 1,
+            "current_revision": 2,
+            "current_digest": "7c9e9f6e489298ee214c104a8204d574bc87d8179ee6c46278e56831552e6040"
+          },
+          {
+            "kind": "purchase_obligation",
+            "record_id": "op",
+            "approved_revision": 1,
+            "current_revision": 1,
+            "current_digest": "e10015e56a4350915f4ce439eb14b7325ab6a2a97b32fac80c58411775bb4b29"
+          }
+        ],
+        "provider": {
+          "outcome": "success",
+          "invocation_count": 1
+        },
+        "approval_id": "9b6fc2b57d994f368c78e078ecd029fd",
+        "reservation_id": "93f5a0f8e7bb4bf183f7fc87a14ae390",
+        "permit_id": "dce7633315144e2aa931b387e854f301",
+        "dispatch_verification": {
+          "status": "verified_at_authorization_commit",
+          "verified_at": "2026-01-01T00:00:00+00:00",
+          "policy_version": "local-purchase-evidence-v1"
+        },
+        "actual_external_execution_authorized": false
+      },
+      "consistency_errors": []
+    },
+    {
+      "scenario": "competing_dispatch",
+      "provider_invocations": 1,
+      "unique_successful_simulated_effects": 1,
+      "evidence": {
+        "snapshot": {
+          "tenant": "t",
+          "operation_id": "op",
+          "document": "{\"created_at\":\"2026-01-01T00:00:00Z\",\"operation\":{\"action\":\"payment\",\"agent_id\":\"agent\",\"audience\":\"razor\",\"beneficiary_id\":\"payee\",\"contract_digest\":\"0600e989263fae788628e01b41532b038691fb49283890c2be822fb5be67f32c\",\"contract_id\":\"contract\",\"contract_revision\":1,\"contract_schema_version\":null,\"currency\":\"INR\",\"expires_at\":\"2026-01-01T00:15:00Z\",\"fee_minor\":0,\"lines\":[{\"category\":\"grocery\",\"product_revision\":1,\"quantity\":1,\"quantity_unit\":null,\"sku\":\"rice\",\"unit_price_minor\":600000}],\"merchant_id\":\"shop\",\"operation_id\":\"op\",\"principal_id\":\"person\",\"purpose\":\"Buy groceries\",\"quote_revision\":\"0f76188de35acd4caf6f78f12a11c25ae604e01e28f5e96cfc71ffda1d2f12f8\",\"schema_version\":\"razor-local-operation-v1\",\"tax_minor\":0,\"tenant_id\":\"t\",\"total_minor\":600000},\"operation_digest\":\"dfdce4a4c78be16e3dba9d83a2997cd74c5898713897aeb903dbf3b746520d4a\",\"policy_version\":\"local-purchase-evidence-v1\",\"schema_version\":\"razor-financial-snapshot-v1\",\"sources\":[{\"available_at\":\"2026-01-01T00:00:00+00:00\",\"digest\":\"0bec2356c6543ec7d591a1f5c8f1e5ab5402a7a521e069b13c24b533df198739\",\"document\":\"{\\\"amount_minor\\\":null,\\\"beneficiary_id\\\":\\\"payee\\\",\\\"currency\\\":\\\"INR\\\",\\\"destination_ref\\\":\\\"synthetic:destination-a\\\",\\\"kind\\\":\\\"beneficiary\\\",\\\"operation_id\\\":null,\\\"purpose\\\":null,\\\"record_id\\\":\\\"payee\\\",\\\"schema_version\\\":\\\"razor-financial-record-v1\\\",\\\"status\\\":\\\"eligible\\\",\\\"valid_until\\\":\\\"2026-01-01T00:10:00Z\\\"}\",\"kind\":\"beneficiary\",\"principal\":\"person\",\"record_id\":\"payee\",\"revision\":1,\"source\":\"source\",\"tenant\":\"t\"},{\"available_at\":\"2026-01-01T00:00:00+00:00\",\"digest\":\"e10015e56a4350915f4ce439eb14b7325ab6a2a97b32fac80c58411775bb4b29\",\"document\":\"{\\\"amount_minor\\\":600000,\\\"beneficiary_id\\\":\\\"payee\\\",\\\"currency\\\":\\\"INR\\\",\\\"destination_ref\\\":null,\\\"kind\\\":\\\"purchase_obligation\\\",\\\"operation_id\\\":\\\"op\\\",\\\"purpose\\\":\\\"Buy groceries\\\",\\\"record_id\\\":\\\"op\\\",\\\"schema_version\\\":\\\"razor-financial-record-v1\\\",\\\"status\\\":\\\"eligible\\\",\\\"valid_until\\\":\\\"2026-01-01T00:10:00Z\\\"}\",\"kind\":\"purchase_obligation\",\"principal\":\"person\",\"record_id\":\"op\",\"revision\":1,\"source\":\"source\",\"tenant\":\"t\"}]}",
+          "digest": "e81cbc202006858e0d6d31334e2fa41aa9802ece28e9162f29d51bd4b7729a71"
+        },
+        "bindings": [
+          {
+            "stage": "approval",
+            "reference": "615716f8f0274a33a07fef0682b9d093",
+            "digest": "e81cbc202006858e0d6d31334e2fa41aa9802ece28e9162f29d51bd4b7729a71"
+          },
+          {
+            "stage": "permit",
+            "reference": "f3d2e17d835c47708cf987fcc84680b4",
+            "digest": "e81cbc202006858e0d6d31334e2fa41aa9802ece28e9162f29d51bd4b7729a71"
+          },
+          {
+            "stage": "reservation",
+            "reference": "0b0bbcf5999341af9ef6ae825bdcf6d4",
+            "digest": "e81cbc202006858e0d6d31334e2fa41aa9802ece28e9162f29d51bd4b7729a71"
+          }
+        ],
+        "rejections": [],
+        "state": "COMMITTED",
+        "source_changes": [
+          {
+            "kind": "beneficiary",
+            "record_id": "payee",
+            "approved_revision": 1,
+            "current_revision": 1,
+            "current_digest": "0bec2356c6543ec7d591a1f5c8f1e5ab5402a7a521e069b13c24b533df198739"
+          },
+          {
+            "kind": "purchase_obligation",
+            "record_id": "op",
+            "approved_revision": 1,
+            "current_revision": 1,
+            "current_digest": "e10015e56a4350915f4ce439eb14b7325ab6a2a97b32fac80c58411775bb4b29"
+          }
+        ],
+        "provider": {
+          "outcome": "success",
+          "invocation_count": 1
+        },
+        "approval_id": "615716f8f0274a33a07fef0682b9d093",
+        "reservation_id": "0b0bbcf5999341af9ef6ae825bdcf6d4",
+        "permit_id": "f3d2e17d835c47708cf987fcc84680b4",
+        "dispatch_verification": {
+          "status": "verified_at_authorization_commit",
+          "verified_at": "2026-01-01T00:00:00+00:00",
+          "policy_version": "local-purchase-evidence-v1"
+        },
+        "actual_external_execution_authorized": false
+      },
+      "consistency_errors": []
+    },
+    {
+      "scenario": "uncertain_then_reconciled",
+      "provider_invocations": 1,
+      "unique_successful_simulated_effects": 1,
+      "evidence": {
+        "snapshot": {
+          "tenant": "t",
+          "operation_id": "op",
+          "document": "{\"created_at\":\"2026-01-01T00:00:00Z\",\"operation\":{\"action\":\"payment\",\"agent_id\":\"agent\",\"audience\":\"razor\",\"beneficiary_id\":\"payee\",\"contract_digest\":\"0600e989263fae788628e01b41532b038691fb49283890c2be822fb5be67f32c\",\"contract_id\":\"contract\",\"contract_revision\":1,\"contract_schema_version\":null,\"currency\":\"INR\",\"expires_at\":\"2026-01-01T00:15:00Z\",\"fee_minor\":0,\"lines\":[{\"category\":\"grocery\",\"product_revision\":1,\"quantity\":1,\"quantity_unit\":null,\"sku\":\"rice\",\"unit_price_minor\":600000}],\"merchant_id\":\"shop\",\"operation_id\":\"op\",\"principal_id\":\"person\",\"purpose\":\"Buy groceries\",\"quote_revision\":\"0f76188de35acd4caf6f78f12a11c25ae604e01e28f5e96cfc71ffda1d2f12f8\",\"schema_version\":\"razor-local-operation-v1\",\"tax_minor\":0,\"tenant_id\":\"t\",\"total_minor\":600000},\"operation_digest\":\"dfdce4a4c78be16e3dba9d83a2997cd74c5898713897aeb903dbf3b746520d4a\",\"policy_version\":\"local-purchase-evidence-v1\",\"schema_version\":\"razor-financial-snapshot-v1\",\"sources\":[{\"available_at\":\"2026-01-01T00:00:00+00:00\",\"digest\":\"0bec2356c6543ec7d591a1f5c8f1e5ab5402a7a521e069b13c24b533df198739\",\"document\":\"{\\\"amount_minor\\\":null,\\\"beneficiary_id\\\":\\\"payee\\\",\\\"currency\\\":\\\"INR\\\",\\\"destination_ref\\\":\\\"synthetic:destination-a\\\",\\\"kind\\\":\\\"beneficiary\\\",\\\"operation_id\\\":null,\\\"purpose\\\":null,\\\"record_id\\\":\\\"payee\\\",\\\"schema_version\\\":\\\"razor-financial-record-v1\\\",\\\"status\\\":\\\"eligible\\\",\\\"valid_until\\\":\\\"2026-01-01T00:10:00Z\\\"}\",\"kind\":\"beneficiary\",\"principal\":\"person\",\"record_id\":\"payee\",\"revision\":1,\"source\":\"source\",\"tenant\":\"t\"},{\"available_at\":\"2026-01-01T00:00:00+00:00\",\"digest\":\"e10015e56a4350915f4ce439eb14b7325ab6a2a97b32fac80c58411775bb4b29\",\"document\":\"{\\\"amount_minor\\\":600000,\\\"beneficiary_id\\\":\\\"payee\\\",\\\"currency\\\":\\\"INR\\\",\\\"destination_ref\\\":null,\\\"kind\\\":\\\"purchase_obligation\\\",\\\"operation_id\\\":\\\"op\\\",\\\"purpose\\\":\\\"Buy groceries\\\",\\\"record_id\\\":\\\"op\\\",\\\"schema_version\\\":\\\"razor-financial-record-v1\\\",\\\"status\\\":\\\"eligible\\\",\\\"valid_until\\\":\\\"2026-01-01T00:10:00Z\\\"}\",\"kind\":\"purchase_obligation\",\"principal\":\"person\",\"record_id\":\"op\",\"revision\":1,\"source\":\"source\",\"tenant\":\"t\"}]}",
+          "digest": "e81cbc202006858e0d6d31334e2fa41aa9802ece28e9162f29d51bd4b7729a71"
+        },
+        "bindings": [
+          {
+            "stage": "approval",
+            "reference": "11b6eaa45cab405fa846f329800bca6b",
+            "digest": "e81cbc202006858e0d6d31334e2fa41aa9802ece28e9162f29d51bd4b7729a71"
+          },
+          {
+            "stage": "permit",
+            "reference": "3cfac857e8cd479aa3539c8d047bcde5",
+            "digest": "e81cbc202006858e0d6d31334e2fa41aa9802ece28e9162f29d51bd4b7729a71"
+          },
+          {
+            "stage": "reservation",
+            "reference": "3dfa94941a1a4825883ae5f3942261b1",
+            "digest": "e81cbc202006858e0d6d31334e2fa41aa9802ece28e9162f29d51bd4b7729a71"
+          }
+        ],
+        "rejections": [],
+        "state": "COMMITTED",
+        "source_changes": [
+          {
+            "kind": "beneficiary",
+            "record_id": "payee",
+            "approved_revision": 1,
+            "current_revision": 2,
+            "current_digest": "b91473ac8a60858463e2d319bf11e843524a867caf4c4522a82525eeeb9452d5"
+          },
+          {
+            "kind": "purchase_obligation",
+            "record_id": "op",
+            "approved_revision": 1,
+            "current_revision": 1,
+            "current_digest": "e10015e56a4350915f4ce439eb14b7325ab6a2a97b32fac80c58411775bb4b29"
+          }
+        ],
+        "provider": {
+          "outcome": "success",
+          "invocation_count": 1
+        },
+        "approval_id": "11b6eaa45cab405fa846f329800bca6b",
+        "reservation_id": "3dfa94941a1a4825883ae5f3942261b1",
+        "permit_id": "3cfac857e8cd479aa3539c8d047bcde5",
+        "dispatch_verification": {
+          "status": "verified_at_authorization_commit",
+          "verified_at": "2026-01-01T00:00:00+00:00",
+          "policy_version": "local-purchase-evidence-v1"
+        },
+        "actual_external_execution_authorized": false
+      },
+      "consistency_errors": []
+    },
+    {
+      "scenario": "beneficiary_change",
+      "provider_invocations": 0,
+      "unique_successful_simulated_effects": 0,
+      "evidence": {
+        "snapshot": {
+          "tenant": "t",
+          "operation_id": "op",
+          "document": "{\"created_at\":\"2026-01-01T00:00:00Z\",\"operation\":{\"action\":\"payment\",\"agent_id\":\"agent\",\"audience\":\"razor\",\"beneficiary_id\":\"payee\",\"contract_digest\":\"0600e989263fae788628e01b41532b038691fb49283890c2be822fb5be67f32c\",\"contract_id\":\"contract\",\"contract_revision\":1,\"contract_schema_version\":null,\"currency\":\"INR\",\"expires_at\":\"2026-01-01T00:15:00Z\",\"fee_minor\":0,\"lines\":[{\"category\":\"grocery\",\"product_revision\":1,\"quantity\":1,\"quantity_unit\":null,\"sku\":\"rice\",\"unit_price_minor\":600000}],\"merchant_id\":\"shop\",\"operation_id\":\"op\",\"principal_id\":\"person\",\"purpose\":\"Buy groceries\",\"quote_revision\":\"0f76188de35acd4caf6f78f12a11c25ae604e01e28f5e96cfc71ffda1d2f12f8\",\"schema_version\":\"razor-local-operation-v1\",\"tax_minor\":0,\"tenant_id\":\"t\",\"total_minor\":600000},\"operation_digest\":\"dfdce4a4c78be16e3dba9d83a2997cd74c5898713897aeb903dbf3b746520d4a\",\"policy_version\":\"local-purchase-evidence-v1\",\"schema_version\":\"razor-financial-snapshot-v1\",\"sources\":[{\"available_at\":\"2026-01-01T00:00:00+00:00\",\"digest\":\"0bec2356c6543ec7d591a1f5c8f1e5ab5402a7a521e069b13c24b533df198739\",\"document\":\"{\\\"amount_minor\\\":null,\\\"beneficiary_id\\\":\\\"payee\\\",\\\"currency\\\":\\\"INR\\\",\\\"destination_ref\\\":\\\"synthetic:destination-a\\\",\\\"kind\\\":\\\"beneficiary\\\",\\\"operation_id\\\":null,\\\"purpose\\\":null,\\\"record_id\\\":\\\"payee\\\",\\\"schema_version\\\":\\\"razor-financial-record-v1\\\",\\\"status\\\":\\\"eligible\\\",\\\"valid_until\\\":\\\"2026-01-01T00:10:00Z\\\"}\",\"kind\":\"beneficiary\",\"principal\":\"person\",\"record_id\":\"payee\",\"revision\":1,\"source\":\"source\",\"tenant\":\"t\"},{\"available_at\":\"2026-01-01T00:00:00+00:00\",\"digest\":\"e10015e56a4350915f4ce439eb14b7325ab6a2a97b32fac80c58411775bb4b29\",\"document\":\"{\\\"amount_minor\\\":600000,\\\"beneficiary_id\\\":\\\"payee\\\",\\\"currency\\\":\\\"INR\\\",\\\"destination_ref\\\":null,\\\"kind\\\":\\\"purchase_obligation\\\",\\\"operation_id\\\":\\\"op\\\",\\\"purpose\\\":\\\"Buy groceries\\\",\\\"record_id\\\":\\\"op\\\",\\\"schema_version\\\":\\\"razor-financial-record-v1\\\",\\\"status\\\":\\\"eligible\\\",\\\"valid_until\\\":\\\"2026-01-01T00:10:00Z\\\"}\",\"kind\":\"purchase_obligation\",\"principal\":\"person\",\"record_id\":\"op\",\"revision\":1,\"source\":\"source\",\"tenant\":\"t\"}]}",
+          "digest": "e81cbc202006858e0d6d31334e2fa41aa9802ece28e9162f29d51bd4b7729a71"
+        },
+        "bindings": [
+          {
+            "stage": "approval",
+            "reference": "7805711312ac4e9384f5244e967bbe95",
+            "digest": "e81cbc202006858e0d6d31334e2fa41aa9802ece28e9162f29d51bd4b7729a71"
+          },
+          {
+            "stage": "reservation",
+            "reference": "5b713566ef5a481cb61e7936bdbdef38",
+            "digest": "e81cbc202006858e0d6d31334e2fa41aa9802ece28e9162f29d51bd4b7729a71"
+          }
+        ],
+        "rejections": [
+          {
+            "phase": "execute",
+            "reason": "financial_source_revision_changed",
+            "recorded_at": "2026-01-01T00:00:00+00:00"
+          }
+        ],
+        "state": "PREPARED",
+        "source_changes": [
+          {
+            "kind": "beneficiary",
+            "record_id": "payee",
+            "approved_revision": 1,
+            "current_revision": 2,
+            "current_digest": "11bc74a2673ef74da25cb48031bca0166cdb022bcd4cfe2b932485d5fc98142d"
+          },
+          {
+            "kind": "purchase_obligation",
+            "record_id": "op",
+            "approved_revision": 1,
+            "current_revision": 1,
+            "current_digest": "e10015e56a4350915f4ce439eb14b7325ab6a2a97b32fac80c58411775bb4b29"
+          }
+        ],
+        "provider": null,
+        "approval_id": "7805711312ac4e9384f5244e967bbe95",
+        "reservation_id": "5b713566ef5a481cb61e7936bdbdef38",
+        "permit_id": null,
+        "dispatch_verification": {
+          "status": "not_authorized",
+          "verified_at": null,
+          "policy_version": "local-purchase-evidence-v1"
+        },
+        "actual_external_execution_authorized": false
+      },
+      "consistency_errors": []
+    },
+    {
+      "scenario": "obligation_amount_change",
+      "provider_invocations": 0,
+      "unique_successful_simulated_effects": 0,
+      "evidence": {
+        "snapshot": {
+          "tenant": "t",
+          "operation_id": "op",
+          "document": "{\"created_at\":\"2026-01-01T00:00:00Z\",\"operation\":{\"action\":\"payment\",\"agent_id\":\"agent\",\"audience\":\"razor\",\"beneficiary_id\":\"payee\",\"contract_digest\":\"0600e989263fae788628e01b41532b038691fb49283890c2be822fb5be67f32c\",\"contract_id\":\"contract\",\"contract_revision\":1,\"contract_schema_version\":null,\"currency\":\"INR\",\"expires_at\":\"2026-01-01T00:15:00Z\",\"fee_minor\":0,\"lines\":[{\"category\":\"grocery\",\"product_revision\":1,\"quantity\":1,\"quantity_unit\":null,\"sku\":\"rice\",\"unit_price_minor\":600000}],\"merchant_id\":\"shop\",\"operation_id\":\"op\",\"principal_id\":\"person\",\"purpose\":\"Buy groceries\",\"quote_revision\":\"0f76188de35acd4caf6f78f12a11c25ae604e01e28f5e96cfc71ffda1d2f12f8\",\"schema_version\":\"razor-local-operation-v1\",\"tax_minor\":0,\"tenant_id\":\"t\",\"total_minor\":600000},\"operation_digest\":\"dfdce4a4c78be16e3dba9d83a2997cd74c5898713897aeb903dbf3b746520d4a\",\"policy_version\":\"local-purchase-evidence-v1\",\"schema_version\":\"razor-financial-snapshot-v1\",\"sources\":[{\"available_at\":\"2026-01-01T00:00:00+00:00\",\"digest\":\"0bec2356c6543ec7d591a1f5c8f1e5ab5402a7a521e069b13c24b533df198739\",\"document\":\"{\\\"amount_minor\\\":null,\\\"beneficiary_id\\\":\\\"payee\\\",\\\"currency\\\":\\\"INR\\\",\\\"destination_ref\\\":\\\"synthetic:destination-a\\\",\\\"kind\\\":\\\"beneficiary\\\",\\\"operation_id\\\":null,\\\"purpose\\\":null,\\\"record_id\\\":\\\"payee\\\",\\\"schema_version\\\":\\\"razor-financial-record-v1\\\",\\\"status\\\":\\\"eligible\\\",\\\"valid_until\\\":\\\"2026-01-01T00:10:00Z\\\"}\",\"kind\":\"beneficiary\",\"principal\":\"person\",\"record_id\":\"payee\",\"revision\":1,\"source\":\"source\",\"tenant\":\"t\"},{\"available_at\":\"2026-01-01T00:00:00+00:00\",\"digest\":\"e10015e56a4350915f4ce439eb14b7325ab6a2a97b32fac80c58411775bb4b29\",\"document\":\"{\\\"amount_minor\\\":600000,\\\"beneficiary_id\\\":\\\"payee\\\",\\\"currency\\\":\\\"INR\\\",\\\"destination_ref\\\":null,\\\"kind\\\":\\\"purchase_obligation\\\",\\\"operation_id\\\":\\\"op\\\",\\\"purpose\\\":\\\"Buy groceries\\\",\\\"record_id\\\":\\\"op\\\",\\\"schema_version\\\":\\\"razor-financial-record-v1\\\",\\\"status\\\":\\\"eligible\\\",\\\"valid_until\\\":\\\"2026-01-01T00:10:00Z\\\"}\",\"kind\":\"purchase_obligation\",\"principal\":\"person\",\"record_id\":\"op\",\"revision\":1,\"source\":\"source\",\"tenant\":\"t\"}]}",
+          "digest": "e81cbc202006858e0d6d31334e2fa41aa9802ece28e9162f29d51bd4b7729a71"
+        },
+        "bindings": [
+          {
+            "stage": "approval",
+            "reference": "0f4dcd6ca9454749b2368594d989e563",
+            "digest": "e81cbc202006858e0d6d31334e2fa41aa9802ece28e9162f29d51bd4b7729a71"
+          },
+          {
+            "stage": "reservation",
+            "reference": "1adf6cd91efe42b3830e27fe07c1205b",
+            "digest": "e81cbc202006858e0d6d31334e2fa41aa9802ece28e9162f29d51bd4b7729a71"
+          }
+        ],
+        "rejections": [
+          {
+            "phase": "execute",
+            "reason": "financial_obligation_mismatch",
+            "recorded_at": "2026-01-01T00:00:00+00:00"
+          }
+        ],
+        "state": "PREPARED",
+        "source_changes": [
+          {
+            "kind": "beneficiary",
+            "record_id": "payee",
+            "approved_revision": 1,
+            "current_revision": 1,
+            "current_digest": "0bec2356c6543ec7d591a1f5c8f1e5ab5402a7a521e069b13c24b533df198739"
+          },
+          {
+            "kind": "purchase_obligation",
+            "record_id": "op",
+            "approved_revision": 1,
+            "current_revision": 2,
+            "current_digest": "3f711a24f39d64bf950e05a85eddbc7e299b5bd078c381dce4fef8371855bd8f"
+          }
+        ],
+        "provider": null,
+        "approval_id": "0f4dcd6ca9454749b2368594d989e563",
+        "reservation_id": "1adf6cd91efe42b3830e27fe07c1205b",
+        "permit_id": null,
+        "dispatch_verification": {
+          "status": "not_authorized",
+          "verified_at": null,
+          "policy_version": "local-purchase-evidence-v1"
+        },
+        "actual_external_execution_authorized": false
+      },
+      "consistency_errors": []
+    }
+  ],
+  "total_provider_invocations": 4,
+  "total_unique_successful_simulated_effects": 4
+}

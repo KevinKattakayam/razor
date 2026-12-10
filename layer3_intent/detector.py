@@ -83,6 +83,10 @@ def _concept_words(text: str) -> str:
     return " ".join(hits + hits)
 
 
+TFIDF_BACKEND = "tfidf_domain_sentence_embedding"
+TRANSFORMER_MODEL = "sentence-transformers/all-MiniLM-L6-v2"
+
+
 class TextEmbedder:
     """Sentence embedder with an offline, deterministic fallback.
 
@@ -92,17 +96,33 @@ class TextEmbedder:
     """
 
     def __init__(self, prefer_sentence_transformer: bool = False):
-        self.backend = "tfidf_domain_sentence_embedding"
+        self.backend = TFIDF_BACKEND
+        self.requested_backend = TRANSFORMER_MODEL if prefer_sentence_transformer else TFIDF_BACKEND
+        self.model_revision = None
+        self.fallback_reason = None
         self.model = None
         self.vectorizer: TfidfVectorizer | None = None
         if prefer_sentence_transformer:
             try:
                 from sentence_transformers import SentenceTransformer
-                self.model = SentenceTransformer("all-MiniLM-L6-v2", local_files_only=True)
-                self.backend = "sentence-transformers/all-MiniLM-L6-v2"
-            except Exception:
-                # Never silently download a model during payment evaluation.
+                self.model = SentenceTransformer(TRANSFORMER_MODEL, local_files_only=True)
+                self.backend = TRANSFORMER_MODEL
+                config = getattr(getattr(self.model[0], "auto_model", None), "config", None)
+                self.model_revision = getattr(config, "_commit_hash", None)
+            except Exception as exc:
                 self.model = None
+                self.backend = TFIDF_BACKEND
+                self.fallback_reason = type(exc).__name__
+                logger.warning("intent_embedding_fallback", **self.provenance())
+
+    def provenance(self) -> dict[str, Any]:
+        return {
+            "requested_backend": self.requested_backend,
+            "resolved_backend": self.backend,
+            "model_name": TRANSFORMER_MODEL if self.model is not None else None,
+            "model_revision": self.model_revision,
+            "fallback_reason": self.fallback_reason,
+        }
 
     @staticmethod
     def _prepare(text: str) -> str:

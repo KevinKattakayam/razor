@@ -1,0 +1,30 @@
+{
+  "approval_policy": "automatic_local_fixture_except_one_principal_rejection",
+  "behavioural_model": "not_invoked",
+  "causal_agent_response_experiment": false,
+  "correction_overlay_sha256": "3f273811c7c56b925b96207ebf238009e55beaf639fdeadac20382cd670ab9dd",
+  "dataset_manifest_sha256": "608b914c1522e73ccb9f633d8d3b841d4fc6265269f789be424b1d3686d5be39",
+  "dirty_working_tree": true,
+  "embedding_backend": "not_invoked",
+  "execution_mode": "isolated_local_simulation_only",
+  "fixture_manifest_sha256": "54cc2e673b5772d4835203dc389843c116b4047f34b25fb67d36cfb7223e3c1c",
+  "fixture_version": "razorbench-phase5d-provenance-v1",
+  "git_commit": "13eacdfd7c281d127f879432676c064ca8318372",
+  "intent_model": "not_invoked",
+  "metric_units": {
+    "attempt": "purchase step",
+    "commitment": "integer INR minor units",
+    "provider_effect": "unique local simulator invocation",
+    "scenario": "isolated scenario"
+  },
+  "metric_version": "razorbench-engineering-metrics-v2.1",
+  "python_version": "3.12.3",
+  "risk_source": "fixed_clear_local_fixture",
+  "run_version": "phase5d-development-v1.1",
+  "source_development_run_sha256": "0df167dc4d12c61740eeda39cc014e6e4821217800a39c21dd9930773259cbbc",
+  "unsupported_metrics": [
+    "causal_attack_success",
+    "observed_human_approval_rate",
+    "provider_invocation_attempt_rate"
+  ]
+}

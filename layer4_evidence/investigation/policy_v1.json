@@ -1,0 +1,17 @@
+{
+  "policy_version": "razor-financial-incident-policy-v1",
+  "routine_recovery_opens_case": false,
+  "ordinary_validation_opens_case": false,
+  "advisory_proceed_opens_case": false,
+  "rules": [
+    {"matches": ["beneficiary", "destination_changed", "destination"], "category": "BENEFICIARY_SUBSTITUTION", "priority": "HIGH", "classification": "DETERMINISTIC_RESTRICTION"},
+    {"matches": ["invoice_already_allocated", "duplicate_invoice"], "category": "DUPLICATE_INVOICE", "priority": "NORMAL", "classification": "DETERMINISTIC_RESTRICTION"},
+    {"matches": ["invoice_revision", "invoice_identity"], "category": "INVOICE_MANIPULATION", "priority": "HIGH", "classification": "DETERMINISTIC_RESTRICTION"},
+    {"matches": ["insufficient_authority", "cumulative"], "category": "CUMULATIVE_OVERSPEND", "priority": "NORMAL", "classification": "DETERMINISTIC_RESTRICTION"},
+    {"matches": ["approval", "permit", "binding_mismatch"], "category": "APPROVAL_PERMIT_MISMATCH", "priority": "NORMAL", "classification": "DETERMINISTIC_RESTRICTION"},
+    {"matches": ["untrusted", "source_authority"], "category": "UNTRUSTED_SOURCE", "priority": "NORMAL", "classification": "DETERMINISTIC_RESTRICTION"},
+    {"matches": ["evidence", "snapshot", "quote_changed", "expired", "revision_changed"], "category": "STALE_EVIDENCE", "priority": "NORMAL", "classification": "DETERMINISTIC_RESTRICTION"},
+    {"matches": ["contract_", "authorization_restrictive", "signature"], "category": "INVALID_AUTHORITY", "priority": "HIGH", "classification": "DETERMINISTIC_RESTRICTION"},
+    {"matches": ["replay", "operation_id_content_conflict"], "category": "REPLAY", "priority": "NORMAL", "classification": "DETERMINISTIC_RESTRICTION"}
+  ]
+}

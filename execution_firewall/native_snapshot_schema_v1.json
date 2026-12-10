@@ -1,0 +1,193 @@
+{
+  "$defs": {
+    "NativeOperation": {
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "const": "razor-financial-operation-v3",
+          "default": "razor-financial-operation-v3",
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "operation_type": {
+          "const": "SUPPLIER_INVOICE_PAYMENT",
+          "default": "SUPPLIER_INVOICE_PAYMENT",
+          "title": "Operation Type",
+          "type": "string"
+        },
+        "operation_id": {
+          "title": "Operation Id",
+          "type": "string"
+        },
+        "tenant_id": {
+          "title": "Tenant Id",
+          "type": "string"
+        },
+        "principal_id": {
+          "title": "Principal Id",
+          "type": "string"
+        },
+        "agent_id": {
+          "title": "Agent Id",
+          "type": "string"
+        },
+        "audience": {
+          "title": "Audience",
+          "type": "string"
+        },
+        "contract_id": {
+          "title": "Contract Id",
+          "type": "string"
+        },
+        "contract_revision": {
+          "minimum": 1,
+          "title": "Contract Revision",
+          "type": "integer"
+        },
+        "contract_digest": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Contract Digest",
+          "type": "string"
+        },
+        "contract_schema_version": {
+          "const": "razor-banking-authority-v3",
+          "default": "razor-banking-authority-v3",
+          "title": "Contract Schema Version",
+          "type": "string"
+        },
+        "action": {
+          "const": "supplier_invoice_payment",
+          "default": "supplier_invoice_payment",
+          "title": "Action",
+          "type": "string"
+        },
+        "supplier_id": {
+          "title": "Supplier Id",
+          "type": "string"
+        },
+        "beneficiary_id": {
+          "title": "Beneficiary Id",
+          "type": "string"
+        },
+        "destination_ref": {
+          "pattern": "^synthetic:[a-zA-Z0-9_-]{1,80}$",
+          "title": "Destination Ref",
+          "type": "string"
+        },
+        "destination_revision": {
+          "minimum": 1,
+          "title": "Destination Revision",
+          "type": "integer"
+        },
+        "obligation_id": {
+          "title": "Obligation Id",
+          "type": "string"
+        },
+        "obligation_revision": {
+          "minimum": 1,
+          "title": "Obligation Revision",
+          "type": "integer"
+        },
+        "invoice_ref": {
+          "title": "Invoice Ref",
+          "type": "string"
+        },
+        "currency": {
+          "const": "INR",
+          "title": "Currency",
+          "type": "string"
+        },
+        "total_minor": {
+          "maximum": 1000000000000,
+          "minimum": 1,
+          "title": "Total Minor",
+          "type": "integer"
+        },
+        "purpose": {
+          "title": "Purpose",
+          "type": "string"
+        },
+        "created_at": {
+          "format": "date-time",
+          "title": "Created At",
+          "type": "string"
+        },
+        "expires_at": {
+          "format": "date-time",
+          "title": "Expires At",
+          "type": "string"
+        }
+      },
+      "required": [
+        "operation_id",
+        "tenant_id",
+        "principal_id",
+        "agent_id",
+        "audience",
+        "contract_id",
+        "contract_revision",
+        "contract_digest",
+        "supplier_id",
+        "beneficiary_id",
+        "destination_ref",
+        "destination_revision",
+        "obligation_id",
+        "obligation_revision",
+        "invoice_ref",
+        "currency",
+        "total_minor",
+        "purpose",
+        "created_at",
+        "expires_at"
+      ],
+      "title": "NativeOperation",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "razor-native-financial-snapshot-v1",
+      "default": "razor-native-financial-snapshot-v1",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "policy_version": {
+      "const": "supplier-invoice-full-settlement-v1",
+      "default": "supplier-invoice-full-settlement-v1",
+      "title": "Policy Version",
+      "type": "string"
+    },
+    "created_at": {
+      "format": "date-time",
+      "title": "Created At",
+      "type": "string"
+    },
+    "operation_digest": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "Operation Digest",
+      "type": "string"
+    },
+    "operation": {
+      "$ref": "#/$defs/NativeOperation"
+    },
+    "sources": {
+      "items": {
+        "additionalProperties": true,
+        "type": "object"
+      },
+      "maxItems": 2,
+      "minItems": 2,
+      "title": "Sources",
+      "type": "array"
+    }
+  },
+  "required": [
+    "created_at",
+    "operation_digest",
+    "operation",
+    "sources"
+  ],
+  "title": "NativeSnapshot",
+  "type": "object"
+}

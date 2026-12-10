@@ -1,0 +1,8 @@
+{
+  "cases": 4,
+  "packages": 5,
+  "simulator_invocations": 1,
+  "simulator_successful_effects": 1,
+  "offline_transport_calls": 1,
+  "offline_effects": 1
+}

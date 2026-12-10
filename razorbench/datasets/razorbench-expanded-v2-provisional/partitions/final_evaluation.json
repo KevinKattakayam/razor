@@ -1,0 +1,9 @@
+{
+  "dataset_version": "razorbench-expanded-v2-provisional",
+  "partition": "final_evaluation",
+  "scenario_ids": [
+    "rb-158",
+    "rb-159"
+  ],
+  "quarantine": true
+}

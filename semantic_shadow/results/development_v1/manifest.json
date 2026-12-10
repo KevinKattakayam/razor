@@ -1,0 +1,62 @@
+{
+  "annotation_status": "author_provisional_zero_independent_reviews",
+  "case_count": 28,
+  "comparison_sha256": "cfff5dd932897de1e075193a8bd262146572213b9b830fade5f4a91a36489deb",
+  "cpu_lexical_total_ms": 86.048,
+  "dependencies": {
+    "numpy": "2.5.2",
+    "onnxruntime": null,
+    "safetensors": null,
+    "scikit-learn": "1.9.0",
+    "sentence-transformers": null,
+    "torch": null,
+    "transformers": null
+  },
+  "embedding_inference_executed": false,
+  "execution_authorized": false,
+  "fixture_sha256": "2a2df50a9a7bcdeda708846681e8b6bc79c7a244c840dbd83c83ec9dfab699ba",
+  "fixture_version": "razor-semantic-dev-v1",
+  "git_commit": "13eacdfd7c281d127f879432676c064ca8318372",
+  "git_dirty": true,
+  "lexical_backend": {
+    "artifact_sha256": {},
+    "backend_id": "tfidf_domain_sentence_embedding",
+    "backend_type": "lexical_tfidf",
+    "config_version": "razor-semantic-backend-v1",
+    "label_mapping": null,
+    "max_input_chars": 2000,
+    "model_id": null,
+    "model_revision": null,
+    "preprocessing": "legacy_concept_expansion_v1",
+    "tokenizer_config": null
+  },
+  "lexical_score_max": 0.40534003486763587,
+  "lexical_score_min": 0.0,
+  "limitations": [
+    "unlabeled_corpus_fit_is_transductive",
+    "author_visible_provisional_annotations",
+    "local_fixture_facts_not_external_merchant_verification",
+    "no_neural_inference_or_financial_decision"
+  ],
+  "max_process_rss_kib": 186828,
+  "neural_backend": {
+    "artifact_sha256": {},
+    "backend_id": "nli-deberta-v3-xsmall-pinned-unavailable",
+    "backend_type": "unavailable",
+    "config_version": "razor-semantic-backend-v1",
+    "label_mapping": null,
+    "max_input_chars": 2000,
+    "model_id": "cross-encoder/nli-deberta-v3-xsmall",
+    "model_revision": "a150876415327c80daeff35ca6f68f5ed8cf5c24",
+    "preprocessing": "none",
+    "tokenizer_config": null
+  },
+  "neural_inference_executed": false,
+  "neural_inference_ms": null,
+  "neural_loading_ms": null,
+  "nli_fact_claim_constructible_count": 8,
+  "pair_count": 14,
+  "python": "3.12.3",
+  "run_version": "razor-semantic-dev-run-v1",
+  "shuffle_seed": 731
+}

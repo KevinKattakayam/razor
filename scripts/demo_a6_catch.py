@@ -98,7 +98,7 @@ def main() -> None:
     i4 = first_l3.evidence["I4"]
     print(f"  • I1 semantic divergence: mandate purpose = {i1['purpose']!r}; similarity {i1['similarity_score']:.2f} < threshold {i1['threshold']:.2f}.")
     print(f"  • I4 escalation triple: first-time={i4['first_time_beneficiary']}, high-value={i4['upper_quartile_value']}, off-pattern timing={i4['timing_deviates_from_pattern']}; it only triggers when all three are true.")
-    print("  • Result: Layer 3 blocks the payment for review with a concrete, auditable reason trail.")
+    print("  • Result: Layer 3 recommends review in this simulation with a concrete, auditable reason trail.")
     print("═" * 112 + "\n")
 
 

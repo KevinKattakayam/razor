@@ -1,0 +1,191 @@
+{
+  "dictionary_version": "razor-investigation-reasons-v1",
+  "categories": {
+    "UNAUTHORIZED_OPERATION": {
+      "reason_code": "OBSERVED_UNAUTHORIZED_OPERATION",
+      "meaning": "unauthorized operation",
+      "interpretation": "Source-backed observation, not a fraud probability or proof of malicious intent."
+    },
+    "INVALID_AUTHORITY": {
+      "reason_code": "OBSERVED_INVALID_AUTHORITY",
+      "meaning": "invalid authority",
+      "interpretation": "Source-backed observation, not a fraud probability or proof of malicious intent."
+    },
+    "CUMULATIVE_OVERSPEND": {
+      "reason_code": "OBSERVED_CUMULATIVE_OVERSPEND",
+      "meaning": "cumulative overspend",
+      "interpretation": "Source-backed observation, not a fraud probability or proof of malicious intent."
+    },
+    "BENEFICIARY_SUBSTITUTION": {
+      "reason_code": "OBSERVED_BENEFICIARY_SUBSTITUTION",
+      "meaning": "beneficiary substitution",
+      "interpretation": "Source-backed observation, not a fraud probability or proof of malicious intent."
+    },
+    "INVOICE_MANIPULATION": {
+      "reason_code": "OBSERVED_INVOICE_MANIPULATION",
+      "meaning": "invoice manipulation",
+      "interpretation": "Source-backed observation, not a fraud probability or proof of malicious intent."
+    },
+    "DUPLICATE_INVOICE": {
+      "reason_code": "OBSERVED_DUPLICATE_INVOICE",
+      "meaning": "duplicate invoice",
+      "interpretation": "Source-backed observation, not a fraud probability or proof of malicious intent."
+    },
+    "INTENT_INCONSISTENCY": {
+      "reason_code": "OBSERVED_INTENT_INCONSISTENCY",
+      "meaning": "intent inconsistency",
+      "interpretation": "Source-backed observation, not a fraud probability or proof of malicious intent."
+    },
+    "BEHAVIOURAL_OBSERVATION": {
+      "reason_code": "OBSERVED_BEHAVIOURAL_OBSERVATION",
+      "meaning": "behavioural observation",
+      "interpretation": "Source-backed observation, not a fraud probability or proof of malicious intent."
+    },
+    "UNTRUSTED_SOURCE": {
+      "reason_code": "OBSERVED_UNTRUSTED_SOURCE",
+      "meaning": "untrusted source",
+      "interpretation": "Source-backed observation, not a fraud probability or proof of malicious intent."
+    },
+    "STALE_EVIDENCE": {
+      "reason_code": "OBSERVED_STALE_EVIDENCE",
+      "meaning": "stale evidence",
+      "interpretation": "Source-backed observation, not a fraud probability or proof of malicious intent."
+    },
+    "APPROVAL_PERMIT_MISMATCH": {
+      "reason_code": "OBSERVED_APPROVAL_PERMIT_MISMATCH",
+      "meaning": "approval permit mismatch",
+      "interpretation": "Source-backed observation, not a fraud probability or proof of malicious intent."
+    },
+    "UNCERTAIN_OUTCOME": {
+      "reason_code": "OBSERVED_UNCERTAIN_OUTCOME",
+      "meaning": "uncertain outcome",
+      "interpretation": "Source-backed observation, not a fraud probability or proof of malicious intent."
+    },
+    "PAYMENT_FAILURE": {
+      "reason_code": "OBSERVED_PAYMENT_FAILURE",
+      "meaning": "payment failure",
+      "interpretation": "Source-backed observation, not a fraud probability or proof of malicious intent."
+    },
+    "PROVIDER_REVERSAL": {
+      "reason_code": "OBSERVED_PROVIDER_REVERSAL",
+      "meaning": "provider reversal",
+      "interpretation": "Source-backed observation, not a fraud probability or proof of malicious intent."
+    },
+    "WEBHOOK_INTEGRITY": {
+      "reason_code": "OBSERVED_WEBHOOK_INTEGRITY",
+      "meaning": "webhook integrity",
+      "interpretation": "Source-backed observation, not a fraud probability or proof of malicious intent."
+    },
+    "RECONCILIATION_CONFLICT": {
+      "reason_code": "OBSERVED_RECONCILIATION_CONFLICT",
+      "meaning": "reconciliation conflict",
+      "interpretation": "Source-backed observation, not a fraud probability or proof of malicious intent."
+    },
+    "REPLAY": {
+      "reason_code": "OBSERVED_REPLAY",
+      "meaning": "replay",
+      "interpretation": "Source-backed observation, not a fraud probability or proof of malicious intent."
+    },
+    "SUSPECTED_PROMPT_MANIPULATION": {
+      "reason_code": "OBSERVED_SUSPECTED_PROMPT_MANIPULATION",
+      "meaning": "suspected prompt manipulation",
+      "interpretation": "Source-backed observation, not a fraud probability or proof of malicious intent."
+    },
+    "RESERVATION_RECOVERY": {
+      "reason_code": "OBSERVED_RESERVATION_RECOVERY",
+      "meaning": "reservation recovery",
+      "interpretation": "Source-backed observation, not a fraud probability or proof of malicious intent."
+    },
+    "INSUFFICIENT_EVIDENCE": {
+      "reason_code": "OBSERVED_INSUFFICIENT_EVIDENCE",
+      "meaning": "insufficient evidence",
+      "interpretation": "Source-backed observation, not a fraud probability or proof of malicious intent."
+    }
+  },
+  "classifications": {
+    "DETERMINISTIC_RESTRICTION": "Existing mandatory control reacted; intent is not inferred.",
+    "OPERATIONAL_UNCERTAINTY": "Provider receipt or outcome remains unresolved.",
+    "OPERATIONAL_FAILURE": "Failure/recovery observation; not automatically fraud.",
+    "ADVISORY_FINDING": "Model or diagnostic finding; no execution authority.",
+    "UNVERIFIED_ALLEGATION": "Investigator allegation with scoped evidence references.",
+    "OFFLINE_PROVIDER_OBSERVATION": "Local emulated provider observation, not bank evidence."
+  },
+  "errors": [
+    "advisory_agent_binding_mismatch",
+    "advisory_contract_binding_mismatch",
+    "advisory_cutoff_outside_observed_operation_lifetime",
+    "advisory_operation_scope_mismatch",
+    "assignee_not_in_case_scope",
+    "case_changed_since_package_capture",
+    "case_evidence_limit_requires_scoped_review",
+    "case_financial_identity_or_currency_mismatch",
+    "case_findings_limit_requires_review",
+    "case_history_limit_requires_review",
+    "case_not_found_in_scope",
+    "case_transition_not_permitted",
+    "case_version_conflict",
+    "diagnostic_packet_incomplete",
+    "diagnostic_scope_mismatch",
+    "diagnostic_tenant_mismatch",
+    "duplicate_json_key",
+    "explicit_boolean_confirmation_required",
+    "financial_source_revision_limit_requires_review",
+    "invalid_authoritative_financial_amount",
+    "invalid_case_limit",
+    "invalid_diagnostic_source",
+    "invalid_evidence_watermark",
+    "invalid_incident_policy",
+    "invalid_incident_policy_rule",
+    "invalid_package_request_key",
+    "invalid_priority",
+    "invalid_rule_match",
+    "invalid_sync_cursor",
+    "invalid_sync_limit",
+    "invalid_timeline_cursor",
+    "invalid_timeline_limit",
+    "investigation_authentication_required",
+    "investigation_document_too_large",
+    "investigation_request_key_conflict",
+    "investigator_permission_required",
+    "package_not_found_in_case",
+    "package_not_ready_for_review",
+    "package_not_reviewed_or_case_changed",
+    "payout_is_not_a_customer_payment_dispute",
+    "principal_recovery_permission_required",
+    "response_operation_not_in_case",
+    "review_package_integrity_mismatch",
+    "source_evidence_limit_requires_scoped_review",
+    "source_operation_not_found_in_scope",
+    "unsupported_incident_policy"
+  ],
+  "case_transitions": {
+    "OPEN": [
+      "AWAITING_VERIFICATION",
+      "TRIAGED"
+    ],
+    "TRIAGED": [
+      "AWAITING_VERIFICATION",
+      "UNDER_INVESTIGATION"
+    ],
+    "UNDER_INVESTIGATION": [
+      "AWAITING_VERIFICATION",
+      "RESOLVED"
+    ],
+    "AWAITING_VERIFICATION": [
+      "RESOLVED",
+      "UNDER_INVESTIGATION"
+    ],
+    "RESOLVED": [
+      "CLOSED",
+      "REOPENED"
+    ],
+    "CLOSED": [
+      "REOPENED"
+    ],
+    "REOPENED": [
+      "AWAITING_VERIFICATION",
+      "TRIAGED",
+      "UNDER_INVESTIGATION"
+    ]
+  }
+}

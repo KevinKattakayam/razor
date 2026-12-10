@@ -1,0 +1,347 @@
+{
+  "$defs": {
+    "CanonicalOperation": {
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "enum": [
+            "razor-local-operation-v1",
+            "razor-local-operation-v2"
+          ],
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "contract_schema_version": {
+          "anyOf": [
+            {
+              "const": "razor-intent-v2",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Contract Schema Version"
+        },
+        "operation_id": {
+          "title": "Operation Id",
+          "type": "string"
+        },
+        "tenant_id": {
+          "title": "Tenant Id",
+          "type": "string"
+        },
+        "principal_id": {
+          "title": "Principal Id",
+          "type": "string"
+        },
+        "agent_id": {
+          "title": "Agent Id",
+          "type": "string"
+        },
+        "audience": {
+          "title": "Audience",
+          "type": "string"
+        },
+        "contract_id": {
+          "title": "Contract Id",
+          "type": "string"
+        },
+        "contract_revision": {
+          "minimum": 1,
+          "title": "Contract Revision",
+          "type": "integer"
+        },
+        "contract_digest": {
+          "maxLength": 64,
+          "minLength": 64,
+          "title": "Contract Digest",
+          "type": "string"
+        },
+        "action": {
+          "const": "payment",
+          "title": "Action",
+          "type": "string"
+        },
+        "merchant_id": {
+          "title": "Merchant Id",
+          "type": "string"
+        },
+        "beneficiary_id": {
+          "title": "Beneficiary Id",
+          "type": "string"
+        },
+        "currency": {
+          "const": "INR",
+          "title": "Currency",
+          "type": "string"
+        },
+        "lines": {
+          "items": {
+            "$ref": "#/$defs/OperationLine"
+          },
+          "minItems": 1,
+          "title": "Lines",
+          "type": "array"
+        },
+        "fee_minor": {
+          "minimum": 0,
+          "title": "Fee Minor",
+          "type": "integer"
+        },
+        "tax_minor": {
+          "minimum": 0,
+          "title": "Tax Minor",
+          "type": "integer"
+        },
+        "total_minor": {
+          "maximum": 1000000000000,
+          "minimum": 1,
+          "title": "Total Minor",
+          "type": "integer"
+        },
+        "quote_revision": {
+          "title": "Quote Revision",
+          "type": "string"
+        },
+        "purpose": {
+          "title": "Purpose",
+          "type": "string"
+        },
+        "expires_at": {
+          "format": "date-time",
+          "title": "Expires At",
+          "type": "string"
+        }
+      },
+      "required": [
+        "schema_version",
+        "operation_id",
+        "tenant_id",
+        "principal_id",
+        "agent_id",
+        "audience",
+        "contract_id",
+        "contract_revision",
+        "contract_digest",
+        "action",
+        "merchant_id",
+        "beneficiary_id",
+        "currency",
+        "lines",
+        "fee_minor",
+        "tax_minor",
+        "total_minor",
+        "quote_revision",
+        "purpose",
+        "expires_at"
+      ],
+      "title": "CanonicalOperation",
+      "type": "object"
+    },
+    "NativeOperation": {
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "const": "razor-financial-operation-v3",
+          "default": "razor-financial-operation-v3",
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "operation_type": {
+          "const": "SUPPLIER_INVOICE_PAYMENT",
+          "default": "SUPPLIER_INVOICE_PAYMENT",
+          "title": "Operation Type",
+          "type": "string"
+        },
+        "operation_id": {
+          "title": "Operation Id",
+          "type": "string"
+        },
+        "tenant_id": {
+          "title": "Tenant Id",
+          "type": "string"
+        },
+        "principal_id": {
+          "title": "Principal Id",
+          "type": "string"
+        },
+        "agent_id": {
+          "title": "Agent Id",
+          "type": "string"
+        },
+        "audience": {
+          "title": "Audience",
+          "type": "string"
+        },
+        "contract_id": {
+          "title": "Contract Id",
+          "type": "string"
+        },
+        "contract_revision": {
+          "minimum": 1,
+          "title": "Contract Revision",
+          "type": "integer"
+        },
+        "contract_digest": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Contract Digest",
+          "type": "string"
+        },
+        "contract_schema_version": {
+          "const": "razor-banking-authority-v3",
+          "default": "razor-banking-authority-v3",
+          "title": "Contract Schema Version",
+          "type": "string"
+        },
+        "action": {
+          "const": "supplier_invoice_payment",
+          "default": "supplier_invoice_payment",
+          "title": "Action",
+          "type": "string"
+        },
+        "supplier_id": {
+          "title": "Supplier Id",
+          "type": "string"
+        },
+        "beneficiary_id": {
+          "title": "Beneficiary Id",
+          "type": "string"
+        },
+        "destination_ref": {
+          "pattern": "^synthetic:[a-zA-Z0-9_-]{1,80}$",
+          "title": "Destination Ref",
+          "type": "string"
+        },
+        "destination_revision": {
+          "minimum": 1,
+          "title": "Destination Revision",
+          "type": "integer"
+        },
+        "obligation_id": {
+          "title": "Obligation Id",
+          "type": "string"
+        },
+        "obligation_revision": {
+          "minimum": 1,
+          "title": "Obligation Revision",
+          "type": "integer"
+        },
+        "invoice_ref": {
+          "title": "Invoice Ref",
+          "type": "string"
+        },
+        "currency": {
+          "const": "INR",
+          "title": "Currency",
+          "type": "string"
+        },
+        "total_minor": {
+          "maximum": 1000000000000,
+          "minimum": 1,
+          "title": "Total Minor",
+          "type": "integer"
+        },
+        "purpose": {
+          "title": "Purpose",
+          "type": "string"
+        },
+        "created_at": {
+          "format": "date-time",
+          "title": "Created At",
+          "type": "string"
+        },
+        "expires_at": {
+          "format": "date-time",
+          "title": "Expires At",
+          "type": "string"
+        }
+      },
+      "required": [
+        "operation_id",
+        "tenant_id",
+        "principal_id",
+        "agent_id",
+        "audience",
+        "contract_id",
+        "contract_revision",
+        "contract_digest",
+        "supplier_id",
+        "beneficiary_id",
+        "destination_ref",
+        "destination_revision",
+        "obligation_id",
+        "obligation_revision",
+        "invoice_ref",
+        "currency",
+        "total_minor",
+        "purpose",
+        "created_at",
+        "expires_at"
+      ],
+      "title": "NativeOperation",
+      "type": "object"
+    },
+    "OperationLine": {
+      "additionalProperties": false,
+      "properties": {
+        "sku": {
+          "title": "Sku",
+          "type": "string"
+        },
+        "category": {
+          "title": "Category",
+          "type": "string"
+        },
+        "quantity": {
+          "maximum": 1000,
+          "minimum": 1,
+          "title": "Quantity",
+          "type": "integer"
+        },
+        "unit_price_minor": {
+          "maximum": 1000000000000,
+          "minimum": 1,
+          "title": "Unit Price Minor",
+          "type": "integer"
+        },
+        "product_revision": {
+          "minimum": 1,
+          "title": "Product Revision",
+          "type": "integer"
+        },
+        "quantity_unit": {
+          "anyOf": [
+            {
+              "const": "each",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Quantity Unit"
+        }
+      },
+      "required": [
+        "sku",
+        "category",
+        "quantity",
+        "unit_price_minor",
+        "product_revision"
+      ],
+      "title": "OperationLine",
+      "type": "object"
+    }
+  },
+  "anyOf": [
+    {
+      "$ref": "#/$defs/CanonicalOperation"
+    },
+    {
+      "$ref": "#/$defs/NativeOperation"
+    }
+  ]
+}

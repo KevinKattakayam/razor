@@ -11,13 +11,16 @@ import secrets
 import base64
 import uuid
 import math
+import sqlite3
 from copy import deepcopy
+from dataclasses import asdict
 from pathlib import Path
 from contextlib import asynccontextmanager
 
 from dotenv import load_dotenv
 from fastapi import FastAPI, Depends, HTTPException, Request
-from fastapi.responses import Response
+from fastapi.responses import Response, JSONResponse
+from fastapi.responses import RedirectResponse
 from fastapi.security import HTTPBasic, HTTPBasicCredentials
 from fastapi.staticfiles import StaticFiles
 from fastapi.middleware.cors import CORSMiddleware
@@ -37,8 +40,9 @@ setup_logging(log_level=os.getenv("LOG_LEVEL", "INFO"))
 logger = structlog.get_logger(__name__)
 security = HTTPBasic()
 ROOT = Path(__file__).parent
-AUDIT_DB = ROOT / "results/evidence_audit.sqlite"
-CONSOLE_STATE_PATH = ROOT / "results/console_demo_state.json"
+RUNTIME_DIR = Path(os.environ["RAZOR_RUNTIME_DIR"]).resolve() if os.getenv("RAZOR_RUNTIME_DIR") else ROOT / "results"
+AUDIT_DB = RUNTIME_DIR / "evidence_audit.sqlite"
+CONSOLE_STATE_PATH = RUNTIME_DIR / "console_demo_state.json"
 READ_LIMITER = SlidingWindowRateLimiter(int(os.getenv("API_RATE_LIMIT_PER_MINUTE", "120")), 60)
 ACTION_LIMITER = SlidingWindowRateLimiter(int(os.getenv("ACTION_RATE_LIMIT_PER_MINUTE", "20")), 60)
 
@@ -88,22 +92,43 @@ def console_rows() -> list[dict]:
     rows = [a6, stepup, clear]
     state = _load_console_state()
     for row in rows:
-        update = state["transactions"].get(row["id"], {})
-        if update:
-            row.update({key: value for key, value in update.items() if key in {"status", "timestamp"}})
-            row["packet"] = deepcopy(row["packet"])
-            row["packet"]["transaction_disposition"] = row["status"]
         mandate_id = row["packet"].get("mandate_snapshot", {}).get("mandate_id")
         mandate_update = state["mandates"].get(mandate_id, {})
         if mandate_update:
             row["packet"] = deepcopy(row["packet"])
             row["packet"]["mandate_snapshot"]["lifecycle_state"] = mandate_update["state"]
+    from layer4_evidence.assembler import decide
+    for row in rows:
+        packet = row["packet"]
+        decision = decide(packet["layer1"], packet["layer2"], packet["layer3"])
+        row["packet"] = {
+            **packet, "decision": asdict(decision),
+            "transaction_disposition": decision.analytical_disposition,
+            "liability_determination": decision.routing_recommendation,
+            "liability_reason": decision.reason,
+            "auto_responder": {"status": "not_dispatched", "attempted": False,
+                               "verified_provider_outcome": None},
+        }
+        update = state["transactions"].get(row["id"], {})
+        row["timestamp"] = update.get("timestamp", row["timestamp"])
+        row["status"] = (update["status"] if update.get("status") in {"pending review", "accepted"}
+                         else decision.analytical_disposition)
     return rows
 
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     """Application lifespan — startup and shutdown hooks."""
+    environment = os.getenv("APP_ENV", "development").lower()
+    if environment not in {"development", "test", "production", "prod"}:
+        raise RuntimeError("APP_ENV must be development, test, or production")
+    local_simulation = os.getenv("RAZOR_ENABLE_LOCAL_SIMULATION", "0")
+    if local_simulation not in {"0", "1"}:
+        raise RuntimeError("RAZOR_ENABLE_LOCAL_SIMULATION must be 0 or 1")
+    if local_simulation == "1" and not os.getenv("RAZOR_LOCAL_FIREWALL_DB"):
+        raise RuntimeError("Local simulation requires RAZOR_LOCAL_FIREWALL_DB")
+    if environment in {"production", "prod"} and local_simulation == "1":
+        raise RuntimeError("Local simulation is unavailable in production")
     if os.getenv("APP_ENV", "development").lower() in {"production", "prod"} and (
         os.getenv("CONSOLE_USERNAME", "demo") == "demo" or os.getenv("CONSOLE_PASSWORD", "demo") == "demo"
     ):
@@ -133,6 +158,12 @@ app = FastAPI(
     version="0.1.0",
     lifespan=lifespan,
 )
+from execution_firewall.api import router as local_firewall_router
+app.include_router(local_firewall_router)
+from layer4_evidence.investigation.api import router as investigation_router
+app.include_router(investigation_router)
+from execution_firewall.developer_api import router as developer_router
+app.include_router(developer_router)
 
 # The console is same-origin. Explicit origins avoid credentialed wildcard CORS.
 allowed_origins = [origin.strip() for origin in os.getenv(
@@ -159,13 +190,14 @@ async def console_guard(request: Request, call_next):
         return response
 
     webhook_request = request.url.path == "/v1/webhooks/razorpay"
+    local_firewall_request = request.url.path.startswith("/v1/local/")
     expected = f"{os.getenv('CONSOLE_USERNAME', 'demo')}:{os.getenv('CONSOLE_PASSWORD', 'demo')}"
     header = request.headers.get("authorization", "")
     try:
         supplied = base64.b64decode(header.removeprefix("Basic ")).decode() if header.startswith("Basic ") else ""
     except Exception:
         supplied = ""
-    if not webhook_request and not secrets.compare_digest(supplied, expected):
+    if not webhook_request and not local_firewall_request and not secrets.compare_digest(supplied, expected):
         return Response(status_code=401, headers={"WWW-Authenticate": "Basic realm=ATRL Console"})
     if request.url.path.startswith("/api/") or request.url.path.startswith("/v1/"):
         client = request.client.host if request.client else "unknown"
@@ -188,9 +220,10 @@ async def console_guard(request: Request, call_next):
 
 @app.get("/health")
 async def health_check():
-    """Basic health check endpoint."""
+    """Process liveness only; see authenticated readiness for dependencies."""
     return {
-        "status": "healthy",
+        "status": "live",
+        "scope": "process_liveness_only",
         "service": "agent-transaction-risk-layer",
         "version": "0.1.0",
     }
@@ -198,6 +231,26 @@ async def health_check():
 @app.get("/v1/health")
 async def v1_health_check():
     return await health_check()
+
+@app.get("/v1/readiness", dependencies=[Depends(console_user)])
+async def readiness_check():
+    """Read-only local readiness probe; does not claim provider or model health."""
+    enabled = os.getenv("RAZOR_ENABLE_LOCAL_SIMULATION") == "1"
+    database = {"status": "disabled" if not enabled else "unavailable"}
+    if enabled:
+        try:
+            path = Path(os.environ["RAZOR_LOCAL_FIREWALL_DB"]).resolve()
+            with sqlite3.connect(path.as_uri() + "?mode=ro", uri=True, timeout=1) as db:
+                if db.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name='local_operations'").fetchone() is None:
+                    raise sqlite3.DatabaseError("local financial schema unavailable")
+            database = {"status": "available", "mode": "read_only_probe"}
+        except (OSError, KeyError, sqlite3.Error):
+            pass
+    ready = not enabled or database["status"] == "available"
+    return JSONResponse({"status": "ready" if ready else "not_ready",
+        "local_simulator": database, "external_provider_writes": "disabled",
+        "optional_neural_inference": "not_probed", "audit_chain": "not_verified_by_readiness"},
+        status_code=200 if ready else 503)
 
 @app.get("/v1/metrics", dependencies=[Depends(console_user)])
 async def metrics_snapshot():
@@ -220,25 +273,28 @@ async def evaluate_transaction_api(body: dict):
     """Evaluate an ingested transaction through all four reason-trail layers."""
     from pipeline import evaluate_transaction
     try:
-        return evaluate_transaction(body, merchant_id=os.getenv("MERCHANT_ID", "demo-merchant"))
+        return _json_safe(evaluate_transaction(body, merchant_id=os.getenv("MERCHANT_ID", "demo-merchant")))
     except (TypeError, ValueError) as exc:
         raise HTTPException(400, str(exc)) from exc
 
 @app.post("/v1/webhooks/razorpay")
 async def razorpay_webhook(request: Request):
-    """Authenticate and audit incoming Razorpay events before any processing."""
-    from integrations.razorpay import WebhookVerificationError, verify_webhook_signature
-    raw_body = await request.body()
+    """Raw-byte authenticated durable ingestion; no webhook dispatch authority."""
+    gateway = getattr(request.app.state, 'offline_payment_gateway', None)
+    if gateway is None or gateway.integration is None:
+        raise HTTPException(503, 'Durable provider inbox not configured')
+    chunks=[];size=0
+    async for chunk in request.stream():
+        size+=len(chunk)
+        if size>65536:raise HTTPException(413, 'Webhook too large')
+        chunks.append(chunk)
     try:
-        verify_webhook_signature(raw_body, request.headers.get("X-Razorpay-Signature"))
-        event = json.loads(raw_body)
-    except (WebhookVerificationError, json.JSONDecodeError) as exc:
-        logger.warning("razorpay_webhook_rejected", reason=type(exc).__name__)
-        raise HTTPException(status_code=400, detail="Invalid webhook") from exc
-    event_name = str(event.get("event", "unknown"))
-    entity = event.get("payload", {})
-    logger.info("razorpay_webhook_authenticated", event=event_name, entity_keys=sorted(entity)[:10])
-    return {"status": "accepted", "event": event_name}
+        return gateway.integration.receive(raw=b''.join(chunks),
+            signature=request.headers.get('X-Razorpay-Signature'),
+            event_id=request.headers.get('x-razorpay-event-id'))
+    except (ValueError,TypeError) as exc:
+        raise HTTPException(400, 'Invalid webhook') from exc
+
 
 @app.get("/api/console", dependencies=[Depends(console_user)])
 async def console_data():
@@ -249,7 +305,7 @@ async def console_data():
         "transactions": rows,
         "disputes": [r for r in rows if r["status"] in {"blocked", "pending review"}],
         "mandates": [{"mandate_id": r["packet"].get("mandate_snapshot", {}).get("mandate_id", "DEMO_MANDATE"), "purpose": r["packet"].get("mandate_snapshot", {}).get("purpose", "weekly grocery top-up"), "state": r["packet"].get("mandate_snapshot", {}).get("lifecycle_state", "active")} for r in rows[:1]],
-        "value": {"auto_resolved": 1, "false_positives_avoided": 1, "rupees_defended": sum(r["amount"] for r in rows if r["status"] == "blocked")},
+        "value": {"simulated_blocked_amount": sum(r["amount"] for r in rows if r["packet"]["decision"]["analytical_disposition"] == "blocked"), "simulated_cases": len(rows), "provider_writes_attempted": 0},
         "policy": MerchantPolicyStore().get(os.getenv("MERCHANT_ID", "demo-merchant")),
         "system": {"model_version": model_metadata.get("model_version", "unavailable"), "data_snapshot_version": model_metadata.get("data_snapshot_version", "unavailable"), "webhook_configured": bool(os.getenv("RAZORPAY_WEBHOOK_SECRET")), "razorpay_circuit": "not-instantiated", "audit_ledger": "keyed" if os.getenv("AUDIT_HMAC_SECRET") else "development-unkeyed", "console_mode": "interactive demo"},
     })
@@ -269,7 +325,7 @@ async def demo_console_action(body: dict, reviewer: str = Depends(console_user))
     if target_type == "transaction":
         if not any(row["id"] == target_id for row in rows):
             raise HTTPException(404, "Unknown demo transaction")
-        status = {"contest": "pending review", "accept": "accepted", "reauthorize": "approved"}[action]
+        status = {"contest": "pending review", "accept": "accepted", "reauthorize": "pending review"}[action]
         state["transactions"][target_id] = {"status": status, "timestamp": "Updated just now"}
     else:
         mandate_ids = {row["packet"].get("mandate_snapshot", {}).get("mandate_id") for row in rows}
@@ -311,26 +367,16 @@ async def reviewer_history(transaction_id: str):
 
 @app.post("/api/disputes/{dispute_id}/{action}", dependencies=[Depends(console_user)])
 async def dispute_action(dispute_id: str, action: str, body: dict):
-    if action not in {"accept", "contest"}: raise HTTPException(400, "Unsupported dispute action")
-    from integrations.razorpay import get_client
-    try:
-        client = get_client()
-        result = client.accept_dispute(dispute_id) if action == "accept" else client.contest_dispute(dispute_id, body.get("evidence", {}), submit=bool(body.get("submit")))
-        return {"status":"submitted_to_razorpay", "result":result}
-    except Exception as exc:
-        logger.warning("console_dispute_action_failed", dispute_id=dispute_id, action=action, error_type=type(exc).__name__)
-        raise HTTPException(503, f"Razorpay test-mode action was not completed: {exc}")
+    raise HTTPException(403, "Provider writes are disabled without trusted execution authorization")
+
 
 @app.post("/api/mandates/{umn}/{action}", dependencies=[Depends(console_user)])
 async def mandate_action(umn: str, action: str, body: dict):
-    if action not in {"pause", "resume", "revoke"}: raise HTTPException(400, "Unsupported mandate action")
-    from integrations.razorpay import get_client
-    try:
-        client = get_client(); payload = body.get("payload", {})
-        result = client.pause_mandate(umn, payload) if action == "pause" else client.resume_mandate(umn, payload) if action == "resume" else client.update_or_revoke_mandate(umn, {**payload, "action":"revoke"})
-        return {"status":"submitted_to_razorpay", "result":result}
-    except Exception as exc:
-        logger.warning("console_mandate_action_failed", umn=umn, action=action, error_type=type(exc).__name__)
-        raise HTTPException(503, f"Razorpay test-mode action was not completed: {exc}")
+    raise HTTPException(403, "Provider writes are disabled without trusted execution authorization")
+
+
+@app.get("/", include_in_schema=False)
+async def razor_home():
+    return RedirectResponse("/razor.html", status_code=307)
 
 app.mount("/", StaticFiles(directory=ROOT / "console", html=True), name="console")

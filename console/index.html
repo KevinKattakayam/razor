@@ -5,9 +5,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ATRL — Agent Transaction Risk Layer</title>
     <meta name="description" content="Fraud-ops console for the Agent Transaction Risk Layer — four-layer risk system for AI-agent-initiated payments.">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css?v=2.0.1">
 </head>
 <body>
@@ -48,10 +45,10 @@
             <section class="hero">
                 <div class="hero-copy">
                     <h1>Authority can be valid.<br><em>Intent can still be hijacked.</em></h1>
-                    <p class="hero-sub">Four layers verify mandate scope, session behaviour, and purchase intent — then generate the dispute evidence. The demo below replays an A6 prompt-injection attack live.</p>
+                    <p class="hero-sub">Four layers verify mandate scope, session behaviour, and purchase intent — then generate the dispute evidence. The demo below illustrates a simulated A6 prompt-injection case.</p>
                 </div>
                 <div class="hero-controls">
-                    <button id="run-a6" class="btn btn-primary">Replay A6 attack</button>
+                    <button id="run-a6" class="btn btn-primary">Show A6 simulation</button>
                     <div class="hero-secondary">
                         <button id="refresh" class="btn btn-ghost">Refresh</button>
                         <button id="reset-demo" class="btn btn-ghost">Reset demo</button>
@@ -88,7 +85,7 @@
                 <div class="step" data-step="4">
                     <div class="step-marker">L4</div>
                     <div class="step-body">
-                        <strong>Evidence &amp; liability</strong>
+                        <strong>Evidence &amp; routing</strong>
                         <span class="step-result" id="step-4-result">—</span>
                     </div>
                 </div>
@@ -98,21 +95,34 @@
             <section class="metrics">
                 <div class="metric-primary">
                     <span class="metric-value mono" id="defended">—</span>
-                    <span class="metric-label">Value defended</span>
-                    <span class="metric-context">Sum of blocked high-confidence attack amounts</span>
+                    <span class="metric-label">Simulated blocked amount</span>
+                    <span class="metric-context">Diagnostic totals only</span>
                 </div>
                 <div class="metric-secondary">
                     <div class="metric-small">
                         <span class="metric-value mono" id="auto-resolved">—</span>
-                        <span class="metric-label">Disputes auto-resolved</span>
-                        <span class="metric-context">Evidence packets accepted without escalation</span>
+                        <span class="metric-label">Simulated cases</span>
+                        <span class="metric-context">Example transactions in this console</span>
                     </div>
                     <div class="metric-small">
                         <span class="metric-value mono" id="fp-avoided">—</span>
-                        <span class="metric-label">False positives avoided</span>
-                        <span class="metric-context">Legitimate transactions recovered via step-up re-auth</span>
+                        <span class="metric-label">Provider writes attempted</span>
+                        <span class="metric-context">Provider writes are disabled</span>
                     </div>
                 </div>
+            </section>
+
+            <section class="panel" aria-labelledby="local-firewall-title">
+                <div class="panel-header"><h2 id="local-firewall-title">Local execution inspector</h2></div>
+                <p>Inspect an isolated simulated operation with its own agent credential. This panel cannot approve or execute a payment. External provider writes remain disabled.</p>
+                <form id="local-operation-inspector">
+                    <label>Tenant <input id="local-tenant" required autocomplete="off"></label>
+                    <label>Agent <input id="local-agent" required autocomplete="off"></label>
+                    <label>Operation ID <input id="local-operation-id" required autocomplete="off"></label>
+                    <label>Local agent credential <input id="local-agent-secret" type="password" required autocomplete="off"></label>
+                    <button class="btn btn-ghost" type="submit">Inspect local operation</button>
+                </form>
+                <pre id="local-operation-result" aria-live="polite">No local operation inspected.</pre>
             </section>
 
             <!-- Transaction feed + drill-down -->
@@ -130,9 +140,9 @@
                         </select>
                         <select id="status-filter" aria-label="Filter by outcome">
                             <option value="all">All outcomes</option>
-                            <option value="blocked">Blocked</option>
+                            <option value="blocked">Analytically blocked</option>
                             <option value="pending re-authorization">Step-up</option>
-                            <option value="approved">Approved</option>
+                            <option value="approved">Analytically favorable</option>
                         </select>
                     </div>
                     <div class="feed-table-wrap">
@@ -166,7 +176,7 @@
             <section class="lower-grid">
                 <div class="panel">
                     <div class="panel-header">
-                        <h2>Dispute queue</h2>
+                        <h2>Simulated review queue</h2>
                         <span class="count-badge" id="dispute-count">0</span>
                     </div>
                     <div id="dispute-queue"></div>
@@ -188,7 +198,7 @@
                         <div class="form-field">
                             <label for="i1-threshold">I1 semantic divergence threshold</label>
                             <input id="i1-threshold" name="i1_threshold" type="number" min="0.01" max="0.99" step="0.01">
-                            <span class="form-help">Cosine similarity below this flags intent divergence (lower = stricter)</span>
+                            <span class="form-help">Cosine similarity below this flags intent divergence (higher flags more orders)</span>
                         </div>
                         <div class="form-field">
                             <label for="l2-suspicious">L2 suspicious threshold</label>
@@ -198,7 +208,7 @@
                         <div class="form-field">
                             <label for="l2-attack">L2 attack threshold</label>
                             <input id="l2-attack" name="layer2_attack_threshold" type="number" min="0.01" max="0.99" step="0.01">
-                            <span class="form-help">Risk score above this blocks and generates a dispute packet</span>
+                            <span class="form-help">At or above this score, behavioral risk requires review</span>
                         </div>
                         <div class="form-footer">
                             <span class="muted mono" id="policy-version"></span>
@@ -221,6 +231,6 @@
         </footer>
     </div>
 
-    <script src="app.js?v=2.0.1"></script>
+    <script src="app.js?v=2.0.2"></script>
 </body>
 </html>

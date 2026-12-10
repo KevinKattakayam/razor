@@ -1,0 +1,108 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "artifact_sha256": {
+      "additionalProperties": {
+        "type": "string"
+      },
+      "title": "Artifact Sha256",
+      "type": "object"
+    },
+    "backend_id": {
+      "maxLength": 160,
+      "minLength": 1,
+      "title": "Backend Id",
+      "type": "string"
+    },
+    "backend_type": {
+      "enum": [
+        "lexical_tfidf",
+        "embedding",
+        "nli",
+        "unavailable"
+      ],
+      "title": "Backend Type",
+      "type": "string"
+    },
+    "config_version": {
+      "const": "razor-semantic-backend-v1",
+      "title": "Config Version",
+      "type": "string"
+    },
+    "label_mapping": {
+      "anyOf": [
+        {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Label Mapping"
+    },
+    "max_input_chars": {
+      "maximum": 10000,
+      "minimum": 1,
+      "title": "Max Input Chars",
+      "type": "integer"
+    },
+    "model_id": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Model Id"
+    },
+    "model_revision": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Model Revision"
+    },
+    "preprocessing": {
+      "enum": [
+        "legacy_concept_expansion_v1",
+        "nli_fact_claim_v1",
+        "none"
+      ],
+      "title": "Preprocessing",
+      "type": "string"
+    },
+    "tokenizer_config": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Tokenizer Config"
+    }
+  },
+  "required": [
+    "config_version",
+    "backend_type",
+    "backend_id",
+    "preprocessing",
+    "max_input_chars"
+  ],
+  "title": "BackendConfig",
+  "type": "object"
+}

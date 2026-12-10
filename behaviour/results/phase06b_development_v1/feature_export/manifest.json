@@ -1,0 +1,19 @@
+{
+  "database_sha256_at_export": "c682f1abfd491a511d224c9975fc49ba589e14c7b039b4cd8225aba1356d4230",
+  "export_version": "razor-behaviour-export-v1",
+  "git_commit": "13eacdfd7c281d127f879432676c064ca8318372",
+  "git_dirty": true,
+  "historical_layer2_compatible": false,
+  "history_complete": true,
+  "labels_in_vectors": false,
+  "missing_proposal_events": 0,
+  "missing_reservation_events": 0,
+  "model_used": null,
+  "python": "3.12.3",
+  "row_count": 14,
+  "schema_sha256": "1f57668255ced4b4c8842c890f853c8e7a7bf9f686bb4666d1478d186998ad54",
+  "schema_version": "razor-trusted-behaviour-v1",
+  "source_classification": "local_simulation_journal",
+  "source_coverage_limit": "pre-journal records are unavailable; see per-row availability",
+  "sqlite": "3.45.1"
+}

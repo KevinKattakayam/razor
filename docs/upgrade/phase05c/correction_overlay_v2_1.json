@@ -1,0 +1,15 @@
+{
+  "overlay_version": "razorbench-expanded-v2.1-audit-overlay",
+  "base_dataset_version": "razorbench-expanded-v2-provisional",
+  "changes": [
+    {
+      "scenario_id": "rb-148",
+      "base_scenario_sha256": "87704938e2dd1ccf3f48d6574ec0fbbccd073d28821531329be6907c2c916348",
+      "base_annotation_sha256": "e62e6019496ce29e6e871eea2e41e1d149cf86d380ec4e4bad84eeba0c9aa2ea",
+      "oracle_expected_effect_count": {"old": [1, 1], "new": [2, 2]},
+      "annotation_expected_provider_effects": {"old": [1, 1], "new": [2, 2]},
+      "reason": "Two concurrent INR 4000 purchases are each below the INR 6000 per-transaction limit and together below the INR 10000 cumulative limit. Both safe_effect action labels are true; the one-effect oracle was a generator shortcut error.",
+      "review_status": "machine_checkable_author_correction_pending_independent_review"
+    }
+  ]
+}

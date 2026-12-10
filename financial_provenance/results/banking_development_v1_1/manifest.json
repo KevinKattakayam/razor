@@ -1,0 +1,26 @@
+{
+  "actual_external_execution_authorized": false,
+  "annotation_status": "author_provisional_zero_independent_reviews",
+  "case_count": 18,
+  "external_ai_requests": 0,
+  "external_provider_invocations": 0,
+  "fixture_sha256": "71a62a85cdd7c6c2ec09eefebb1d926c5fa5042adafe6c9db855705c371e05c4",
+  "git_commit": "13eacdfd7c281d127f879432676c064ca8318372",
+  "git_dirty": true,
+  "local_neural_requests": 1,
+  "max_process_rss_kib": 746420,
+  "model_artifact_sha256": "21b14751a95520953bfcc607ceeb617de7cbeaeb6d60f4c8966716c743985337",
+  "model_load_ms": 582.451476,
+  "model_revision": "a150876415327c80daeff35ca6f68f5ed8cf5c24",
+  "model_status": "pinned_local_cpu_available",
+  "outcomes": {
+    "CONFLICTING_EVIDENCE": 8,
+    "CONSISTENT_BUT_UNVERIFIED": 7,
+    "MISSING_REQUIRED_EVIDENCE": 1,
+    "STALE_EVIDENCE": 1,
+    "UNSUPPORTED_VERIFICATION": 1
+  },
+  "python": "3.12.3",
+  "results_sha256": "ebf878fb568d37f0effdbbd14667976800a004af55937fd772d35342cfa2736c",
+  "run_version": "razor-financial-provenance-run-v1"
+}

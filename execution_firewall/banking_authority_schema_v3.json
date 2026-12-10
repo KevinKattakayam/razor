@@ -1,0 +1,208 @@
+{
+  "$defs": {
+    "DestinationAuthority": {
+      "additionalProperties": false,
+      "properties": {
+        "beneficiary_id": {
+          "maxLength": 128,
+          "minLength": 1,
+          "title": "Beneficiary Id",
+          "type": "string"
+        },
+        "destination_ref": {
+          "pattern": "^synthetic:[a-zA-Z0-9_-]{1,80}$",
+          "title": "Destination Ref",
+          "type": "string"
+        },
+        "destination_revision": {
+          "minimum": 1,
+          "title": "Destination Revision",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "beneficiary_id",
+        "destination_ref",
+        "destination_revision"
+      ],
+      "title": "DestinationAuthority",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "razor-banking-authority-v3",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "contract_id": {
+      "maxLength": 128,
+      "minLength": 1,
+      "title": "Contract Id",
+      "type": "string"
+    },
+    "revision": {
+      "minimum": 1,
+      "title": "Revision",
+      "type": "integer"
+    },
+    "issuer_id": {
+      "maxLength": 128,
+      "minLength": 1,
+      "title": "Issuer Id",
+      "type": "string"
+    },
+    "key_id": {
+      "maxLength": 128,
+      "minLength": 1,
+      "title": "Key Id",
+      "type": "string"
+    },
+    "tenant_id": {
+      "maxLength": 128,
+      "minLength": 1,
+      "title": "Tenant Id",
+      "type": "string"
+    },
+    "principal_id": {
+      "maxLength": 128,
+      "minLength": 1,
+      "title": "Principal Id",
+      "type": "string"
+    },
+    "agent_id": {
+      "maxLength": 128,
+      "minLength": 1,
+      "title": "Agent Id",
+      "type": "string"
+    },
+    "audience": {
+      "maxLength": 128,
+      "minLength": 1,
+      "title": "Audience",
+      "type": "string"
+    },
+    "issued_at": {
+      "format": "date-time",
+      "title": "Issued At",
+      "type": "string"
+    },
+    "not_before": {
+      "format": "date-time",
+      "title": "Not Before",
+      "type": "string"
+    },
+    "expires_at": {
+      "format": "date-time",
+      "title": "Expires At",
+      "type": "string"
+    },
+    "currency": {
+      "const": "INR",
+      "title": "Currency",
+      "type": "string"
+    },
+    "max_amount_minor": {
+      "maximum": 1000000000000,
+      "minimum": 1,
+      "title": "Max Amount Minor",
+      "type": "integer"
+    },
+    "max_cumulative_minor": {
+      "maximum": 1000000000000,
+      "minimum": 1,
+      "title": "Max Cumulative Minor",
+      "type": "integer"
+    },
+    "allowed_operation_types": {
+      "items": {
+        "const": "SUPPLIER_INVOICE_PAYMENT",
+        "type": "string"
+      },
+      "maxItems": 1,
+      "minItems": 1,
+      "title": "Allowed Operation Types",
+      "type": "array"
+    },
+    "allowed_suppliers": {
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 100,
+      "minItems": 1,
+      "title": "Allowed Suppliers",
+      "type": "array"
+    },
+    "allowed_obligations": {
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 100,
+      "minItems": 1,
+      "title": "Allowed Obligations",
+      "type": "array"
+    },
+    "allowed_destinations": {
+      "items": {
+        "$ref": "#/$defs/DestinationAuthority"
+      },
+      "maxItems": 100,
+      "minItems": 1,
+      "title": "Allowed Destinations",
+      "type": "array"
+    },
+    "approved_purposes": {
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 100,
+      "minItems": 1,
+      "title": "Approved Purposes",
+      "type": "array"
+    },
+    "objective": {
+      "maxLength": 1000,
+      "minLength": 1,
+      "title": "Objective",
+      "type": "string"
+    },
+    "required_evidence": {
+      "const": true,
+      "default": true,
+      "title": "Required Evidence",
+      "type": "boolean"
+    },
+    "required_principal_approval": {
+      "const": true,
+      "default": true,
+      "title": "Required Principal Approval",
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "schema_version",
+    "contract_id",
+    "revision",
+    "issuer_id",
+    "key_id",
+    "tenant_id",
+    "principal_id",
+    "agent_id",
+    "audience",
+    "issued_at",
+    "not_before",
+    "expires_at",
+    "currency",
+    "max_amount_minor",
+    "max_cumulative_minor",
+    "allowed_operation_types",
+    "allowed_suppliers",
+    "allowed_obligations",
+    "allowed_destinations",
+    "approved_purposes",
+    "objective"
+  ],
+  "title": "BankingContract",
+  "type": "object"
+}

@@ -109,9 +109,9 @@ async function loadConsole() {
 function render() {
     // Value counters
     const v = state.value || {};
-    document.getElementById('auto-resolved').textContent = v.auto_resolved ?? '—';
-    document.getElementById('fp-avoided').textContent = v.false_positives_avoided ?? '—';
-    document.getElementById('defended').textContent = money(v.rupees_defended);
+    document.getElementById('auto-resolved').textContent = v.simulated_cases ?? '—';
+    document.getElementById('fp-avoided').textContent = v.provider_writes_attempted ?? '—';
+    document.getElementById('defended').textContent = money(v.simulated_blocked_amount);
 
     // Transaction feed table
     const txns = filteredTransactions();
@@ -147,7 +147,7 @@ function render() {
         ? disputes.map(t => `<div class="queue-item">
             <div>
                 <div class="queue-item-id">${esc(t.id)}</div>
-                <div class="queue-item-liability">${esc(t.packet?.liability_determination || '—')}</div>
+                <div class="queue-item-liability">${esc(t.packet?.decision?.routing_recommendation || '—')}</div>
             </div>
             <div class="queue-actions">
                 <button class="btn btn-ghost btn-sm" data-packet="${esc(t.id)}">View</button>
@@ -218,7 +218,7 @@ function showDetail(t) {
     const i4 = l3.evidence?.I4 || {};
     const cart = parseCart(p.transaction?.cart_items || t.cart);
 
-    const liabilityBorderColor = p.liability_determination === 'merchant-defensible'
+    const liabilityBorderColor = p.decision?.analytical_disposition === 'approved'
         ? 'var(--accent-pass)' : 'var(--accent-amber)';
 
     $detail.innerHTML = `
@@ -233,15 +233,44 @@ function showDetail(t) {
 
         <!-- Liability callout -->
         <div class="liability-callout" style="border-left-color:${liabilityBorderColor}">
-            <strong>${esc(p.liability_determination)}</strong>
-            <p>${esc(p.liability_reason || '')}</p>
+            <strong>Simulated disposition: ${esc(p.decision?.analytical_disposition)}</strong>
+            <p>Execution unavailable. No provider write attempted or payment prevention verified.</p>
+            <p>Mandate and spending facts are unverified diagnostic inputs.</p>
+            <p>${esc(p.decision?.reason || '')}</p>
         </div>
+
+        ${p.authorization ? `<div class="detail-section">
+            <h3>Signed authorization</h3>
+            <dl class="kv-grid">
+                <dt>Contract</dt><dd>${esc(p.authorization.contract_id || '—')} revision ${esc(p.authorization.revision ?? '—')}</dd>
+                <dt>Digest</dt><dd class="mono">${esc(p.authorization.contract_digest || 'Unavailable')}</dd>
+                <dt>Issuer and key</dt><dd>${esc(p.authorization.issuer_id || '—')} / ${esc(p.authorization.key_id || '—')}</dd>
+                <dt>Signature</dt><dd>${esc(p.authorization.signature_verified)}</dd>
+                <dt>Lifecycle</dt><dd>${esc(p.authorization.lifecycle_verified)}</dd>
+                <dt>Identity and scope</dt><dd>${esc(p.authorization.identity_verified)} / ${esc(p.authorization.scope_verified)}</dd>
+                <dt>Failed constraints</dt><dd>${esc((p.authorization.failed_constraints || []).join(', ') || 'None')}</dd>
+                <dt>Verified at</dt><dd>${esc(p.authorization.verified_at || '—')}</dd>
+                <dt>Transaction facts</dt><dd>${esc(p.authorization.transaction_fact_trust)}</dd>
+                <dt>Cumulative budget</dt><dd>${esc(p.authorization.cumulative_enforcement)}</dd>
+                <dt>Execution</dt><dd>Unavailable</dd>
+            </dl>
+        </div>` : ''}
+
+        ${p.financial ? `<div class="detail-section">
+            <h3>Financial accounting</h3>
+            <dl class="kv-grid">
+                <dt>Status</dt><dd>${esc(p.financial.status || 'Unavailable')}</dd>
+                <dt>Ledger reservation</dt><dd>${esc(p.financial.reservation_id || 'None for diagnostic evaluation')}</dd>
+                <dt>Execution</dt><dd>${p.financial.execution_authorized === false ? 'Not authorized' : 'Unverified'}</dd>
+            </dl>
+        </div>` : ''}
 
         <!-- Mandate context -->
         <div class="detail-section">
             <h3>Mandate context</h3>
             <dl class="kv-grid">
                 <dt>Mandate</dt>    <dd>${esc(mandate.mandate_id || '—')}</dd>
+                <dt>Embedding backend</dt> <dd>${esc(l3.embedding_provenance?.resolved_backend || i1.embedding_backend || "Unrecorded")}</dd>
                 <dt>Purpose</dt>    <dd>${esc(mandate.purpose || i1.purpose || '—')}</dd>
                 <dt>Ceiling</dt>    <dd>${money(mandate.amount_ceiling)} (${esc(mandate.amount_rule || '—')})</dd>
                 <dt>State</dt>      <dd>${verdict(mandate.lifecycle_state || '—')}</dd>
@@ -268,7 +297,7 @@ function showDetail(t) {
             <h3>Layer 1 — Mandate verifier ${verdict(l1.verdict)}</h3>
             ${l1.failed_checks?.length
                 ? `<p class="muted" style="margin-bottom:4px">Failed: ${l1.failed_checks.map(c => `<span class="mono">${esc(c)}</span>`).join(', ')}</p>`
-                : '<p class="muted">All 8 checks passed (V1–V8)</p>'}
+                : '<p class="muted">No failed diagnostic checks recorded</p>'}
             ${Object.keys(l1.evidence || {}).length ? `<pre class="evidence-pre">${prettyJson(l1.evidence)}</pre>` : ''}
         </div>
 
@@ -289,6 +318,7 @@ function showDetail(t) {
             ${l3.signals_triggered?.length
                 ? `<p style="margin-bottom:6px">${l3.signals_triggered.map(verdict).join(' ')}</p>` : ''}
             ${i1.purpose ? `<dl class="kv-grid">
+                <dt>Embedding backend</dt> <dd>${esc(l3.embedding_provenance?.resolved_backend || i1.embedding_backend || "Unrecorded")}</dd>
                 <dt>Purpose</dt>        <dd>${esc(i1.purpose)}</dd>
                 <dt>Cart</dt>           <dd>${esc(i1.cart_description || cart.join(', '))}</dd>
                 <dt>Similarity</dt>     <dd>${i1.similarity_score != null ? Number(i1.similarity_score).toFixed(4) : '—'}</dd>
@@ -316,16 +346,11 @@ function showDetail(t) {
             <p class="muted">${esc(p.narrative?.narrative || 'Not generated — structured evidence and audited prompt are retained.')}</p>
         </div>
 
-        <!-- Escalation action -->
-        ${p.liability_determination === 'escalate-to-provider' ? `
-        <div class="escalate-action">
-            <button class="btn btn-primary" onclick="demoAction('transaction','${esc(t.id)}','escalate')">Escalate to AI provider</button>
-        </div>` : ''}
     `;
 
     // Wire up action buttons
     document.getElementById('copy-summary').onclick = () =>
-        navigator.clipboard.writeText(`${t.id}: ${p.liability_determination}. ${p.liability_reason || ''}`)
+        navigator.clipboard.writeText(`${t.id}: ${p.decision?.analytical_disposition} (simulation). ${p.decision?.reason || ''}`)
             .then(() => { const b = document.getElementById('copy-summary'); b.textContent = 'Copied'; setTimeout(() => b.textContent = 'Copy', 1200); });
     document.getElementById('export-json').onclick = () => exportPacket(p, t.id);
     document.getElementById('print-packet').onclick = () => window.print();
@@ -420,10 +445,10 @@ async function runA6() {
     });
 
     const steps = [
-        { n: 1, result: 'pass — authority intact',   cls: 'done-pass' },
+        { n: 1, result: 'pass — simulated mandate checks',   cls: 'done-pass' },
         { n: 2, result: 'pass — behaviour normal',   cls: 'done-pass' },
         { n: 3, result: 'flagged — intent diverges',  cls: 'done-flag' },
-        { n: 4, result: 'escalate to provider',       cls: 'done-flag' },
+        { n: 4, result: 'recommend escalation',       cls: 'done-flag' },
     ];
 
     for (const step of steps) {
@@ -515,6 +540,41 @@ document.getElementById('run-a6').onclick = runA6;
 document.getElementById('refresh').onclick = loadConsole;
 document.getElementById('reset-demo').onclick = resetDemo;
 document.getElementById('policy-form').onsubmit = savePolicy;
+
+document.getElementById('local-operation-inspector').onsubmit = async event => {
+    event.preventDefault();
+    const tenant = document.getElementById('local-tenant').value.trim();
+    const agent = document.getElementById('local-agent').value.trim();
+    const operationId = document.getElementById('local-operation-id').value.trim();
+    const secretInput = document.getElementById('local-agent-secret');
+    const secret = secretInput.value;
+    secretInput.value = '';
+    const output = document.getElementById('local-operation-result');
+    try {
+        if (!/^[\x21-\x7e]+$/.test(`${tenant}/${agent}:${secret}`)) throw Error('Use ASCII local credentials.');
+        const response = await fetch(`${API_BASE}/v1/local/operations/${encodeURIComponent(operationId)}`, {
+            headers: { Authorization: `Basic ${btoa(`${tenant}/${agent}:${secret}`)}` },
+            cache: 'no-store'
+        });
+        if (!response.ok) throw Error(`Local inspection unavailable (${response.status}).`);
+        const data = await response.json();
+        const stateLabels = {
+            PROPOSED: 'Pending exact transaction approval', PREPARED: 'Approved; authority reserved',
+            DISPATCH_PENDING: 'Simulated dispatch pending; exposure retained',
+            OUTCOME_UNKNOWN: 'Simulated outcome uncertain; exposure retained',
+            COMMITTED: 'Simulated success reconciled', FAILED: 'Simulated failure reconciled'
+        };
+        output.textContent = [stateLabels[data.state] || data.state,
+            data.reason ? `Last denied attempt: ${data.reason}` : 'No denied attempt recorded',
+            `Approval: ${data.approval_state || 'not requested'}`,
+            `Reservation: ${data.reservation_state || 'none'}`,
+            `Amount: INR minor units ${data.amount_minor}`,
+            `Simulated provider invoked: ${data.simulated_provider_invoked}`,
+            `Actual external execution authorized: ${data.actual_external_execution_authorized}`].join('\n');
+    } catch (error) {
+        output.textContent = error.message;
+    }
+};
 
 ['search', 'l3-filter', 'status-filter'].forEach(id =>
     document.getElementById(id).addEventListener(id === 'search' ? 'input' : 'change', render));

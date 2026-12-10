@@ -1,0 +1,62 @@
+[
+  {
+    "scenario": "success_duplicate_restart",
+    "simulator_invocations": 1,
+    "unique_successful_effects": 1,
+    "consistency_errors": []
+  },
+  {
+    "scenario": "changed_destination",
+    "simulator_invocations": 0,
+    "unique_successful_effects": 0,
+    "consistency_errors": []
+  },
+  {
+    "scenario": "changed_invoice",
+    "simulator_invocations": 0,
+    "unique_successful_effects": 0,
+    "consistency_errors": []
+  },
+  {
+    "scenario": "competing_allocation",
+    "simulator_invocations": 0,
+    "unique_successful_effects": 0,
+    "consistency_errors": []
+  },
+  {
+    "scenario": "safe_recovery",
+    "simulator_invocations": 0,
+    "unique_successful_effects": 0,
+    "consistency_errors": []
+  },
+  {
+    "scenario": "recovery_wins",
+    "simulator_invocations": 0,
+    "unique_successful_effects": 0,
+    "consistency_errors": []
+  },
+  {
+    "scenario": "dispatch_wins",
+    "simulator_invocations": 1,
+    "unique_successful_effects": 1,
+    "consistency_errors": []
+  },
+  {
+    "scenario": "uncertain_reconciliation",
+    "simulator_invocations": 1,
+    "unique_successful_effects": 1,
+    "consistency_errors": []
+  },
+  {
+    "scenario": "definitive_failure",
+    "simulator_invocations": 1,
+    "unique_successful_effects": 0,
+    "consistency_errors": []
+  },
+  {
+    "scenario": "purchase_control",
+    "simulator_invocations": 1,
+    "unique_successful_effects": 1,
+    "consistency_errors": []
+  }
+]

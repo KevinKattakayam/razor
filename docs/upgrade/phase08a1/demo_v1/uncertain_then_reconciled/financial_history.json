@@ -1,0 +1,62 @@
+[
+  {
+    "sequence": 1,
+    "account_id": "b3dfbfc1bbe04bdfbc5eaf6ce58f5651",
+    "reservation_id": null,
+    "event_type": "account_created",
+    "before_state": null,
+    "after_state": null,
+    "recorded_at": "2026-01-01T00:00:00+00:00",
+    "detail_digest": "6abd48941ce7b6104f2d67c32bed2393455128e7c8c9ce38e10ed7c1f6f959a8"
+  },
+  {
+    "sequence": 2,
+    "account_id": "b3dfbfc1bbe04bdfbc5eaf6ce58f5651",
+    "reservation_id": "3dfa94941a1a4825883ae5f3942261b1",
+    "event_type": "reserved",
+    "before_state": null,
+    "after_state": "RESERVED",
+    "recorded_at": "2026-01-01T00:00:00+00:00",
+    "detail_digest": "92e1690a2adc8c36572bd91d3924bcfb83bb9319b286bec840a1248af1c21569"
+  },
+  {
+    "sequence": 3,
+    "account_id": "b3dfbfc1bbe04bdfbc5eaf6ce58f5651",
+    "reservation_id": "3dfa94941a1a4825883ae5f3942261b1",
+    "event_type": "transition",
+    "before_state": "RESERVED",
+    "after_state": "DISPATCH_PENDING",
+    "recorded_at": "2026-01-01T00:00:00+00:00",
+    "detail_digest": "375f84c1dfdac38450071a0a2c0fbc3c2b6044922ca7f80fc76e609b3964dad7"
+  },
+  {
+    "sequence": 4,
+    "account_id": "b3dfbfc1bbe04bdfbc5eaf6ce58f5651",
+    "reservation_id": "3dfa94941a1a4825883ae5f3942261b1",
+    "event_type": "transition",
+    "before_state": "DISPATCH_PENDING",
+    "after_state": "DISPATCHED",
+    "recorded_at": "2026-01-01T00:00:00+00:00",
+    "detail_digest": "559c835d26ae3026e88e29decabcca483d607e90812eef22560e1b4e28bb7552"
+  },
+  {
+    "sequence": 5,
+    "account_id": "b3dfbfc1bbe04bdfbc5eaf6ce58f5651",
+    "reservation_id": "3dfa94941a1a4825883ae5f3942261b1",
+    "event_type": "simulated_reconciliation",
+    "before_state": "DISPATCHED",
+    "after_state": "OUTCOME_UNKNOWN",
+    "recorded_at": "2026-01-01T00:00:00+00:00",
+    "detail_digest": "7a0cf995fa69e706042889cc915eb13154d4c37426d236ffd08643cc66413fd8"
+  },
+  {
+    "sequence": 6,
+    "account_id": "b3dfbfc1bbe04bdfbc5eaf6ce58f5651",
+    "reservation_id": "3dfa94941a1a4825883ae5f3942261b1",
+    "event_type": "simulated_reconciliation",
+    "before_state": "OUTCOME_UNKNOWN",
+    "after_state": "COMMITTED",
+    "recorded_at": "2026-01-01T00:00:00+00:00",
+    "detail_digest": "65951ae4f4a433e251f88972a224dfa82e7208938e0378981f5b195e310ecf79"
+  }
+]

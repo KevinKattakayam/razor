@@ -1,0 +1,86 @@
+{
+  "environment": "isolated loopback FastAPI and SQLite; same process; local simulator",
+  "samples": 3,
+  "wall_seconds": 6.12,
+  "peak_process_rss_kib": 290116,
+  "latencies": {
+    "operation_list": {
+      "n": 15,
+      "median_ms": 33.75,
+      "max_ms": 60.94
+    },
+    "contract_approval_request": {
+      "n": 3,
+      "median_ms": 42.19,
+      "max_ms": 42.58
+    },
+    "contract_review": {
+      "n": 3,
+      "median_ms": 34.71,
+      "max_ms": 35.23
+    },
+    "contract_approval": {
+      "n": 3,
+      "median_ms": 36.99,
+      "max_ms": 37.42
+    },
+    "invoice_proposal": {
+      "n": 3,
+      "median_ms": 70.72,
+      "max_ms": 72.33
+    },
+    "saved_assessment": {
+      "n": 3,
+      "median_ms": 67.79,
+      "max_ms": 68.9
+    },
+    "transaction_approval_request": {
+      "n": 3,
+      "median_ms": 43.2,
+      "max_ms": 43.65
+    },
+    "transaction_review": {
+      "n": 3,
+      "median_ms": 66.12,
+      "max_ms": 67.84
+    },
+    "transaction_approval": {
+      "n": 3,
+      "median_ms": 43.01,
+      "max_ms": 43.95
+    },
+    "reservation": {
+      "n": 3,
+      "median_ms": 42.99,
+      "max_ms": 43.59
+    },
+    "simulated_execution": {
+      "n": 3,
+      "median_ms": 120.91,
+      "max_ms": 121.55
+    },
+    "investigation_sync": {
+      "n": 3,
+      "median_ms": 104.06,
+      "max_ms": 109.15
+    },
+    "timeline": {
+      "n": 3,
+      "median_ms": 36.0,
+      "max_ms": 37.59
+    },
+    "evidence_generation": {
+      "n": 3,
+      "median_ms": 46.98,
+      "max_ms": 50.66
+    },
+    "evidence_verification": {
+      "n": 3,
+      "median_ms": 36.21,
+      "max_ms": 37.92
+    }
+  },
+  "successful_local_effects": 3,
+  "external_provider_requests": 0,
+  "limitations": "Small sequential local samples; max is observed maximum, not a production tail percentile."
+}

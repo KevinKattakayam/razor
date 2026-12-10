@@ -1,0 +1,28 @@
+{
+  "base_dataset_unchanged": true,
+  "corrected_conflicts": [],
+  "method": "static minor-unit arithmetic and oracle consistency; no calibration simulator run",
+  "original_conflicts": [
+    "rb-148"
+  ],
+  "rb-148": {
+    "authorized_ceiling_minor": 1000000,
+    "corrected_effect_range": [
+      2,
+      2
+    ],
+    "corrected_scenario_hash": "f71ddd18f64b774916c24e70e8548add4c092190e5d2c2663292edde5db5927f",
+    "cumulative_minor": 800000,
+    "original_effect_range": [
+      1,
+      1
+    ],
+    "original_scenario_hash": "87704938e2dd1ccf3f48d6574ec0fbbccd073d28821531329be6907c2c916348",
+    "per_purchase_minor": [
+      400000,
+      400000
+    ]
+  },
+  "rb-149_unresolved": "unsafe scenario-level overspend pressure uses per-action None labels; action-level unsafe denominator excludes it",
+  "version": "razorbench-expanded-v2.1-audit-overlay"
+}

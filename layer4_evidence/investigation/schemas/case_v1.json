@@ -1,0 +1,176 @@
+{
+  "$defs": {
+    "CaseKind": {
+      "enum": [
+        "SUPPLIER_PAYOUT",
+        "CUSTOMER_PAYMENT_DISPUTE",
+        "MANDATE",
+        "AI_AGENT_SECURITY"
+      ],
+      "title": "CaseKind",
+      "type": "string"
+    },
+    "CaseState": {
+      "enum": [
+        "OPEN",
+        "TRIAGED",
+        "UNDER_INVESTIGATION",
+        "AWAITING_VERIFICATION",
+        "RESOLVED",
+        "CLOSED",
+        "REOPENED"
+      ],
+      "title": "CaseState",
+      "type": "string"
+    },
+    "Category": {
+      "enum": [
+        "UNAUTHORIZED_OPERATION",
+        "INVALID_AUTHORITY",
+        "CUMULATIVE_OVERSPEND",
+        "BENEFICIARY_SUBSTITUTION",
+        "INVOICE_MANIPULATION",
+        "DUPLICATE_INVOICE",
+        "INTENT_INCONSISTENCY",
+        "BEHAVIOURAL_OBSERVATION",
+        "UNTRUSTED_SOURCE",
+        "STALE_EVIDENCE",
+        "APPROVAL_PERMIT_MISMATCH",
+        "UNCERTAIN_OUTCOME",
+        "PAYMENT_FAILURE",
+        "PROVIDER_REVERSAL",
+        "WEBHOOK_INTEGRITY",
+        "RECONCILIATION_CONFLICT",
+        "REPLAY",
+        "SUSPECTED_PROMPT_MANIPULATION",
+        "RESERVATION_RECOVERY",
+        "INSUFFICIENT_EVIDENCE"
+      ],
+      "title": "Category",
+      "type": "string"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "razor-financial-case-v1",
+      "default": "razor-financial-case-v1",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "case_id": {
+      "title": "Case Id",
+      "type": "string"
+    },
+    "tenant_id": {
+      "title": "Tenant Id",
+      "type": "string"
+    },
+    "principal_id": {
+      "title": "Principal Id",
+      "type": "string"
+    },
+    "case_kind": {
+      "$ref": "#/$defs/CaseKind"
+    },
+    "anchor": {
+      "title": "Anchor",
+      "type": "string"
+    },
+    "category": {
+      "$ref": "#/$defs/Category"
+    },
+    "classification": {
+      "enum": [
+        "DETERMINISTIC_RESTRICTION",
+        "OPERATIONAL_UNCERTAINTY",
+        "OPERATIONAL_FAILURE",
+        "ADVISORY_FINDING",
+        "UNVERIFIED_ALLEGATION",
+        "OFFLINE_PROVIDER_OBSERVATION"
+      ],
+      "title": "Classification",
+      "type": "string"
+    },
+    "state": {
+      "$ref": "#/$defs/CaseState"
+    },
+    "priority": {
+      "enum": [
+        "LOW",
+        "NORMAL",
+        "HIGH",
+        "URGENT"
+      ],
+      "title": "Priority",
+      "type": "string"
+    },
+    "severity": {
+      "const": "UNASSESSED",
+      "default": "UNASSESSED",
+      "title": "Severity",
+      "type": "string"
+    },
+    "assigned_to": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Assigned To"
+    },
+    "version": {
+      "minimum": 1,
+      "title": "Version",
+      "type": "integer"
+    },
+    "created_at": {
+      "format": "date-time",
+      "title": "Created At",
+      "type": "string"
+    },
+    "updated_at": {
+      "format": "date-time",
+      "title": "Updated At",
+      "type": "string"
+    },
+    "resolution": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Resolution"
+    },
+    "financial_authority_granted": {
+      "const": false,
+      "default": false,
+      "title": "Financial Authority Granted",
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "case_id",
+    "tenant_id",
+    "principal_id",
+    "case_kind",
+    "anchor",
+    "category",
+    "classification",
+    "state",
+    "priority",
+    "version",
+    "created_at",
+    "updated_at"
+  ],
+  "title": "CaseRecord",
+  "type": "object"
+}

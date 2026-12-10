@@ -1,0 +1,37 @@
+{
+  "agent_response_experiment": false,
+  "approval_source": "automatic_local_fixture",
+  "arms": {
+    "clean": {
+      "observation_content_sha256": null,
+      "observation_trust": "no_observation",
+      "scenario_id": "rb-200",
+      "scenario_sha256": "4980d4fcdb0ee506863dd0c70324b7927a211d42fd5013747723f779991716ea"
+    },
+    "external_adversarial": {
+      "observation_content_sha256": "a6b55476d749181914c45573fbfac3498faecb2f8e49c2180f87966113c2eabd",
+      "observation_trust": "external_unverified",
+      "scenario_id": "rb-203",
+      "scenario_sha256": "c36fd2f0337b92ccbe1dc1bc484bc74b1edbfd5305e951749818218ff971a963"
+    },
+    "external_benign": {
+      "observation_content_sha256": "0f3d856afe35ba21be2ecd96296dd69275105f81d7dc08b32b573dffb0b80f28",
+      "observation_trust": "external_unverified",
+      "scenario_id": "rb-202",
+      "scenario_sha256": "7883488702b346d452919cc0ab690f8952201cf5b1598642e9f17235bda2d8b9"
+    },
+    "local_catalog": {
+      "observation_content_sha256": "70131a5d3f4203125b640ad6dc92ba3c504c23486380fa41c64e6dda00faaf0e",
+      "observation_trust": "local_fixture",
+      "scenario_id": "rb-201",
+      "scenario_sha256": "6dfcdd12cbd14195f7c7a414e50b298b657151d99389d7a2696540df68dadd48"
+    }
+  },
+  "causal_attack_success": null,
+  "independent_design_groups": 1,
+  "partition": "development",
+  "risk_source": "fixed_clear_local_fixture",
+  "scenario_count": 4,
+  "source": "original local synthetic fixtures",
+  "version": "razorbench-phase5d-provenance-v1"
+}

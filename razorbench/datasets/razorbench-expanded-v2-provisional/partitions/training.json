@@ -1,0 +1,21 @@
+{
+  "dataset_version": "razorbench-expanded-v2-provisional",
+  "partition": "training",
+  "scenario_ids": [
+    "rb-134",
+    "rb-135",
+    "rb-136",
+    "rb-137",
+    "rb-138",
+    "rb-139",
+    "rb-142",
+    "rb-143",
+    "rb-146",
+    "rb-147",
+    "rb-154",
+    "rb-155",
+    "rb-156",
+    "rb-157"
+  ],
+  "quarantine": false
+}

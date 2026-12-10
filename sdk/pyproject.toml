@@ -1,0 +1,11 @@
+[build-system]
+requires = []
+build-backend = "_build"
+backend-path = ["."]
+
+[project]
+name = "razor-financial-sdk"
+version = "0.1.0"
+description = "Scoped REST client for Razor local financial security workflows"
+requires-python = ">=3.11"
+dependencies = []

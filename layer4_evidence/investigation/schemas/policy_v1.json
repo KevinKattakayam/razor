@@ -1,0 +1,107 @@
+{
+  "$defs": {
+    "Category": {
+      "enum": [
+        "UNAUTHORIZED_OPERATION",
+        "INVALID_AUTHORITY",
+        "CUMULATIVE_OVERSPEND",
+        "BENEFICIARY_SUBSTITUTION",
+        "INVOICE_MANIPULATION",
+        "DUPLICATE_INVOICE",
+        "INTENT_INCONSISTENCY",
+        "BEHAVIOURAL_OBSERVATION",
+        "UNTRUSTED_SOURCE",
+        "STALE_EVIDENCE",
+        "APPROVAL_PERMIT_MISMATCH",
+        "UNCERTAIN_OUTCOME",
+        "PAYMENT_FAILURE",
+        "PROVIDER_REVERSAL",
+        "WEBHOOK_INTEGRITY",
+        "RECONCILIATION_CONFLICT",
+        "REPLAY",
+        "SUSPECTED_PROMPT_MANIPULATION",
+        "RESERVATION_RECOVERY",
+        "INSUFFICIENT_EVIDENCE"
+      ],
+      "title": "Category",
+      "type": "string"
+    },
+    "IncidentRule": {
+      "additionalProperties": false,
+      "properties": {
+        "matches": {
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 100,
+          "minItems": 1,
+          "title": "Matches",
+          "type": "array"
+        },
+        "category": {
+          "$ref": "#/$defs/Category"
+        },
+        "priority": {
+          "enum": [
+            "LOW",
+            "NORMAL",
+            "HIGH",
+            "URGENT"
+          ],
+          "title": "Priority",
+          "type": "string"
+        },
+        "classification": {
+          "const": "DETERMINISTIC_RESTRICTION",
+          "title": "Classification",
+          "type": "string"
+        }
+      },
+      "required": [
+        "matches",
+        "category",
+        "priority",
+        "classification"
+      ],
+      "title": "IncidentRule",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "policy_version": {
+      "const": "razor-financial-incident-policy-v1",
+      "title": "Policy Version",
+      "type": "string"
+    },
+    "routine_recovery_opens_case": {
+      "title": "Routine Recovery Opens Case",
+      "type": "boolean"
+    },
+    "ordinary_validation_opens_case": {
+      "title": "Ordinary Validation Opens Case",
+      "type": "boolean"
+    },
+    "advisory_proceed_opens_case": {
+      "title": "Advisory Proceed Opens Case",
+      "type": "boolean"
+    },
+    "rules": {
+      "items": {
+        "$ref": "#/$defs/IncidentRule"
+      },
+      "maxItems": 100,
+      "title": "Rules",
+      "type": "array"
+    }
+  },
+  "required": [
+    "policy_version",
+    "routine_recovery_opens_case",
+    "ordinary_validation_opens_case",
+    "advisory_proceed_opens_case",
+    "rules"
+  ],
+  "title": "IncidentPolicy",
+  "type": "object"
+}
