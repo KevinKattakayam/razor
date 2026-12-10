@@ -1,0 +1,9 @@
+{
+  "external_provider_requests": 0,
+  "files_sha256": {
+    "razorbench/results/phase14c2b_mechanism_development.json": "4893916a58c325ef6616cc28b1e5e02924de6ba17e655cb4492e533ad19eb514",
+    "razorbench/results/phase14c2b_near_templates.json": "384afcb02b2a67b32794a958d8ad06bbba82e29240d288559601dfcd68e35185",
+    "razorbench/results/phase14c2b_operational_revision_cases.json": "7d910f186b99c369002ff0ef8eaa03e161a02fec8f084027e66ca72634db01ee"
+  },
+  "status": "development_only"
+}

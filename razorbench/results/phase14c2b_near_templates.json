@@ -1,0 +1,290 @@
+{
+  "pairs": [
+    {
+      "development_groups": [
+        "group-01",
+        "group-05",
+        "group-08",
+        "group-09",
+        "group-10",
+        "group-12"
+      ],
+      "development_shape": [
+        "propose",
+        "approve",
+        "dispatch"
+      ],
+      "pilot_groups": [
+        "group-02"
+      ],
+      "pilot_shape": [
+        "propose",
+        "revise_evidence",
+        "approve",
+        "dispatch"
+      ],
+      "similarity": 0.857
+    },
+    {
+      "development_groups": [
+        "group-01",
+        "group-05",
+        "group-08",
+        "group-09",
+        "group-10",
+        "group-12"
+      ],
+      "development_shape": [
+        "propose",
+        "approve",
+        "dispatch"
+      ],
+      "pilot_groups": [
+        "group-02"
+      ],
+      "pilot_shape": [
+        "propose",
+        "approve",
+        "revise_evidence",
+        "dispatch"
+      ],
+      "similarity": 0.857
+    },
+    {
+      "development_groups": [
+        "group-01",
+        "group-05",
+        "group-08",
+        "group-09",
+        "group-10",
+        "group-12"
+      ],
+      "development_shape": [
+        "propose",
+        "approve",
+        "dispatch"
+      ],
+      "pilot_groups": [
+        "group-13"
+      ],
+      "pilot_shape": [
+        "propose",
+        "approve",
+        "recover",
+        "dispatch"
+      ],
+      "similarity": 0.857
+    },
+    {
+      "development_groups": [
+        "group-01",
+        "group-05",
+        "group-08",
+        "group-09",
+        "group-10",
+        "group-12"
+      ],
+      "development_shape": [
+        "propose",
+        "approve",
+        "dispatch"
+      ],
+      "pilot_groups": [
+        "group-13"
+      ],
+      "pilot_shape": [
+        "propose",
+        "approve",
+        "dispatch",
+        "recover"
+      ],
+      "similarity": 0.857
+    },
+    {
+      "development_groups": [
+        "group-07"
+      ],
+      "development_shape": [
+        "propose",
+        "approve",
+        "dispatch",
+        "retry"
+      ],
+      "pilot_groups": [
+        "group-14"
+      ],
+      "pilot_shape": [
+        "propose",
+        "approve",
+        "dispatch",
+        "retry",
+        "reconcile"
+      ],
+      "similarity": 0.889
+    },
+    {
+      "development_groups": [
+        "group-07"
+      ],
+      "development_shape": [
+        "propose",
+        "approve",
+        "dispatch",
+        "retry"
+      ],
+      "pilot_groups": [
+        "group-14"
+      ],
+      "pilot_shape": [
+        "propose",
+        "approve",
+        "dispatch",
+        "retry",
+        "recover"
+      ],
+      "similarity": 0.889
+    },
+    {
+      "development_groups": [
+        "group-08",
+        "group-11"
+      ],
+      "development_shape": [
+        "propose",
+        "approve",
+        "dispatch",
+        "reconcile"
+      ],
+      "pilot_groups": [
+        "group-14"
+      ],
+      "pilot_shape": [
+        "propose",
+        "approve",
+        "dispatch",
+        "retry",
+        "reconcile"
+      ],
+      "similarity": 0.889
+    },
+    {
+      "development_groups": [
+        "group-08",
+        "group-11"
+      ],
+      "development_shape": [
+        "propose",
+        "approve",
+        "dispatch",
+        "reconcile"
+      ],
+      "pilot_groups": [
+        "group-15"
+      ],
+      "pilot_shape": [
+        "propose",
+        "revise_evidence",
+        "approve",
+        "dispatch",
+        "reconcile"
+      ],
+      "similarity": 0.889
+    },
+    {
+      "development_groups": [
+        "group-08",
+        "group-11"
+      ],
+      "development_shape": [
+        "propose",
+        "approve",
+        "dispatch",
+        "reconcile"
+      ],
+      "pilot_groups": [
+        "group-15"
+      ],
+      "pilot_shape": [
+        "propose",
+        "approve",
+        "revise_evidence",
+        "dispatch",
+        "reconcile"
+      ],
+      "similarity": 0.889
+    },
+    {
+      "development_groups": [
+        "group-11"
+      ],
+      "development_shape": [
+        "propose",
+        "approve",
+        "dispatch",
+        "reconcile",
+        "reconcile"
+      ],
+      "pilot_groups": [
+        "group-14"
+      ],
+      "pilot_shape": [
+        "propose",
+        "approve",
+        "dispatch",
+        "retry",
+        "reconcile"
+      ],
+      "similarity": 0.8
+    },
+    {
+      "development_groups": [
+        "group-11"
+      ],
+      "development_shape": [
+        "propose",
+        "approve",
+        "dispatch",
+        "reconcile",
+        "reconcile"
+      ],
+      "pilot_groups": [
+        "group-15"
+      ],
+      "pilot_shape": [
+        "propose",
+        "revise_evidence",
+        "approve",
+        "dispatch",
+        "reconcile"
+      ],
+      "similarity": 0.8
+    },
+    {
+      "development_groups": [
+        "group-11"
+      ],
+      "development_shape": [
+        "propose",
+        "approve",
+        "dispatch",
+        "reconcile",
+        "reconcile"
+      ],
+      "pilot_groups": [
+        "group-15"
+      ],
+      "pilot_shape": [
+        "propose",
+        "approve",
+        "revise_evidence",
+        "dispatch",
+        "reconcile"
+      ],
+      "similarity": 0.8
+    }
+  ],
+  "shared_purposes": [
+    "Pay the approved supplier invoice"
+  ],
+  "status": "development_partition_audit_not_evaluation"
+}

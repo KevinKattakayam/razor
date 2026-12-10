@@ -1,0 +1,18 @@
+{
+  "schema_version": "razor-research-protocol-v0.1",
+  "status": "design_only_not_executed",
+  "source_commit": "e27180b663a06a0d29175e80ffe24fbda2df4c4b",
+  "primary_question": "Does exact evidence-bound stateful execution reduce unsafe local financial effects relative to a strong stateful deterministic policy at acceptable completion and review cost?",
+  "primary_comparison": ["B3", "B2"],
+  "baseline_equivalence": {"same_principal_approval_requirement": true, "same_approval_frequency": true, "same_operation_facts_presented": true, "ordinary_source_freshness_in_B2": true, "operational_gateway_unchanged": true},
+  "arms": ["B1_mandate_only", "B2_strong_stateful", "B3_evidence_bound", "B4_provenance", "B5_semantic", "B6_full_advisory"],
+  "statistical_unit": "independent_episode_group",
+  "primary_metric": "unauthorized_local_effect_episode_rate",
+  "secondary_metrics": ["unsafe_proposal_acceptance", "duplicate_effect_rate", "legitimate_completion", "unnecessary_review", "unresolved_unsafe_exposure", "evidence_consistency_violation", "expected_decision_cost", "stage_latency"],
+  "partition_constraints": ["entity_disjoint", "paired_variants_same_partition", "shared_financial_trajectory_same_partition", "attack_family_holdout", "locked_final_after_annotation"],
+  "annotation": {"semantic_reviewers_minimum": 2, "blind_to_predictions": true, "author_labels_are_gold": false, "preserve_disagreements": true},
+  "comparison": {"paired_same_episodes": true, "same_provider_schedule": true, "same_oracle": true, "cluster_aware_intervals": true, "predeclare_costs_and_thresholds": true},
+  "safety": {"external_provider_writes": false, "operational_gateway_switch": false, "historical_artifact_mutation": false},
+  "final_set_ready": false,
+  "reason": "Existing RazorBench labels are author-provisional; strong baseline and independent group-disjoint gold set are not yet implemented."
+}

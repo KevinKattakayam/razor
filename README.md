@@ -1,4 +1,4 @@
-# Razor — Agentic Financial Security
+# Razor — Agentic Financial Execution Assurance and Security Platform
 
 > **A local agentic financial execution firewall that binds signed authority, trusted evidence and separate human approval before simulated payment, then explains behavioural and intent risk.**
 
@@ -14,7 +14,7 @@ Agentic checkout protocols intentionally leave merchant fraud modelling outside 
 
 That creates a hard inversion for legacy fraud controls. Device, IP, clickstream, and behavioural signals often describe the agent—not its human principal—so legitimate automation can look bot-like while a hijacked agent can execute a perfectly normal session. The operational consequence is a choice between false positives and losses: a 500-leader fraud/risk/security survey reports difficulty distinguishing legitimate from malicious automation and identifies unclear liability as an agentic-commerce risk. [Darwinium’s 500-leader survey](https://www.darwinium.com/navigating-agentic-commerce-2026-report)
 
-The novel failure is **indirect prompt injection**: an agent reads attacker-controlled instructions in external content, then performs an action unrelated to its original task. INJECAGENT evaluates 1,054 cases across 17 user tools and reports tool-integrated agents can be manipulated into harmful actions, including financial ones. [INJECAGENT research](https://aclanthology.org/2024.findings-acl.624/)
+One relevant failure mode is **indirect prompt injection**: an agent reads attacker-controlled instructions in external content, then performs an action unrelated to its original task. INJECAGENT evaluates 1,054 cases across 17 user tools and reports tool-integrated agents can be manipulated into harmful actions, including financial ones. [INJECAGENT research](https://aclanthology.org/2024.findings-acl.624/)
 
 This project answers four distinct questions: **was it authorized, did the session behave normally, did the outcome still match the user’s purpose, and what evidence supports the response?**
 
@@ -68,6 +68,8 @@ The core demo is A6, an injected-intent transaction. Its mandate is active, amou
 
 The browser console shows the same case as its first row: **L1 pass · L2 pass · L3 flagged · L4 escalate-to-provider**, with the packet, Layer 3 evidence, and narrative drill-down.
 
+This is a scripted local scenario, not evidence that exposure to the injected content caused an autonomous agent to choose the transaction.
+
 ## Measured results
 
 All results use the frozen, mandate-disjoint held-out split. These are **synthetic-data results**, not production fraud rates.
@@ -98,7 +100,7 @@ All results use the frozen, mandate-disjoint held-out split. These are **synthet
 Requires Python 3.11+ and roughly 1.4 GB for the validated full development environment. The optional pinned ONNX model occupies about 92 MB when already provisioned. A normal local demonstration needs no Razorpay keys or paid API.
 
 ```bash
-# From the reviewed Razor working tree; commit 13eacdf alone is incomplete.
+# From a clone containing the reviewed engineering release and research files.
 cd /path/to/razor
 python3 -m venv .venv
 source .venv/bin/activate
@@ -199,14 +201,14 @@ python scripts/check_feature_drift.py baseline_features.csv candidate_features.c
 - The ingestion endpoint requires a trustworthy feature-extraction service upstream. In production, it should receive signed event streams and derive Layer 2 features server-side rather than accept feature vectors from an untrusted browser/client.
 - Razorpay TPAP availability and required fields are account/bank provisioned. Live test-mode actions depend on provisioned credentials, UPI/device payloads, and a test dispute.
 - Liability labels are operational routing recommendations, not legal determinations.
+- Full fresh application installation and Docker build remain unvalidated. Production authentication, independent human security review, and external payment-provider interoperability remain unvalidated.
+- The original 68-entry historical integrity manifest is unavailable; an earlier byte difference in the mutable audit database remains unexplained.
 
-## What’s next
+## Exploratory research conclusion
 
-1. Validate thresholds and Layer 3 signals on consented merchant traffic with blinded review labels.
-2. Calibrate I2 domain reputation against a production source-intelligence feed.
-3. Persist packets and metrics; expose drift, alert quality, and review outcomes in the console.
-4. Complete real Razorpay test-mode probes and introduce human approval for irreversible actions.
-5. Expand the adversarial corpus and run it in CI on every Layer 3 change.
+The [Phase 14F assessment](docs/research/PHASE_14F_EXPLORATORY_RESEARCH_CONCLUSIONS.md) concludes that the current development evidence does **not** establish a meaningful security advantage for B3 evidence-bound execution over a fair B2R source-revision-binding policy. In a bounded 96-state comparison, the arms agreed in 94 states; the two differences required content to change without a revision increment. This is neither a general equivalence proof nor a statistical efficacy result. Both arms can require renewed review for nonmaterial evidence changes. The research simulator lacks complete operational parity, the candidate partitions retain near-template overlap, and independent human annotations and confirmatory evaluation are absent. See the [claims register](docs/research/PHASE_14F_CLAIMS_REGISTER.md), [evidence inventory](docs/research/PHASE_14F_EVIDENCE_INVENTORY.md), and [reproducibility guide](docs/research/PHASE_14F_REPRODUCIBILITY_GUIDE.md).
+
+Razor is finalized here as a **local financial security engineering project** with an honestly documented exploratory investigation. Any future scientific novelty or efficacy claim requires a separate focused prior-art review and independent evaluation; no additional research phase is implied by this release.
 
 ## Repository map
 
@@ -214,4 +216,4 @@ python scripts/check_feature_drift.py baseline_features.csv candidate_features.c
 
 ## Release and contributions
 
-This repository is a controlled local release candidate. The actual working tree contains implementation files beyond commit `13eacdf`; a clean clone of that commit alone is **not** the complete application. Review the [release inventory](docs/upgrade/PHASE_13A_RELEASE_INVENTORY.md) before packaging. A software license has not been selected, so redistribution rights should not be assumed. Security issues should be reported privately to the maintainer; do not include credentials or financial records in a public issue. Contributions should include focused regression tests and preserve the frozen research artifacts. See the [draft release notes](docs/upgrade/PHASE_13A_RELEASE_NOTES.md) for the exact release boundary.
+This repository is a controlled local engineering release. Review the [release inventory](docs/upgrade/PHASE_13A_RELEASE_INVENTORY.md) before packaging. A software license has not been selected, so redistribution rights should not be assumed. Security issues should be reported privately to the maintainer; do not include credentials or financial records in a public issue. Contributions should include focused regression tests and preserve the frozen research artifacts. See the [draft release notes](docs/upgrade/PHASE_13A_RELEASE_NOTES.md) for the engineering release boundary.

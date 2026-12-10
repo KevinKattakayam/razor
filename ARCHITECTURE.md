@@ -94,3 +94,7 @@ stateDiagram-v2
 ```
 
 The diagram groups implementation states for orientation; API records use their own canonical state names. Investigation synchronization correlates financial events into tenant-scoped persistent cases. Timelines and exact exposure records feed versioned evidence packages with local integrity verification. Case closure and evidence review cannot authorize payment or release uncertain exposure. Package integrity does not prove the truth of an external source or legal admissibility.
+
+## Research boundary
+
+The separately versioned `razorbench/research_v3/` harness is **not** part of the operational execution gateway. It compares scripted B1 mandate-only, B2 stateful policy, B2R source-revision-binding policy and B3 evidence-digest-binding policy using synthetic facts. The [Phase 14F conclusion](docs/research/PHASE_14F_EXPLORATORY_RESEARCH_CONCLUSIONS.md) found no demonstrated meaningful B3 security advantage over fair B2R in the bounded development assessment. The 96-state check is not a formal equivalence proof. Research native-invoice proposal, exact allocation and persisted reservation semantics are incomplete relative to the operational gateway; independent annotations and confirmatory evaluation do not exist. The [claims register](docs/research/PHASE_14F_CLAIMS_REGISTER.md) keeps engineering behavior separate from research hypotheses.

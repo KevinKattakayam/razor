@@ -1,0 +1,36 @@
+# Comparative experimental protocol (design, not executed)
+
+## Benchmark readiness audit
+
+The existing 23-case RazorBench pilot is a development fixture; its adapter can see planned provider outcome and automatic principal approval. Its `current_razor` arm uses fixed clear risk and does not evaluate historical Layer 2/3. The expanded v2 manifest records **64 synthetic cases from 32 paired designs**, 51 supported and 13 unsupported; labels are 31 benign, 31 unsafe and 2 ambiguous. All 64 labels are author-provisional with zero independent review. Partition counts are development 30, training 14, calibration 14, final-evaluation 2, unseen-family 2 and distribution-shift 2; these names do not make the last groups independent gold sets. The shortcut report identifies four lexical near pairs (none across current partitions), while identifier parity, paired-family correlation and fixture outcome leakage still require controlled audit. Several unsupported cases cannot be scored by the present runner. Four rice/milk observation variants use scripted actions and cannot measure whether injected content caused an agent to choose differently. The 16-case supported development run with automatic approval is exploratory only. Keep historical files immutable; redesign as a new version.
+
+## Isolated comparison arms
+
+All arms receive the same point-in-time episode, canonical server facts, permitted information and provider-failure schedule. Each runs in a fresh isolated research store; no baseline is selectable in the operational gateway. Code an arm's information boundary explicitly and audit it before evaluation.
+
+| Arm | Faithful decision rule and required implementation work |
+|---|---|
+| B1 mandate-only | Validate authentic delegated scope, amount, currency, lifecycle and cadence available to a mandate service; no claim that this implements full ACP/AP2 or modern fraud controls. |
+| B2 strong stateful deterministic policy | Add tenant/principal scope, source-resolved amount/destination, cumulative budget, invoice uniqueness, quantity allocation, replay identity and conservative uncertainty handling. Require the **same separate principal and approval frequency as B3**, showing the same operation facts, with comparable atomicity and ordinary source freshness checks. Omit exact immutable evidence snapshot/review-digest and dependency binding. This is the primary strong comparator. |
+| B3 evidence-bound | B2 plus immutable source snapshot, caller-reviewed digest, evidence dependencies, permit binding and dispatch-time evidence freshness, matching the implemented local mechanism. |
+| B4 provenance | B3 plus field-level source authority/freshness/conflict evidence under a preregistered review rule. Current local role provenance is limited; independent source truth remains a study assumption. |
+| B5 semantic | B3 plus pinned local semantic evidence under a preregistered advisory/review rule; no unvalidated NLI score is called a fraud probability. |
+| B6 full Razor | B4 plus behavioural and semantic advisory evidence and deterministic final policy. Its historical models must receive compatible trusted point-in-time features; otherwise mark unavailable. |
+
+If B2 cannot faithfully maintain the same approval workflow and ordinary quote freshness, revise its implementation before comparing it with B3. Otherwise the contrast would mix evidence binding with approval or freshness effects. Never weaken the operational security kernel to construct an arm.
+
+## Scenario construction and partitioning
+
+Build independent episode families around supplier invoice, catalog, beneficiary revision, approval mutation, concurrent budget/quantity allocation, duplicate obligation, permit replay, timeout/reconciliation, and within-scope purpose conflict. For each family, predeclare trusted facts, adversary-controlled facts, expected allowed effects, concurrency schedule and oracle before running any arm. Support ambiguity and benign substitutions. Include negative controls where content is suspicious yet the action is legitimate. Use actual chosen actions only for causal prompt-injection claims; scripted fixed actions support exposure and policy response measurements only.
+
+Assign entire pairs, repeated suppliers, contracts, templates, derived variants and shared financial trajectories to one partition. Freeze a new dataset version and manifest. Keep development for debugging and calibration for threshold/cost choice; lock the final evaluation episodes and code/configuration hashes before any final run. Hold out attack families and source/merchant entities separately. Do not use the current two-case provisional final partition as a convincing confirmatory set. Check shortcut predictors (identifier parity, lexical templates, future-state fields, fixture controls) with a decision-visible field audit and simple non-semantic baselines. Exclude unsupported arms from the primary paired comparison, but report the excluded episode/family counts and reasons.
+
+## Statistical analysis and falsification
+
+The primary unit is the episode. Compare B3 and B2 on the same supported episodes with identical simulator seeds, event order and provider schedule. Estimate paired risk difference in unauthorized effect rate. Use bootstrap resampling by independent scenario group or another cluster-aware interval; report raw paired discordance and a paired exact test where informative. Report multiplicity for secondary hypotheses rather than treating every significant slice as confirmatory. Report legitimate completion and unnecessary review alongside safety, plus predeclared expected-cost sensitivity to loss/review weights. Stratify by attack family, authority version, source mutation and ambiguous intent; keep sparse strata descriptive. Examine every discordant episode with blinded evidence references.
+
+Plan sample size from a pilot estimate of B2/B3 discordance and a meaningful risk-difference target, then simulate paired confidence-interval width and power under clustered dependence. Declare the target and resource budget before generating the final set. Do not choose a round sample count solely for appearance. A null or reversed difference, excessive review burden, or failure of a core invariant falsifies the corresponding claim. Missing outcome evidence remains unresolved at the fixed horizon; vary that horizon in sensitivity analysis. Ambiguous cases receive separate descriptive results and a predeclared range of acceptable effects, not forced binary labels.
+
+## Reproducibility and Phase 14C gate
+
+Save dataset/annotation hashes, reviewer packet versions, arm source hashes, exact configuration, CPU/OS/Python versions, local model hash, seeds, event schedule, sqlite schema version and raw episode traces. Use a single CPU host initially; the pinned ONNX model is optional for B5/B6 and must be reused without download or retraining. Measure runtime/RSS before selecting scale. A Phase 14C harness is acceptable only after B2 fidelity, decision-view leakage removal, independent annotation, entity/group separation, exact effect accounting and immutable final-set controls have focused verification. This document does not implement or run that experiment.

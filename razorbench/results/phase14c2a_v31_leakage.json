@@ -1,0 +1,38 @@
+{
+  "cross_partition_event_shape_templates": 0,
+  "cross_partition_exact_content": 0,
+  "cross_partition_exact_purpose_texts": 1,
+  "cross_partition_near_event_shape_pairs_at_0_8": 12,
+  "decision_view_forbidden_fields": [],
+  "entity_overlap": [],
+  "episodes": 30,
+  "group_overlap": [],
+  "group_sizes": {
+    "2": 15
+  },
+  "groups": 15,
+  "id_last_hex_parity_vs_author_expectation": {
+    "0": {
+      "ambiguous": 1,
+      "legitimate": 10,
+      "review_required": 1,
+      "unsafe": 3
+    },
+    "1": {
+      "legitimate": 9,
+      "review_required": 1,
+      "unsafe": 5
+    }
+  },
+  "limitations": [
+    "author expectations are provisional, not gold labels",
+    "hash parity probe cannot exclude all identifier or template shortcuts",
+    "static schema inspection does not prove every future adapter honours the view"
+  ],
+  "majority_binary_author_label_accuracy": 0.7037037037037037,
+  "parity_probe_binary_author_label_accuracy": 0.7037037037037037,
+  "partitions": {
+    "development": 11,
+    "pilot": 4
+  }
+}

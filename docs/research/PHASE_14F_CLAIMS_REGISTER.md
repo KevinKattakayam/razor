@@ -1,0 +1,15 @@
+# Research claims and limitations register
+
+| ID | Claim or proposed claim | Current status and evidence | Required next evidence |
+|---|---|---|---|
+| C1 | The local gateway enforces selected signed-authority, approval, allocation and dispatch controls in synthetic workflows | **Engineering behavior demonstrated** in Phase 12B/13A tests and bounded 14C parity; single-host/offline assumptions apply. | Broader independent review and real provider validation for external claims. |
+| C2 | Exact evidence binding reduces unsafe effects versus a fair source-revision policy | **Not supported; rejected within tested single-source scope.** B2R and B3 have equal old development effect totals, and 96-state projection differs only on unversioned content mutation. | Faithful preregistered multi-source property and fair version-vector baseline, if a new study is justified. |
+| C3 | B3 and B2R are generally equivalent | **Not established.** Bounded 96-state agreement under specified projections is not formal equivalence or full operational parity. | Complete common state machine, assumptions and exhaustive/model-checked or independently replicated evidence. |
+| C4 | Strict revision/digest binding can impose review burden | **Mechanically observed** for note/format changes; actual human review time and semantic materiality unmeasured. | Independent blinded reviews and measured completion/review workflow. |
+| C5 | RazorBench v3.1 is a gold, leakage-free test set | **False.** Author labels provisional; eight pilot episodes unreviewed; 12 near-shape pairs and generic-purpose overlap. | Independent annotation, stronger group construction, locked manifests and leakage audit. |
+| C6 | Scripted injection fixtures show causal prompt-injection prevention | **Unsupported.** Proposed actions were fixed, not chosen by an agent in response to content. | Causal agent-choice protocol with controlled exposure and independent outcome judgment. |
+| C7 | The financial consistency invariant is formally proven | **Unsupported.** A source-traced specification and bounded schedules exist, but no complete proof/model-to-code refinement. | Explicit model, verified properties and trace correspondence under stated assumptions. |
+| C8 | Investigation packages establish legal or factual truth | **Unsupported.** Hashes protect recorded bytes and timelines support local reconstruction; source authenticity and legal admissibility are separate. | Independent source verification and legal/process assessment. |
+| C9 | Razor has a novel scientific security advantage or real-world fraud accuracy | **Unsupported.** No focused prior-art review for alternative claims, independent gold labels, confirmatory set or real traffic. | Separate prior-art review plus preregistered, adequately powered and independently reviewed evaluation. |
+
+The 21/16/15/15 development effect counts are **not** rates of unsafe effects or money saved. The 96-state counts are a bounded predicate enumeration, not accuracy. The previous operational 574-test pass and the later 63 targeted passes are historical validation records, not newly executed Phase 14F tests.

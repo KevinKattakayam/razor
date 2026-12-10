@@ -1,0 +1,19 @@
+{
+  "version": "development-mechanism-comparison-v3.2",
+  "scope": "research-only; no operational or final-evaluation arm change",
+  "shared": [
+    "synthetic signed authority and issuer key", "tenant principal agent and contract scope",
+    "same canonical operation and separate principal approval event",
+    "same current amount destination and trusted-local-source checks",
+    "same serial budget obligation and aggregate quantity allocation",
+    "same one-dispatch operation identity provider schedule uncertainty and recovery runner"
+  ],
+  "b2r_binding": "approved evidence revision equals current single source revision",
+  "b3_binding": "caller supplied digest equals current single evidence object at approval and dispatch",
+  "neither_represents": [
+    "multiple source dependency graph", "obligation revision in approval binding",
+    "persisted reservation and single-use permit", "authenticated provider callback or reversal",
+    "independent factual truth of locally provisioned evidence"
+  ],
+  "finding": "No demonstrated meaningful security advantage of B3 over a competent version-binding comparator under the current single-source assumption"
+}

@@ -1,0 +1,40 @@
+{
+  "assumptions": "normal paired approximation; two variants and two reviewers per group; no design effect included",
+  "rows": [
+    {
+      "approx_groups_for_80pct_power": 155,
+      "approx_groups_for_precision": 73,
+      "meaningful_risk_difference": 0.05,
+      "paired_group_discordance_assumption": 0.05,
+      "reviewer_hours_for_precision_at_2_episodes_2_reviewers_8_to_12_minutes": [
+        38.9,
+        58.4
+      ],
+      "target_95ci_half_width": 0.05
+    },
+    {
+      "approx_groups_for_80pct_power": 312,
+      "approx_groups_for_precision": 150,
+      "meaningful_risk_difference": 0.05,
+      "paired_group_discordance_assumption": 0.1,
+      "reviewer_hours_for_precision_at_2_episodes_2_reviewers_8_to_12_minutes": [
+        80.0,
+        120.0
+      ],
+      "target_95ci_half_width": 0.05
+    },
+    {
+      "approx_groups_for_80pct_power": 625,
+      "approx_groups_for_precision": 304,
+      "meaningful_risk_difference": 0.05,
+      "paired_group_discordance_assumption": 0.2,
+      "reviewer_hours_for_precision_at_2_episodes_2_reviewers_8_to_12_minutes": [
+        162.1,
+        243.2
+      ],
+      "target_95ci_half_width": 0.05
+    }
+  ],
+  "status": "hypothetical_sensitivity_not_selected_sample_size",
+  "unit": "independent_matched_scenario_group"
+}

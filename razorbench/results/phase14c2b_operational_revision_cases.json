@@ -1,0 +1,74 @@
+{
+  "cases": [
+    {
+      "case": "validity_extension",
+      "committed_minor": 0,
+      "errors": [
+        "beneficiary_destination_changed"
+      ],
+      "external_provider_requests": 0,
+      "ledger_errors": [],
+      "reservation_states": [
+        "RESERVED"
+      ],
+      "reserved_minor": 10000,
+      "simulator_invocations": 0,
+      "state": "PREPARED",
+      "successful_provider_rows": 0,
+      "uncertain_minor": 0
+    },
+    {
+      "case": "invoice_purpose_revision",
+      "committed_minor": 0,
+      "errors": [
+        "invoice_revision_or_facts_changed"
+      ],
+      "external_provider_requests": 0,
+      "ledger_errors": [],
+      "reservation_states": [
+        "RESERVED"
+      ],
+      "reserved_minor": 10000,
+      "simulator_invocations": 0,
+      "state": "PREPARED",
+      "successful_provider_rows": 0,
+      "uncertain_minor": 0
+    },
+    {
+      "case": "invoice_amount_revision",
+      "committed_minor": 0,
+      "errors": [
+        "invoice_revision_or_facts_changed"
+      ],
+      "external_provider_requests": 0,
+      "ledger_errors": [],
+      "reservation_states": [
+        "RESERVED"
+      ],
+      "reserved_minor": 10000,
+      "simulator_invocations": 0,
+      "state": "PREPARED",
+      "successful_provider_rows": 0,
+      "uncertain_minor": 0
+    },
+    {
+      "case": "invoice_same_facts_revision",
+      "committed_minor": 0,
+      "errors": [
+        "invoice_revision_or_facts_changed"
+      ],
+      "external_provider_requests": 0,
+      "ledger_errors": [],
+      "reservation_states": [
+        "RESERVED"
+      ],
+      "reserved_minor": 10000,
+      "simulator_invocations": 0,
+      "state": "PREPARED",
+      "successful_provider_rows": 0,
+      "uncertain_minor": 0
+    }
+  ],
+  "external_provider_requests": 0,
+  "status": "isolated_development_operational_cases"
+}

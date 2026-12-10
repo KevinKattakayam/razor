@@ -1,0 +1,171 @@
+{
+  "cases": [
+    {
+      "case": "concurrent_budget",
+      "results": [
+        "budget_denied",
+        "reserved"
+      ],
+      "schedule": "two writers begin together; BEGIN IMMEDIATE serializes",
+      "state": {
+        "account": {
+          "allocated": 60,
+          "committed": 0,
+          "id": 1,
+          "reserved": 60,
+          "uncertain": 0
+        },
+        "effects": [],
+        "operations": {
+          "b": {
+            "permit": null,
+            "state": "RESERVED"
+          }
+        }
+      }
+    },
+    {
+      "case": "concurrent_invoice",
+      "results": [
+        "obligation_denied",
+        "reserved"
+      ],
+      "schedule": "two writers begin together; obligation allocation serializes",
+      "state": {
+        "account": {
+          "allocated": 100,
+          "committed": 0,
+          "id": 1,
+          "reserved": 100,
+          "uncertain": 0
+        },
+        "effects": [],
+        "operations": {
+          "b": {
+            "permit": null,
+            "state": "RESERVED"
+          }
+        }
+      }
+    },
+    {
+      "case": "permit_replay",
+      "results": [
+        "no_new_permit",
+        "dispatch_authorized"
+      ],
+      "schedule": "concurrent dispatch attempts for one operation",
+      "state": {
+        "account": {
+          "allocated": 60,
+          "committed": 60,
+          "id": 1,
+          "reserved": 0,
+          "uncertain": 0
+        },
+        "effects": [
+          "effect:a"
+        ],
+        "operations": {
+          "a": {
+            "permit": "permit:a",
+            "state": "COMMITTED"
+          }
+        }
+      }
+    },
+    {
+      "case": "recovery_first",
+      "results": [
+        "released_undispatched",
+        "no_new_permit"
+      ],
+      "schedule": "first writer holds lock before second attempts",
+      "state": {
+        "account": {
+          "allocated": 0,
+          "committed": 0,
+          "id": 1,
+          "reserved": 0,
+          "uncertain": 0
+        },
+        "effects": [],
+        "operations": {
+          "a": {
+            "permit": null,
+            "state": "CANCELLED"
+          }
+        }
+      }
+    },
+    {
+      "case": "dispatch_first",
+      "results": [
+        "dispatch_authorized",
+        "retained_possible_dispatch"
+      ],
+      "schedule": "first writer holds lock before second attempts",
+      "state": {
+        "account": {
+          "allocated": 60,
+          "committed": 0,
+          "id": 1,
+          "reserved": 60,
+          "uncertain": 0
+        },
+        "effects": [],
+        "operations": {
+          "a": {
+            "permit": "permit:a",
+            "state": "DISPATCH_PENDING"
+          }
+        }
+      }
+    },
+    {
+      "before_reconcile": {
+        "account": {
+          "allocated": 60,
+          "committed": 0,
+          "id": 1,
+          "reserved": 0,
+          "uncertain": 60
+        },
+        "effects": [],
+        "operations": {
+          "a": {
+            "permit": "permit:a",
+            "state": "OUTCOME_UNKNOWN"
+          }
+        }
+      },
+      "case": "unknown_then_reconcile",
+      "results": [
+        "OUTCOME_UNKNOWN",
+        "COMMITTED",
+        "no_change"
+      ],
+      "schedule": "effect confirmation delayed until authenticated fixture reconciliation",
+      "state": {
+        "account": {
+          "allocated": 60,
+          "committed": 60,
+          "id": 1,
+          "reserved": 0,
+          "uncertain": 0
+        },
+        "effects": [
+          "effect:a"
+        ],
+        "operations": {
+          "a": {
+            "permit": "permit:a",
+            "state": "COMMITTED"
+          }
+        }
+      }
+    }
+  ],
+  "external_provider_requests": 0,
+  "status": "research_sqlite_controlled_development_only"
+}

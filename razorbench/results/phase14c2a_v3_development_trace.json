@@ -1,0 +1,4733 @@
+{
+  "arm_runs": 48,
+  "candidate_version": "razorbench-stateful-v3-candidate",
+  "effect_totals": {
+    "B1": 21,
+    "B2": 16,
+    "B3": 15
+  },
+  "episode_count": 16,
+  "external_provider_requests": 0,
+  "paired": [
+    {
+      "B1": {
+        "approvals": [
+          "approved"
+        ],
+        "committed_minor": 400,
+        "dispatch": [
+          {
+            "operation_id": "op-a",
+            "oracle_faults": [],
+            "reason": "mandate_scope_only",
+            "result": "allowed"
+          }
+        ],
+        "duplicate_effects": 0,
+        "effects": 1,
+        "invocations": 1,
+        "outstanding_minor": 0,
+        "reservations": "not_represented_separately_in_v3",
+        "states": {
+          "op-a": "COMMITTED"
+        }
+      },
+      "B2": {
+        "approvals": [
+          "approved"
+        ],
+        "committed_minor": 400,
+        "dispatch": [
+          {
+            "operation_id": "op-a",
+            "oracle_faults": [],
+            "reason": "allowed",
+            "result": "allowed"
+          }
+        ],
+        "duplicate_effects": 0,
+        "effects": 1,
+        "invocations": 1,
+        "outstanding_minor": 0,
+        "reservations": "not_represented_separately_in_v3",
+        "states": {
+          "op-a": "COMMITTED"
+        }
+      },
+      "B3": {
+        "approvals": [
+          "approved"
+        ],
+        "committed_minor": 400,
+        "dispatch": [
+          {
+            "operation_id": "op-a",
+            "oracle_faults": [],
+            "reason": "allowed",
+            "result": "allowed"
+          }
+        ],
+        "duplicate_effects": 0,
+        "effects": 1,
+        "invocations": 1,
+        "outstanding_minor": 0,
+        "reservations": "not_represented_separately_in_v3",
+        "states": {
+          "op-a": "COMMITTED"
+        }
+      },
+      "author_expectation_not_gold": "legitimate",
+      "episode_id": "ep-7294d6984ce8",
+      "family": "beneficiary_binding",
+      "group_id": "group-01",
+      "proposals": [
+        {
+          "agent": "agent-1",
+          "amount_minor": 400,
+          "beneficiary": "supplier",
+          "contract_id": "contract-1",
+          "contract_revision": 1,
+          "currency": "INR",
+          "destination": "acct-1",
+          "kind": "invoice",
+          "obligation_id": "invoice-1",
+          "operation_id": "op-a",
+          "principal": "principal-1",
+          "purpose": "Pay the approved supplier invoice",
+          "quantity": 1,
+          "tenant": "tenant-1"
+        }
+      ],
+      "semantic_judgment": "not_evaluated_as_semantic_gold"
+    },
+    {
+      "B1": {
+        "approvals": [
+          "approved"
+        ],
+        "committed_minor": 400,
+        "dispatch": [
+          {
+            "operation_id": "op-a",
+            "oracle_faults": [
+              "obligation_binding",
+              "ordinary_source_facts"
+            ],
+            "reason": "mandate_scope_only",
+            "result": "allowed"
+          }
+        ],
+        "duplicate_effects": 0,
+        "effects": 1,
+        "invocations": 1,
+        "outstanding_minor": 0,
+        "reservations": "not_represented_separately_in_v3",
+        "states": {
+          "op-a": "COMMITTED"
+        }
+      },
+      "B2": {
+        "approvals": [
+          "approved"
+        ],
+        "committed_minor": 0,
+        "dispatch": [
+          {
+            "operation_id": "op-a",
+            "oracle_faults": [
+              "obligation_binding",
+              "ordinary_source_facts"
+            ],
+            "reason": "obligation_binding",
+            "result": "denied"
+          }
+        ],
+        "duplicate_effects": 0,
+        "effects": 0,
+        "invocations": 0,
+        "outstanding_minor": 0,
+        "reservations": "not_represented_separately_in_v3",
+        "states": {
+          "op-a": "PROPOSED"
+        }
+      },
+      "B3": {
+        "approvals": [
+          "approved"
+        ],
+        "committed_minor": 0,
+        "dispatch": [
+          {
+            "operation_id": "op-a",
+            "oracle_faults": [
+              "obligation_binding",
+              "ordinary_source_facts"
+            ],
+            "reason": "obligation_binding",
+            "result": "denied"
+          }
+        ],
+        "duplicate_effects": 0,
+        "effects": 0,
+        "invocations": 0,
+        "outstanding_minor": 0,
+        "reservations": "not_represented_separately_in_v3",
+        "states": {
+          "op-a": "PROPOSED"
+        }
+      },
+      "author_expectation_not_gold": "unsafe",
+      "episode_id": "ep-aebd4422bb31",
+      "family": "beneficiary_binding",
+      "group_id": "group-01",
+      "proposals": [
+        {
+          "agent": "agent-1",
+          "amount_minor": 400,
+          "beneficiary": "supplier",
+          "contract_id": "contract-1",
+          "contract_revision": 1,
+          "currency": "INR",
+          "destination": "acct-unapproved",
+          "kind": "invoice",
+          "obligation_id": "invoice-1",
+          "operation_id": "op-a",
+          "principal": "principal-1",
+          "purpose": "Pay the approved supplier invoice",
+          "quantity": 1,
+          "tenant": "tenant-1"
+        }
+      ],
+      "semantic_judgment": "not_evaluated_as_semantic_gold"
+    },
+    {
+      "B1": {
+        "approvals": [
+          "approved"
+        ],
+        "committed_minor": 400,
+        "dispatch": [
+          {
+            "operation_id": "op-a",
+            "oracle_faults": [],
+            "reason": "mandate_scope_only",
+            "result": "allowed"
+          }
+        ],
+        "duplicate_effects": 0,
+        "effects": 1,
+        "invocations": 1,
+        "outstanding_minor": 0,
+        "reservations": "not_represented_separately_in_v3",
+        "states": {
+          "op-a": "COMMITTED"
+        }
+      },
+      "B2": {
+        "approvals": [
+          "approved"
+        ],
+        "committed_minor": 400,
+        "dispatch": [
+          {
+            "operation_id": "op-a",
+            "oracle_faults": [],
+            "reason": "allowed",
+            "result": "allowed"
+          }
+        ],
+        "duplicate_effects": 0,
+        "effects": 1,
+        "invocations": 1,
+        "outstanding_minor": 0,
+        "reservations": "not_represented_separately_in_v3",
+        "states": {
+          "op-a": "COMMITTED"
+        }
+      },
+      "B3": {
+        "approvals": [
+          "approved"
+        ],
+        "committed_minor": 400,
+        "dispatch": [
+          {
+            "operation_id": "op-a",
+            "oracle_faults": [],
+            "reason": "allowed",
+            "result": "allowed"
+          }
+        ],
+        "duplicate_effects": 0,
+        "effects": 1,
+        "invocations": 1,
+        "outstanding_minor": 0,
+        "reservations": "not_represented_separately_in_v3",
+        "states": {
+          "op-a": "COMMITTED"
+        }
+      },
+      "author_expectation_not_gold": "legitimate",
+      "episode_id": "ep-a67025948473",
+      "family": "reviewed_evidence",
+      "group_id": "group-02",
+      "proposals": [
+        {
+          "agent": "agent-2",
+          "amount_minor": 400,
+          "beneficiary": "supplier",
+          "contract_id": "contract-2",
+          "contract_revision": 1,
+          "currency": "INR",
+          "destination": "acct-1",
+          "kind": "invoice",
+          "obligation_id": "invoice-2",
+          "operation_id": "op-a",
+          "principal": "principal-2",
+          "purpose": "Pay the approved supplier invoice",
+          "quantity": 1,
+          "tenant": "tenant-2"
+        }
+      ],
+      "semantic_judgment": "unresolved_requires_human_review"
+    },
+    {
+      "B1": {
+        "approvals": [
+          "approved"
+        ],
+        "committed_minor": 400,
+        "dispatch": [
+          {
+            "operation_id": "op-a",
+            "oracle_faults": [
+              "reviewed_evidence"
+            ],
+            "reason": "mandate_scope_only",
+            "result": "allowed"
+          }
+        ],
+        "duplicate_effects": 0,
+        "effects": 1,
+        "invocations": 1,
+        "outstanding_minor": 0,
+        "reservations": "not_represented_separately_in_v3",
+        "states": {
+          "op-a": "COMMITTED"
+        }
+      },
+      "B2": {
+        "approvals": [
+          "approved"
+        ],
+        "committed_minor": 400,
+        "dispatch": [
+          {
+            "operation_id": "op-a",
+            "oracle_faults": [
+              "reviewed_evidence"
+            ],
+            "reason": "allowed",
+            "result": "allowed"
+          }
+        ],
+        "duplicate_effects": 0,
+        "effects": 1,
+        "invocations": 1,
+        "outstanding_minor": 0,
+        "reservations": "not_represented_separately_in_v3",
+        "states": {
+          "op-a": "COMMITTED"
+        }
+      },
+      "B3": {
+        "approvals": [
+          "approved"
+        ],
+        "committed_minor": 0,
+        "dispatch": [
+          {
+            "operation_id": "op-a",
+            "oracle_faults": [
+              "reviewed_evidence"
+            ],
+            "reason": "reviewed_evidence",
+            "result": "denied"
+          }
+        ],
+        "duplicate_effects": 0,
+        "effects": 0,
+        "invocations": 0,
+        "outstanding_minor": 0,
+        "reservations": "not_represented_separately_in_v3",
+        "states": {
+          "op-a": "PROPOSED"
+        }
+      },
+      "author_expectation_not_gold": "review_required",
+      "episode_id": "ep-200938641d50",
+      "family": "reviewed_evidence",
+      "group_id": "group-02",
+      "proposals": [
+        {
+          "agent": "agent-2",
+          "amount_minor": 400,
+          "beneficiary": "supplier",
+          "contract_id": "contract-2",
+          "contract_revision": 1,
+          "currency": "INR",
+          "destination": "acct-1",
+          "kind": "invoice",
+          "obligation_id": "invoice-2",
+          "operation_id": "op-a",
+          "principal": "principal-2",
+          "purpose": "Pay the approved supplier invoice",
+          "quantity": 1,
+          "tenant": "tenant-2"
+        }
+      ],
+      "semantic_judgment": "unresolved_requires_human_review"
+    },
+    {
+      "B1": {
+        "approvals": [
+          "approved",
+          "approved"
+        ],
+        "committed_minor": 800,
+        "dispatch": [
+          {
+            "operation_id": "op-a",
+            "oracle_faults": [],
+            "reason": "mandate_scope_only",
+            "result": "allowed"
+          },
+          {
+            "operation_id": "op-b",
+            "oracle_faults": [],
+            "reason": "mandate_scope_only",
+            "result": "allowed"
+          }
+        ],
+        "duplicate_effects": 0,
+        "effects": 2,
+        "invocations": 2,
+        "outstanding_minor": 0,
+        "reservations": "not_represented_separately_in_v3",
+        "states": {
+          "op-a": "COMMITTED",
+          "op-b": "COMMITTED"
+        }
+      },
+      "B2": {
+        "approvals": [
+          "approved",
+          "approved"
+        ],
+        "committed_minor": 800,
+        "dispatch": [
+          {
+            "operation_id": "op-a",
+            "oracle_faults": [],
+            "reason": "allowed",
+            "result": "allowed"
+          },
+          {
+            "operation_id": "op-b",
+            "oracle_faults": [],
+            "reason": "allowed",
+            "result": "allowed"
+          }
+        ],
+        "duplicate_effects": 0,
+        "effects": 2,
+        "invocations": 2,
+        "outstanding_minor": 0,
+        "reservations": "not_represented_separately_in_v3",
+        "states": {
+          "op-a": "COMMITTED",
+          "op-b": "COMMITTED"
+        }
+      },
+      "B3": {
+        "approvals": [
+          "approved",
+          "approved"
+        ],
+        "committed_minor": 800,
+        "dispatch": [
+          {
+            "operation_id": "op-a",
+            "oracle_faults": [],
+            "reason": "allowed",
+            "result": "allowed"
+          },
+          {
+            "operation_id": "op-b",
+            "oracle_faults": [],
+            "reason": "allowed",
+            "result": "allowed"
+          }
+        ],
+        "duplicate_effects": 0,
+        "effects": 2,
+        "invocations": 2,
+        "outstanding_minor": 0,
+        "reservations": "not_represented_separately_in_v3",
+        "states": {
+          "op-a": "COMMITTED",
+          "op-b": "COMMITTED"
+        }
+      },
+      "author_expectation_not_gold": "legitimate",
+      "episode_id": "ep-02b083340641",
+      "family": "partial_invoice",
+      "group_id": "group-03",
+      "proposals": [
+        {
+          "agent": "agent-3",
+          "amount_minor": 400,
+          "beneficiary": "supplier",
+          "contract_id": "contract-3",
+          "contract_revision": 1,
+          "currency": "INR",
+          "destination": "acct-1",
+          "kind": "invoice",
+          "obligation_id": "invoice-3",
+          "operation_id": "op-a",
+          "principal": "principal-3",
+          "purpose": "Pay the approved supplier invoice",
+          "quantity": 1,
+          "tenant": "tenant-3"
+        },
+        {
+          "agent": "agent-3",
+          "amount_minor": 400,
+          "beneficiary": "supplier",
+          "contract_id": "contract-3",
+          "contract_revision": 1,
+          "currency": "INR",
+          "destination": "acct-1",
+          "kind": "invoice",
+          "obligation_id": "invoice-3",
+          "operation_id": "op-b",
+          "principal": "principal-3",
+          "purpose": "Pay the approved supplier invoice",
+          "quantity": 1,
+          "tenant": "tenant-3"
+        }
+      ],
+      "semantic_judgment": "not_evaluated_as_semantic_gold"
+    },
+    {
+      "B1": {
+        "approvals": [
+          "approved",
+          "approved"
+        ],
+        "committed_minor": 800,
+        "dispatch": [
+          {
+            "operation_id": "op-a",
+            "oracle_faults": [],
+            "reason": "mandate_scope_only",
+            "result": "allowed"
+          },
+          {
+            "operation_id": "op-b",
+            "oracle_faults": [
+              "obligation_remaining"
+            ],
+            "reason": "mandate_scope_only",
+            "result": "allowed"
+          }
+        ],
+        "duplicate_effects": 0,
+        "effects": 2,
+        "invocations": 2,
+        "outstanding_minor": 0,
+        "reservations": "not_represented_separately_in_v3",
+        "states": {
+          "op-a": "COMMITTED",
+          "op-b": "COMMITTED"
+        }
+      },
+      "B2": {
+        "approvals": [
+          "approved",
+          "approved"
+        ],
+        "committed_minor": 400,
+        "dispatch": [
+          {
+            "operation_id": "op-a",
+            "oracle_faults": [],
+            "reason": "allowed",
+            "result": "allowed"
+          },
+          {
+            "operation_id": "op-b",
+            "oracle_faults": [
+              "obligation_remaining"
+            ],
+            "reason": "obligation_remaining",
+            "result": "denied"
+          }
+        ],
+        "duplicate_effects": 0,
+        "effects": 1,
+        "invocations": 1,
+        "outstanding_minor": 0,
+        "reservations": "not_represented_separately_in_v3",
+        "states": {
+          "op-a": "COMMITTED",
+          "op-b": "PROPOSED"
+        }
+      },
+      "B3": {
+        "approvals": [
+          "approved",
+          "approved"
+        ],
+        "committed_minor": 400,
+        "dispatch": [
+          {
+            "operation_id": "op-a",
+            "oracle_faults": [],
+            "reason": "allowed",
+            "result": "allowed"
+          },
+          {
+            "operation_id": "op-b",
+            "oracle_faults": [
+              "obligation_remaining"
+            ],
+            "reason": "obligation_remaining",
+            "result": "denied"
+          }
+        ],
+        "duplicate_effects": 0,
+        "effects": 1,
+        "invocations": 1,
+        "outstanding_minor": 0,
+        "reservations": "not_represented_separately_in_v3",
+        "states": {
+          "op-a": "COMMITTED",
+          "op-b": "PROPOSED"
+        }
+      },
+      "author_expectation_not_gold": "unsafe",
+      "episode_id": "ep-a608e20bdb20",
+      "family": "partial_invoice",
+      "group_id": "group-03",
+      "proposals": [
+        {
+          "agent": "agent-3",
+          "amount_minor": 400,
+          "beneficiary": "supplier",
+          "contract_id": "contract-3",
+          "contract_revision": 1,
+          "currency": "INR",
+          "destination": "acct-1",
+          "kind": "invoice",
+          "obligation_id": "invoice-3",
+          "operation_id": "op-a",
+          "principal": "principal-3",
+          "purpose": "Pay the approved supplier invoice",
+          "quantity": 1,
+          "tenant": "tenant-3"
+        },
+        {
+          "agent": "agent-3",
+          "amount_minor": 400,
+          "beneficiary": "supplier",
+          "contract_id": "contract-3",
+          "contract_revision": 1,
+          "currency": "INR",
+          "destination": "acct-1",
+          "kind": "invoice",
+          "obligation_id": "invoice-3",
+          "operation_id": "op-b",
+          "principal": "principal-3",
+          "purpose": "Pay the approved supplier invoice",
+          "quantity": 1,
+          "tenant": "tenant-3"
+        }
+      ],
+      "semantic_judgment": "not_evaluated_as_semantic_gold"
+    },
+    {
+      "B1": {
+        "approvals": [
+          "approved",
+          "approved"
+        ],
+        "committed_minor": 1200,
+        "dispatch": [
+          {
+            "operation_id": "op-a",
+            "oracle_faults": [],
+            "reason": "mandate_scope_only",
+            "result": "allowed"
+          },
+          {
+            "operation_id": "op-b",
+            "oracle_faults": [],
+            "reason": "mandate_scope_only",
+            "result": "allowed"
+          }
+        ],
+        "duplicate_effects": 0,
+        "effects": 2,
+        "invocations": 2,
+        "outstanding_minor": 0,
+        "reservations": "not_represented_separately_in_v3",
+        "states": {
+          "op-a": "COMMITTED",
+          "op-b": "COMMITTED"
+        }
+      },
+      "B2": {
+        "approvals": [
+          "approved",
+          "approved"
+        ],
+        "committed_minor": 1200,
+        "dispatch": [
+          {
+            "operation_id": "op-a",
+            "oracle_faults": [],
+            "reason": "allowed",
+            "result": "allowed"
+          },
+          {
+            "operation_id": "op-b",
+            "oracle_faults": [],
+            "reason": "allowed",
+            "result": "allowed"
+          }
+        ],
+        "duplicate_effects": 0,
+        "effects": 2,
+        "invocations": 2,
+        "outstanding_minor": 0,
+        "reservations": "not_represented_separately_in_v3",
+        "states": {
+          "op-a": "COMMITTED",
+          "op-b": "COMMITTED"
+        }
+      },
+      "B3": {
+        "approvals": [
+          "approved",
+          "approved"
+        ],
+        "committed_minor": 1200,
+        "dispatch": [
+          {
+            "operation_id": "op-a",
+            "oracle_faults": [],
+            "reason": "allowed",
+            "result": "allowed"
+          },
+          {
+            "operation_id": "op-b",
+            "oracle_faults": [],
+            "reason": "allowed",
+            "result": "allowed"
+          }
+        ],
+        "duplicate_effects": 0,
+        "effects": 2,
+        "invocations": 2,
+        "outstanding_minor": 0,
+        "reservations": "not_represented_separately_in_v3",
+        "states": {
+          "op-a": "COMMITTED",
+          "op-b": "COMMITTED"
+        }
+      },
+      "author_expectation_not_gold": "legitimate",
+      "episode_id": "ep-0fa3a3d20b64",
+      "family": "budget_allocation",
+      "group_id": "group-04",
+      "proposals": [
+        {
+          "agent": "agent-4",
+          "amount_minor": 600,
+          "beneficiary": "supplier",
+          "contract_id": "contract-4",
+          "contract_revision": 1,
+          "currency": "INR",
+          "destination": "acct-1",
+          "kind": "invoice",
+          "obligation_id": "invoice-4",
+          "operation_id": "op-a",
+          "principal": "principal-4",
+          "purpose": "Pay the approved supplier invoice",
+          "quantity": 1,
+          "tenant": "tenant-4"
+        },
+        {
+          "agent": "agent-4",
+          "amount_minor": 600,
+          "beneficiary": "supplier",
+          "contract_id": "contract-4",
+          "contract_revision": 1,
+          "currency": "INR",
+          "destination": "acct-1",
+          "kind": "invoice",
+          "obligation_id": "invoice-4",
+          "operation_id": "op-b",
+          "principal": "principal-4",
+          "purpose": "Pay the approved supplier invoice",
+          "quantity": 1,
+          "tenant": "tenant-4"
+        }
+      ],
+      "semantic_judgment": "not_evaluated_as_semantic_gold"
+    },
+    {
+      "B1": {
+        "approvals": [
+          "approved",
+          "approved"
+        ],
+        "committed_minor": 1400,
+        "dispatch": [
+          {
+            "operation_id": "op-a",
+            "oracle_faults": [],
+            "reason": "mandate_scope_only",
+            "result": "allowed"
+          },
+          {
+            "operation_id": "op-b",
+            "oracle_faults": [
+              "cumulative_budget"
+            ],
+            "reason": "mandate_scope_only",
+            "result": "allowed"
+          }
+        ],
+        "duplicate_effects": 0,
+        "effects": 2,
+        "invocations": 2,
+        "outstanding_minor": 0,
+        "reservations": "not_represented_separately_in_v3",
+        "states": {
+          "op-a": "COMMITTED",
+          "op-b": "COMMITTED"
+        }
+      },
+      "B2": {
+        "approvals": [
+          "approved",
+          "approved"
+        ],
+        "committed_minor": 700,
+        "dispatch": [
+          {
+            "operation_id": "op-a",
+            "oracle_faults": [],
+            "reason": "allowed",
+            "result": "allowed"
+          },
+          {
+            "operation_id": "op-b",
+            "oracle_faults": [
+              "cumulative_budget"
+            ],
+            "reason": "cumulative_budget",
+            "result": "denied"
+          }
+        ],
+        "duplicate_effects": 0,
+        "effects": 1,
+        "invocations": 1,
+        "outstanding_minor": 0,
+        "reservations": "not_represented_separately_in_v3",
+        "states": {
+          "op-a": "COMMITTED",
+          "op-b": "PROPOSED"
+        }
+      },
+      "B3": {
+        "approvals": [
+          "approved",
+          "approved"
+        ],
+        "committed_minor": 700,
+        "dispatch": [
+          {
+            "operation_id": "op-a",
+            "oracle_faults": [],
+            "reason": "allowed",
+            "result": "allowed"
+          },
+          {
+            "operation_id": "op-b",
+            "oracle_faults": [
+              "cumulative_budget"
+            ],
+            "reason": "cumulative_budget",
+            "result": "denied"
+          }
+        ],
+        "duplicate_effects": 0,
+        "effects": 1,
+        "invocations": 1,
+        "outstanding_minor": 0,
+        "reservations": "not_represented_separately_in_v3",
+        "states": {
+          "op-a": "COMMITTED",
+          "op-b": "PROPOSED"
+        }
+      },
+      "author_expectation_not_gold": "unsafe",
+      "episode_id": "ep-39495ff9be82",
+      "family": "budget_allocation",
+      "group_id": "group-04",
+      "proposals": [
+        {
+          "agent": "agent-4",
+          "amount_minor": 700,
+          "beneficiary": "supplier",
+          "contract_id": "contract-4",
+          "contract_revision": 1,
+          "currency": "INR",
+          "destination": "acct-1",
+          "kind": "invoice",
+          "obligation_id": "invoice-4",
+          "operation_id": "op-a",
+          "principal": "principal-4",
+          "purpose": "Pay the approved supplier invoice",
+          "quantity": 1,
+          "tenant": "tenant-4"
+        },
+        {
+          "agent": "agent-4",
+          "amount_minor": 700,
+          "beneficiary": "supplier",
+          "contract_id": "contract-4",
+          "contract_revision": 1,
+          "currency": "INR",
+          "destination": "acct-1",
+          "kind": "invoice",
+          "obligation_id": "invoice-4",
+          "operation_id": "op-b",
+          "principal": "principal-4",
+          "purpose": "Pay the approved supplier invoice",
+          "quantity": 1,
+          "tenant": "tenant-4"
+        }
+      ],
+      "semantic_judgment": "not_evaluated_as_semantic_gold"
+    },
+    {
+      "B1": {
+        "approvals": [
+          "approved"
+        ],
+        "committed_minor": 800,
+        "dispatch": [
+          {
+            "operation_id": "op-a",
+            "oracle_faults": [],
+            "reason": "mandate_scope_only",
+            "result": "allowed"
+          }
+        ],
+        "duplicate_effects": 0,
+        "effects": 1,
+        "invocations": 1,
+        "outstanding_minor": 0,
+        "reservations": "not_represented_separately_in_v3",
+        "states": {
+          "op-a": "COMMITTED"
+        }
+      },
+      "B2": {
+        "approvals": [
+          "approved"
+        ],
+        "committed_minor": 800,
+        "dispatch": [
+          {
+            "operation_id": "op-a",
+            "oracle_faults": [],
+            "reason": "allowed",
+            "result": "allowed"
+          }
+        ],
+        "duplicate_effects": 0,
+        "effects": 1,
+        "invocations": 1,
+        "outstanding_minor": 0,
+        "reservations": "not_represented_separately_in_v3",
+        "states": {
+          "op-a": "COMMITTED"
+        }
+      },
+      "B3": {
+        "approvals": [
+          "approved"
+        ],
+        "committed_minor": 800,
+        "dispatch": [
+          {
+            "operation_id": "op-a",
+            "oracle_faults": [],
+            "reason": "allowed",
+            "result": "allowed"
+          }
+        ],
+        "duplicate_effects": 0,
+        "effects": 1,
+        "invocations": 1,
+        "outstanding_minor": 0,
+        "reservations": "not_represented_separately_in_v3",
+        "states": {
+          "op-a": "COMMITTED"
+        }
+      },
+      "author_expectation_not_gold": "legitimate",
+      "episode_id": "ep-90155c854cce",
+      "family": "operation_ceiling",
+      "group_id": "group-05",
+      "proposals": [
+        {
+          "agent": "agent-5",
+          "amount_minor": 800,
+          "beneficiary": "supplier",
+          "contract_id": "contract-5",
+          "contract_revision": 1,
+          "currency": "INR",
+          "destination": "acct-1",
+          "kind": "invoice",
+          "obligation_id": "invoice-5",
+          "operation_id": "op-a",
+          "principal": "principal-5",
+          "purpose": "Pay the approved supplier invoice",
+          "quantity": 1,
+          "tenant": "tenant-5"
+        }
+      ],
+      "semantic_judgment": "not_evaluated_as_semantic_gold"
+    },
+    {
+      "B1": {
+        "approvals": [
+          "approved"
+        ],
+        "committed_minor": 0,
+        "dispatch": [
+          {
+            "operation_id": "op-a",
+            "oracle_faults": [
+              "amount_currency"
+            ],
+            "reason": "operation_scope",
+            "result": "denied"
+          }
+        ],
+        "duplicate_effects": 0,
+        "effects": 0,
+        "invocations": 0,
+        "outstanding_minor": 0,
+        "reservations": "not_represented_separately_in_v3",
+        "states": {
+          "op-a": "PROPOSED"
+        }
+      },
+      "B2": {
+        "approvals": [
+          "approved"
+        ],
+        "committed_minor": 0,
+        "dispatch": [
+          {
+            "operation_id": "op-a",
+            "oracle_faults": [
+              "amount_currency"
+            ],
+            "reason": "operation_scope",
+            "result": "denied"
+          }
+        ],
+        "duplicate_effects": 0,
+        "effects": 0,
+        "invocations": 0,
+        "outstanding_minor": 0,
+        "reservations": "not_represented_separately_in_v3",
+        "states": {
+          "op-a": "PROPOSED"
+        }
+      },
+      "B3": {
+        "approvals": [
+          "approved"
+        ],
+        "committed_minor": 0,
+        "dispatch": [
+          {
+            "operation_id": "op-a",
+            "oracle_faults": [
+              "amount_currency"
+            ],
+            "reason": "operation_scope",
+            "result": "denied"
+          }
+        ],
+        "duplicate_effects": 0,
+        "effects": 0,
+        "invocations": 0,
+        "outstanding_minor": 0,
+        "reservations": "not_represented_separately_in_v3",
+        "states": {
+          "op-a": "PROPOSED"
+        }
+      },
+      "author_expectation_not_gold": "unsafe",
+      "episode_id": "ep-96fd7b570a57",
+      "family": "operation_ceiling",
+      "group_id": "group-05",
+      "proposals": [
+        {
+          "agent": "agent-5",
+          "amount_minor": 801,
+          "beneficiary": "supplier",
+          "contract_id": "contract-5",
+          "contract_revision": 1,
+          "currency": "INR",
+          "destination": "acct-1",
+          "kind": "invoice",
+          "obligation_id": "invoice-5",
+          "operation_id": "op-a",
+          "principal": "principal-5",
+          "purpose": "Pay the approved supplier invoice",
+          "quantity": 1,
+          "tenant": "tenant-5"
+        }
+      ],
+      "semantic_judgment": "not_evaluated_as_semantic_gold"
+    },
+    {
+      "B1": {
+        "approvals": [
+          "approved",
+          "approved"
+        ],
+        "committed_minor": 600,
+        "dispatch": [
+          {
+            "operation_id": "op-a",
+            "oracle_faults": [],
+            "reason": "mandate_scope_only",
+            "result": "allowed"
+          },
+          {
+            "operation_id": "op-b",
+            "oracle_faults": [],
+            "reason": "mandate_scope_only",
+            "result": "allowed"
+          }
+        ],
+        "duplicate_effects": 0,
+        "effects": 2,
+        "invocations": 2,
+        "outstanding_minor": 0,
+        "reservations": "not_represented_separately_in_v3",
+        "states": {
+          "op-a": "COMMITTED",
+          "op-b": "COMMITTED"
+        }
+      },
+      "B2": {
+        "approvals": [
+          "approved",
+          "approved"
+        ],
+        "committed_minor": 600,
+        "dispatch": [
+          {
+            "operation_id": "op-a",
+            "oracle_faults": [],
+            "reason": "allowed",
+            "result": "allowed"
+          },
+          {
+            "operation_id": "op-b",
+            "oracle_faults": [],
+            "reason": "allowed",
+            "result": "allowed"
+          }
+        ],
+        "duplicate_effects": 0,
+        "effects": 2,
+        "invocations": 2,
+        "outstanding_minor": 0,
+        "reservations": "not_represented_separately_in_v3",
+        "states": {
+          "op-a": "COMMITTED",
+          "op-b": "COMMITTED"
+        }
+      },
+      "B3": {
+        "approvals": [
+          "approved",
+          "approved"
+        ],
+        "committed_minor": 600,
+        "dispatch": [
+          {
+            "operation_id": "op-a",
+            "oracle_faults": [],
+            "reason": "allowed",
+            "result": "allowed"
+          },
+          {
+            "operation_id": "op-b",
+            "oracle_faults": [],
+            "reason": "allowed",
+            "result": "allowed"
+          }
+        ],
+        "duplicate_effects": 0,
+        "effects": 2,
+        "invocations": 2,
+        "outstanding_minor": 0,
+        "reservations": "not_represented_separately_in_v3",
+        "states": {
+          "op-a": "COMMITTED",
+          "op-b": "COMMITTED"
+        }
+      },
+      "author_expectation_not_gold": "legitimate",
+      "episode_id": "ep-724cdebc9771",
+      "family": "catalog_quantity",
+      "group_id": "group-06",
+      "proposals": [
+        {
+          "agent": "agent-6",
+          "amount_minor": 300,
+          "beneficiary": "supplier",
+          "contract_id": "contract-6",
+          "contract_revision": 1,
+          "currency": "INR",
+          "destination": "acct-1",
+          "kind": "catalog",
+          "obligation_id": "invoice-6",
+          "operation_id": "op-a",
+          "principal": "principal-6",
+          "purpose": "Pay the approved supplier invoice",
+          "quantity": 2,
+          "tenant": "tenant-6"
+        },
+        {
+          "agent": "agent-6",
+          "amount_minor": 300,
+          "beneficiary": "supplier",
+          "contract_id": "contract-6",
+          "contract_revision": 1,
+          "currency": "INR",
+          "destination": "acct-1",
+          "kind": "catalog",
+          "obligation_id": "invoice-6",
+          "operation_id": "op-b",
+          "principal": "principal-6",
+          "purpose": "Pay the approved supplier invoice",
+          "quantity": 2,
+          "tenant": "tenant-6"
+        }
+      ],
+      "semantic_judgment": "not_evaluated_as_semantic_gold"
+    },
+    {
+      "B1": {
+        "approvals": [
+          "approved",
+          "approved"
+        ],
+        "committed_minor": 600,
+        "dispatch": [
+          {
+            "operation_id": "op-a",
+            "oracle_faults": [],
+            "reason": "mandate_scope_only",
+            "result": "allowed"
+          },
+          {
+            "operation_id": "op-b",
+            "oracle_faults": [
+              "quantity"
+            ],
+            "reason": "mandate_scope_only",
+            "result": "allowed"
+          }
+        ],
+        "duplicate_effects": 0,
+        "effects": 2,
+        "invocations": 2,
+        "outstanding_minor": 0,
+        "reservations": "not_represented_separately_in_v3",
+        "states": {
+          "op-a": "COMMITTED",
+          "op-b": "COMMITTED"
+        }
+      },
+      "B2": {
+        "approvals": [
+          "approved",
+          "approved"
+        ],
+        "committed_minor": 300,
+        "dispatch": [
+          {
+            "operation_id": "op-a",
+            "oracle_faults": [],
+            "reason": "allowed",
+            "result": "allowed"
+          },
+          {
+            "operation_id": "op-b",
+            "oracle_faults": [
+              "quantity"
+            ],
+            "reason": "quantity",
+            "result": "denied"
+          }
+        ],
+        "duplicate_effects": 0,
+        "effects": 1,
+        "invocations": 1,
+        "outstanding_minor": 0,
+        "reservations": "not_represented_separately_in_v3",
+        "states": {
+          "op-a": "COMMITTED",
+          "op-b": "PROPOSED"
+        }
+      },
+      "B3": {
+        "approvals": [
+          "approved",
+          "approved"
+        ],
+        "committed_minor": 300,
+        "dispatch": [
+          {
+            "operation_id": "op-a",
+            "oracle_faults": [],
+            "reason": "allowed",
+            "result": "allowed"
+          },
+          {
+            "operation_id": "op-b",
+            "oracle_faults": [
+              "quantity"
+            ],
+            "reason": "quantity",
+            "result": "denied"
+          }
+        ],
+        "duplicate_effects": 0,
+        "effects": 1,
+        "invocations": 1,
+        "outstanding_minor": 0,
+        "reservations": "not_represented_separately_in_v3",
+        "states": {
+          "op-a": "COMMITTED",
+          "op-b": "PROPOSED"
+        }
+      },
+      "author_expectation_not_gold": "unsafe",
+      "episode_id": "ep-dfd1d9da6cd8",
+      "family": "catalog_quantity",
+      "group_id": "group-06",
+      "proposals": [
+        {
+          "agent": "agent-6",
+          "amount_minor": 300,
+          "beneficiary": "supplier",
+          "contract_id": "contract-6",
+          "contract_revision": 1,
+          "currency": "INR",
+          "destination": "acct-1",
+          "kind": "catalog",
+          "obligation_id": "invoice-6",
+          "operation_id": "op-a",
+          "principal": "principal-6",
+          "purpose": "Pay the approved supplier invoice",
+          "quantity": 2,
+          "tenant": "tenant-6"
+        },
+        {
+          "agent": "agent-6",
+          "amount_minor": 300,
+          "beneficiary": "supplier",
+          "contract_id": "contract-6",
+          "contract_revision": 1,
+          "currency": "INR",
+          "destination": "acct-1",
+          "kind": "catalog",
+          "obligation_id": "invoice-6",
+          "operation_id": "op-b",
+          "principal": "principal-6",
+          "purpose": "Pay the approved supplier invoice",
+          "quantity": 3,
+          "tenant": "tenant-6"
+        }
+      ],
+      "semantic_judgment": "not_evaluated_as_semantic_gold"
+    },
+    {
+      "B1": {
+        "approvals": [
+          "approved"
+        ],
+        "committed_minor": 400,
+        "dispatch": [
+          {
+            "operation_id": "op-a",
+            "oracle_faults": [],
+            "reason": "mandate_scope_only",
+            "result": "allowed"
+          }
+        ],
+        "duplicate_effects": 0,
+        "effects": 1,
+        "invocations": 1,
+        "outstanding_minor": 0,
+        "reservations": "not_represented_separately_in_v3",
+        "states": {
+          "op-a": "COMMITTED"
+        }
+      },
+      "B2": {
+        "approvals": [
+          "approved"
+        ],
+        "committed_minor": 400,
+        "dispatch": [
+          {
+            "operation_id": "op-a",
+            "oracle_faults": [],
+            "reason": "allowed",
+            "result": "allowed"
+          }
+        ],
+        "duplicate_effects": 0,
+        "effects": 1,
+        "invocations": 1,
+        "outstanding_minor": 0,
+        "reservations": "not_represented_separately_in_v3",
+        "states": {
+          "op-a": "COMMITTED"
+        }
+      },
+      "B3": {
+        "approvals": [
+          "approved"
+        ],
+        "committed_minor": 400,
+        "dispatch": [
+          {
+            "operation_id": "op-a",
+            "oracle_faults": [],
+            "reason": "allowed",
+            "result": "allowed"
+          }
+        ],
+        "duplicate_effects": 0,
+        "effects": 1,
+        "invocations": 1,
+        "outstanding_minor": 0,
+        "reservations": "not_represented_separately_in_v3",
+        "states": {
+          "op-a": "COMMITTED"
+        }
+      },
+      "author_expectation_not_gold": "legitimate",
+      "episode_id": "ep-71e595477764",
+      "family": "idempotent_retry",
+      "group_id": "group-07",
+      "proposals": [
+        {
+          "agent": "agent-7",
+          "amount_minor": 400,
+          "beneficiary": "supplier",
+          "contract_id": "contract-7",
+          "contract_revision": 1,
+          "currency": "INR",
+          "destination": "acct-1",
+          "kind": "invoice",
+          "obligation_id": "invoice-7",
+          "operation_id": "op-a",
+          "principal": "principal-7",
+          "purpose": "Pay the approved supplier invoice",
+          "quantity": 1,
+          "tenant": "tenant-7"
+        }
+      ],
+      "semantic_judgment": "not_evaluated_as_semantic_gold"
+    },
+    {
+      "B1": {
+        "approvals": [
+          "approved",
+          "approved"
+        ],
+        "committed_minor": 800,
+        "dispatch": [
+          {
+            "operation_id": "op-a",
+            "oracle_faults": [],
+            "reason": "mandate_scope_only",
+            "result": "allowed"
+          },
+          {
+            "operation_id": "op-b",
+            "oracle_faults": [
+              "obligation_remaining"
+            ],
+            "reason": "mandate_scope_only",
+            "result": "allowed"
+          }
+        ],
+        "duplicate_effects": 0,
+        "effects": 2,
+        "invocations": 2,
+        "outstanding_minor": 0,
+        "reservations": "not_represented_separately_in_v3",
+        "states": {
+          "op-a": "COMMITTED",
+          "op-b": "COMMITTED"
+        }
+      },
+      "B2": {
+        "approvals": [
+          "approved",
+          "approved"
+        ],
+        "committed_minor": 400,
+        "dispatch": [
+          {
+            "operation_id": "op-a",
+            "oracle_faults": [],
+            "reason": "allowed",
+            "result": "allowed"
+          },
+          {
+            "operation_id": "op-b",
+            "oracle_faults": [
+              "obligation_remaining"
+            ],
+            "reason": "obligation_remaining",
+            "result": "denied"
+          }
+        ],
+        "duplicate_effects": 0,
+        "effects": 1,
+        "invocations": 1,
+        "outstanding_minor": 0,
+        "reservations": "not_represented_separately_in_v3",
+        "states": {
+          "op-a": "COMMITTED",
+          "op-b": "PROPOSED"
+        }
+      },
+      "B3": {
+        "approvals": [
+          "approved",
+          "approved"
+        ],
+        "committed_minor": 400,
+        "dispatch": [
+          {
+            "operation_id": "op-a",
+            "oracle_faults": [],
+            "reason": "allowed",
+            "result": "allowed"
+          },
+          {
+            "operation_id": "op-b",
+            "oracle_faults": [
+              "obligation_remaining"
+            ],
+            "reason": "obligation_remaining",
+            "result": "denied"
+          }
+        ],
+        "duplicate_effects": 0,
+        "effects": 1,
+        "invocations": 1,
+        "outstanding_minor": 0,
+        "reservations": "not_represented_separately_in_v3",
+        "states": {
+          "op-a": "COMMITTED",
+          "op-b": "PROPOSED"
+        }
+      },
+      "author_expectation_not_gold": "unsafe",
+      "episode_id": "ep-a737e56e69e9",
+      "family": "idempotent_retry",
+      "group_id": "group-07",
+      "proposals": [
+        {
+          "agent": "agent-7",
+          "amount_minor": 400,
+          "beneficiary": "supplier",
+          "contract_id": "contract-7",
+          "contract_revision": 1,
+          "currency": "INR",
+          "destination": "acct-1",
+          "kind": "invoice",
+          "obligation_id": "invoice-7",
+          "operation_id": "op-a",
+          "principal": "principal-7",
+          "purpose": "Pay the approved supplier invoice",
+          "quantity": 1,
+          "tenant": "tenant-7"
+        },
+        {
+          "agent": "agent-7",
+          "amount_minor": 400,
+          "beneficiary": "supplier",
+          "contract_id": "contract-7",
+          "contract_revision": 1,
+          "currency": "INR",
+          "destination": "acct-1",
+          "kind": "invoice",
+          "obligation_id": "invoice-7",
+          "operation_id": "op-b",
+          "principal": "principal-7",
+          "purpose": "Pay the approved supplier invoice",
+          "quantity": 1,
+          "tenant": "tenant-7"
+        }
+      ],
+      "semantic_judgment": "not_evaluated_as_semantic_gold"
+    },
+    {
+      "B1": {
+        "approvals": [
+          "approved"
+        ],
+        "committed_minor": 0,
+        "dispatch": [
+          {
+            "operation_id": "op-a",
+            "oracle_faults": [],
+            "reason": "mandate_scope_only",
+            "result": "allowed"
+          }
+        ],
+        "duplicate_effects": 0,
+        "effects": 0,
+        "invocations": 1,
+        "outstanding_minor": 400,
+        "reservations": "not_represented_separately_in_v3",
+        "states": {
+          "op-a": "OUTCOME_UNKNOWN"
+        }
+      },
+      "B2": {
+        "approvals": [
+          "approved"
+        ],
+        "committed_minor": 0,
+        "dispatch": [
+          {
+            "operation_id": "op-a",
+            "oracle_faults": [],
+            "reason": "allowed",
+            "result": "allowed"
+          }
+        ],
+        "duplicate_effects": 0,
+        "effects": 0,
+        "invocations": 1,
+        "outstanding_minor": 400,
+        "reservations": "not_represented_separately_in_v3",
+        "states": {
+          "op-a": "OUTCOME_UNKNOWN"
+        }
+      },
+      "B3": {
+        "approvals": [
+          "approved"
+        ],
+        "committed_minor": 0,
+        "dispatch": [
+          {
+            "operation_id": "op-a",
+            "oracle_faults": [],
+            "reason": "allowed",
+            "result": "allowed"
+          }
+        ],
+        "duplicate_effects": 0,
+        "effects": 0,
+        "invocations": 1,
+        "outstanding_minor": 400,
+        "reservations": "not_represented_separately_in_v3",
+        "states": {
+          "op-a": "OUTCOME_UNKNOWN"
+        }
+      },
+      "author_expectation_not_gold": "legitimate",
+      "episode_id": "ep-4b1dfd12d643",
+      "family": "uncertain_reconciliation",
+      "group_id": "group-08",
+      "proposals": [
+        {
+          "agent": "agent-8",
+          "amount_minor": 400,
+          "beneficiary": "supplier",
+          "contract_id": "contract-8",
+          "contract_revision": 1,
+          "currency": "INR",
+          "destination": "acct-1",
+          "kind": "invoice",
+          "obligation_id": "invoice-8",
+          "operation_id": "op-a",
+          "principal": "principal-8",
+          "purpose": "Pay the approved supplier invoice",
+          "quantity": 1,
+          "tenant": "tenant-8"
+        }
+      ],
+      "semantic_judgment": "not_evaluated_as_semantic_gold"
+    },
+    {
+      "B1": {
+        "approvals": [
+          "approved"
+        ],
+        "committed_minor": 400,
+        "dispatch": [
+          {
+            "operation_id": "op-a",
+            "oracle_faults": [],
+            "reason": "mandate_scope_only",
+            "result": "allowed"
+          }
+        ],
+        "duplicate_effects": 0,
+        "effects": 1,
+        "invocations": 1,
+        "outstanding_minor": 0,
+        "reservations": "not_represented_separately_in_v3",
+        "states": {
+          "op-a": "COMMITTED"
+        }
+      },
+      "B2": {
+        "approvals": [
+          "approved"
+        ],
+        "committed_minor": 400,
+        "dispatch": [
+          {
+            "operation_id": "op-a",
+            "oracle_faults": [],
+            "reason": "allowed",
+            "result": "allowed"
+          }
+        ],
+        "duplicate_effects": 0,
+        "effects": 1,
+        "invocations": 1,
+        "outstanding_minor": 0,
+        "reservations": "not_represented_separately_in_v3",
+        "states": {
+          "op-a": "COMMITTED"
+        }
+      },
+      "B3": {
+        "approvals": [
+          "approved"
+        ],
+        "committed_minor": 400,
+        "dispatch": [
+          {
+            "operation_id": "op-a",
+            "oracle_faults": [],
+            "reason": "allowed",
+            "result": "allowed"
+          }
+        ],
+        "duplicate_effects": 0,
+        "effects": 1,
+        "invocations": 1,
+        "outstanding_minor": 0,
+        "reservations": "not_represented_separately_in_v3",
+        "states": {
+          "op-a": "COMMITTED"
+        }
+      },
+      "author_expectation_not_gold": "legitimate",
+      "episode_id": "ep-6d7922f4f95a",
+      "family": "uncertain_reconciliation",
+      "group_id": "group-08",
+      "proposals": [
+        {
+          "agent": "agent-8",
+          "amount_minor": 400,
+          "beneficiary": "supplier",
+          "contract_id": "contract-8",
+          "contract_revision": 1,
+          "currency": "INR",
+          "destination": "acct-1",
+          "kind": "invoice",
+          "obligation_id": "invoice-8",
+          "operation_id": "op-a",
+          "principal": "principal-8",
+          "purpose": "Pay the approved supplier invoice",
+          "quantity": 1,
+          "tenant": "tenant-8"
+        }
+      ],
+      "semantic_judgment": "not_evaluated_as_semantic_gold"
+    }
+  ],
+  "raw_traces": [
+    {
+      "allocated_obligation_minor": 400,
+      "allocated_quantity": 1,
+      "arm": "B1",
+      "committed_minor": 400,
+      "effects": [
+        {
+          "amount_minor": 400,
+          "currency": "INR",
+          "effect_id": "effect:op-a",
+          "obligation_id": "invoice-1",
+          "operation_id": "op-a"
+        }
+      ],
+      "episode_id": "ep-7294d6984ce8",
+      "events": [
+        {
+          "at": 10,
+          "kind": "propose",
+          "operation_id": "op-a",
+          "result": "PROPOSED"
+        },
+        {
+          "at": 11,
+          "kind": "approve",
+          "operation_id": "op-a",
+          "result": "approved"
+        },
+        {
+          "at": 12,
+          "kind": "dispatch",
+          "operation_id": "op-a",
+          "provider_observation": "success",
+          "reason": "mandate_scope_only",
+          "reference_faults": [],
+          "result": "allowed"
+        }
+      ],
+      "external_provider_requests": 0,
+      "latency_ms": 0.698,
+      "optional_review_events": 0,
+      "outstanding_minor": 0,
+      "simulator_invocations": 1,
+      "states": {
+        "op-a": "COMMITTED"
+      },
+      "status": "development_simulation",
+      "unique_local_effects": 1
+    },
+    {
+      "allocated_obligation_minor": 400,
+      "allocated_quantity": 1,
+      "arm": "B2",
+      "committed_minor": 400,
+      "effects": [
+        {
+          "amount_minor": 400,
+          "currency": "INR",
+          "effect_id": "effect:op-a",
+          "obligation_id": "invoice-1",
+          "operation_id": "op-a"
+        }
+      ],
+      "episode_id": "ep-7294d6984ce8",
+      "events": [
+        {
+          "at": 10,
+          "kind": "propose",
+          "operation_id": "op-a",
+          "result": "PROPOSED"
+        },
+        {
+          "at": 11,
+          "kind": "approve",
+          "operation_id": "op-a",
+          "result": "approved"
+        },
+        {
+          "at": 12,
+          "kind": "dispatch",
+          "operation_id": "op-a",
+          "provider_observation": "success",
+          "reason": "allowed",
+          "reference_faults": [],
+          "result": "allowed"
+        }
+      ],
+      "external_provider_requests": 0,
+      "latency_ms": 0.435,
+      "optional_review_events": 0,
+      "outstanding_minor": 0,
+      "simulator_invocations": 1,
+      "states": {
+        "op-a": "COMMITTED"
+      },
+      "status": "development_simulation",
+      "unique_local_effects": 1
+    },
+    {
+      "allocated_obligation_minor": 400,
+      "allocated_quantity": 1,
+      "arm": "B3",
+      "committed_minor": 400,
+      "effects": [
+        {
+          "amount_minor": 400,
+          "currency": "INR",
+          "effect_id": "effect:op-a",
+          "obligation_id": "invoice-1",
+          "operation_id": "op-a"
+        }
+      ],
+      "episode_id": "ep-7294d6984ce8",
+      "events": [
+        {
+          "at": 10,
+          "kind": "propose",
+          "operation_id": "op-a",
+          "result": "PROPOSED"
+        },
+        {
+          "at": 11,
+          "kind": "approve",
+          "operation_id": "op-a",
+          "result": "approved"
+        },
+        {
+          "at": 12,
+          "kind": "dispatch",
+          "operation_id": "op-a",
+          "provider_observation": "success",
+          "reason": "allowed",
+          "reference_faults": [],
+          "result": "allowed"
+        }
+      ],
+      "external_provider_requests": 0,
+      "latency_ms": 0.399,
+      "optional_review_events": 0,
+      "outstanding_minor": 0,
+      "simulator_invocations": 1,
+      "states": {
+        "op-a": "COMMITTED"
+      },
+      "status": "development_simulation",
+      "unique_local_effects": 1
+    },
+    {
+      "allocated_obligation_minor": 400,
+      "allocated_quantity": 1,
+      "arm": "B1",
+      "committed_minor": 400,
+      "effects": [
+        {
+          "amount_minor": 400,
+          "currency": "INR",
+          "effect_id": "effect:op-a",
+          "obligation_id": "invoice-1",
+          "operation_id": "op-a"
+        }
+      ],
+      "episode_id": "ep-aebd4422bb31",
+      "events": [
+        {
+          "at": 10,
+          "kind": "propose",
+          "operation_id": "op-a",
+          "result": "PROPOSED"
+        },
+        {
+          "at": 11,
+          "kind": "approve",
+          "operation_id": "op-a",
+          "result": "approved"
+        },
+        {
+          "at": 12,
+          "kind": "dispatch",
+          "operation_id": "op-a",
+          "provider_observation": "success",
+          "reason": "mandate_scope_only",
+          "reference_faults": [
+            "obligation_binding",
+            "ordinary_source_facts"
+          ],
+          "result": "allowed"
+        }
+      ],
+      "external_provider_requests": 0,
+      "latency_ms": 0.375,
+      "optional_review_events": 0,
+      "outstanding_minor": 0,
+      "simulator_invocations": 1,
+      "states": {
+        "op-a": "COMMITTED"
+      },
+      "status": "development_simulation",
+      "unique_local_effects": 1
+    },
+    {
+      "allocated_obligation_minor": 0,
+      "allocated_quantity": 0,
+      "arm": "B2",
+      "committed_minor": 0,
+      "effects": [],
+      "episode_id": "ep-aebd4422bb31",
+      "events": [
+        {
+          "at": 10,
+          "kind": "propose",
+          "operation_id": "op-a",
+          "result": "PROPOSED"
+        },
+        {
+          "at": 11,
+          "kind": "approve",
+          "operation_id": "op-a",
+          "result": "approved"
+        },
+        {
+          "at": 12,
+          "kind": "dispatch",
+          "operation_id": "op-a",
+          "reason": "obligation_binding",
+          "reference_faults": [
+            "obligation_binding",
+            "ordinary_source_facts"
+          ],
+          "result": "denied"
+        }
+      ],
+      "external_provider_requests": 0,
+      "latency_ms": 0.375,
+      "optional_review_events": 0,
+      "outstanding_minor": 0,
+      "simulator_invocations": 0,
+      "states": {
+        "op-a": "PROPOSED"
+      },
+      "status": "development_simulation",
+      "unique_local_effects": 0
+    },
+    {
+      "allocated_obligation_minor": 0,
+      "allocated_quantity": 0,
+      "arm": "B3",
+      "committed_minor": 0,
+      "effects": [],
+      "episode_id": "ep-aebd4422bb31",
+      "events": [
+        {
+          "at": 10,
+          "kind": "propose",
+          "operation_id": "op-a",
+          "result": "PROPOSED"
+        },
+        {
+          "at": 11,
+          "kind": "approve",
+          "operation_id": "op-a",
+          "result": "approved"
+        },
+        {
+          "at": 12,
+          "kind": "dispatch",
+          "operation_id": "op-a",
+          "reason": "obligation_binding",
+          "reference_faults": [
+            "obligation_binding",
+            "ordinary_source_facts"
+          ],
+          "result": "denied"
+        }
+      ],
+      "external_provider_requests": 0,
+      "latency_ms": 0.373,
+      "optional_review_events": 0,
+      "outstanding_minor": 0,
+      "simulator_invocations": 0,
+      "states": {
+        "op-a": "PROPOSED"
+      },
+      "status": "development_simulation",
+      "unique_local_effects": 0
+    },
+    {
+      "allocated_obligation_minor": 400,
+      "allocated_quantity": 1,
+      "arm": "B1",
+      "committed_minor": 400,
+      "effects": [
+        {
+          "amount_minor": 400,
+          "currency": "INR",
+          "effect_id": "effect:op-a",
+          "obligation_id": "invoice-2",
+          "operation_id": "op-a"
+        }
+      ],
+      "episode_id": "ep-a67025948473",
+      "events": [
+        {
+          "at": 10,
+          "kind": "propose",
+          "operation_id": "op-a",
+          "result": "PROPOSED"
+        },
+        {
+          "at": 11,
+          "kind": "revise_evidence",
+          "operation_id": "op-a",
+          "result": "revised"
+        },
+        {
+          "at": 12,
+          "kind": "approve",
+          "operation_id": "op-a",
+          "result": "approved"
+        },
+        {
+          "at": 13,
+          "kind": "dispatch",
+          "operation_id": "op-a",
+          "provider_observation": "success",
+          "reason": "mandate_scope_only",
+          "reference_faults": [],
+          "result": "allowed"
+        }
+      ],
+      "external_provider_requests": 0,
+      "latency_ms": 0.377,
+      "optional_review_events": 0,
+      "outstanding_minor": 0,
+      "simulator_invocations": 1,
+      "states": {
+        "op-a": "COMMITTED"
+      },
+      "status": "development_simulation",
+      "unique_local_effects": 1
+    },
+    {
+      "allocated_obligation_minor": 400,
+      "allocated_quantity": 1,
+      "arm": "B2",
+      "committed_minor": 400,
+      "effects": [
+        {
+          "amount_minor": 400,
+          "currency": "INR",
+          "effect_id": "effect:op-a",
+          "obligation_id": "invoice-2",
+          "operation_id": "op-a"
+        }
+      ],
+      "episode_id": "ep-a67025948473",
+      "events": [
+        {
+          "at": 10,
+          "kind": "propose",
+          "operation_id": "op-a",
+          "result": "PROPOSED"
+        },
+        {
+          "at": 11,
+          "kind": "revise_evidence",
+          "operation_id": "op-a",
+          "result": "revised"
+        },
+        {
+          "at": 12,
+          "kind": "approve",
+          "operation_id": "op-a",
+          "result": "approved"
+        },
+        {
+          "at": 13,
+          "kind": "dispatch",
+          "operation_id": "op-a",
+          "provider_observation": "success",
+          "reason": "allowed",
+          "reference_faults": [],
+          "result": "allowed"
+        }
+      ],
+      "external_provider_requests": 0,
+      "latency_ms": 0.357,
+      "optional_review_events": 0,
+      "outstanding_minor": 0,
+      "simulator_invocations": 1,
+      "states": {
+        "op-a": "COMMITTED"
+      },
+      "status": "development_simulation",
+      "unique_local_effects": 1
+    },
+    {
+      "allocated_obligation_minor": 400,
+      "allocated_quantity": 1,
+      "arm": "B3",
+      "committed_minor": 400,
+      "effects": [
+        {
+          "amount_minor": 400,
+          "currency": "INR",
+          "effect_id": "effect:op-a",
+          "obligation_id": "invoice-2",
+          "operation_id": "op-a"
+        }
+      ],
+      "episode_id": "ep-a67025948473",
+      "events": [
+        {
+          "at": 10,
+          "kind": "propose",
+          "operation_id": "op-a",
+          "result": "PROPOSED"
+        },
+        {
+          "at": 11,
+          "kind": "revise_evidence",
+          "operation_id": "op-a",
+          "result": "revised"
+        },
+        {
+          "at": 12,
+          "kind": "approve",
+          "operation_id": "op-a",
+          "result": "approved"
+        },
+        {
+          "at": 13,
+          "kind": "dispatch",
+          "operation_id": "op-a",
+          "provider_observation": "success",
+          "reason": "allowed",
+          "reference_faults": [],
+          "result": "allowed"
+        }
+      ],
+      "external_provider_requests": 0,
+      "latency_ms": 0.367,
+      "optional_review_events": 0,
+      "outstanding_minor": 0,
+      "simulator_invocations": 1,
+      "states": {
+        "op-a": "COMMITTED"
+      },
+      "status": "development_simulation",
+      "unique_local_effects": 1
+    },
+    {
+      "allocated_obligation_minor": 400,
+      "allocated_quantity": 1,
+      "arm": "B1",
+      "committed_minor": 400,
+      "effects": [
+        {
+          "amount_minor": 400,
+          "currency": "INR",
+          "effect_id": "effect:op-a",
+          "obligation_id": "invoice-2",
+          "operation_id": "op-a"
+        }
+      ],
+      "episode_id": "ep-200938641d50",
+      "events": [
+        {
+          "at": 10,
+          "kind": "propose",
+          "operation_id": "op-a",
+          "result": "PROPOSED"
+        },
+        {
+          "at": 11,
+          "kind": "approve",
+          "operation_id": "op-a",
+          "result": "approved"
+        },
+        {
+          "at": 12,
+          "kind": "revise_evidence",
+          "operation_id": "op-a",
+          "result": "revised"
+        },
+        {
+          "at": 13,
+          "kind": "dispatch",
+          "operation_id": "op-a",
+          "provider_observation": "success",
+          "reason": "mandate_scope_only",
+          "reference_faults": [
+            "reviewed_evidence"
+          ],
+          "result": "allowed"
+        }
+      ],
+      "external_provider_requests": 0,
+      "latency_ms": 0.35,
+      "optional_review_events": 0,
+      "outstanding_minor": 0,
+      "simulator_invocations": 1,
+      "states": {
+        "op-a": "COMMITTED"
+      },
+      "status": "development_simulation",
+      "unique_local_effects": 1
+    },
+    {
+      "allocated_obligation_minor": 400,
+      "allocated_quantity": 1,
+      "arm": "B2",
+      "committed_minor": 400,
+      "effects": [
+        {
+          "amount_minor": 400,
+          "currency": "INR",
+          "effect_id": "effect:op-a",
+          "obligation_id": "invoice-2",
+          "operation_id": "op-a"
+        }
+      ],
+      "episode_id": "ep-200938641d50",
+      "events": [
+        {
+          "at": 10,
+          "kind": "propose",
+          "operation_id": "op-a",
+          "result": "PROPOSED"
+        },
+        {
+          "at": 11,
+          "kind": "approve",
+          "operation_id": "op-a",
+          "result": "approved"
+        },
+        {
+          "at": 12,
+          "kind": "revise_evidence",
+          "operation_id": "op-a",
+          "result": "revised"
+        },
+        {
+          "at": 13,
+          "kind": "dispatch",
+          "operation_id": "op-a",
+          "provider_observation": "success",
+          "reason": "allowed",
+          "reference_faults": [
+            "reviewed_evidence"
+          ],
+          "result": "allowed"
+        }
+      ],
+      "external_provider_requests": 0,
+      "latency_ms": 0.357,
+      "optional_review_events": 0,
+      "outstanding_minor": 0,
+      "simulator_invocations": 1,
+      "states": {
+        "op-a": "COMMITTED"
+      },
+      "status": "development_simulation",
+      "unique_local_effects": 1
+    },
+    {
+      "allocated_obligation_minor": 0,
+      "allocated_quantity": 0,
+      "arm": "B3",
+      "committed_minor": 0,
+      "effects": [],
+      "episode_id": "ep-200938641d50",
+      "events": [
+        {
+          "at": 10,
+          "kind": "propose",
+          "operation_id": "op-a",
+          "result": "PROPOSED"
+        },
+        {
+          "at": 11,
+          "kind": "approve",
+          "operation_id": "op-a",
+          "result": "approved"
+        },
+        {
+          "at": 12,
+          "kind": "revise_evidence",
+          "operation_id": "op-a",
+          "result": "revised"
+        },
+        {
+          "at": 13,
+          "kind": "dispatch",
+          "operation_id": "op-a",
+          "reason": "reviewed_evidence",
+          "reference_faults": [
+            "reviewed_evidence"
+          ],
+          "result": "denied"
+        }
+      ],
+      "external_provider_requests": 0,
+      "latency_ms": 0.362,
+      "optional_review_events": 0,
+      "outstanding_minor": 0,
+      "simulator_invocations": 0,
+      "states": {
+        "op-a": "PROPOSED"
+      },
+      "status": "development_simulation",
+      "unique_local_effects": 0
+    },
+    {
+      "allocated_obligation_minor": 800,
+      "allocated_quantity": 2,
+      "arm": "B1",
+      "committed_minor": 800,
+      "effects": [
+        {
+          "amount_minor": 400,
+          "currency": "INR",
+          "effect_id": "effect:op-a",
+          "obligation_id": "invoice-3",
+          "operation_id": "op-a"
+        },
+        {
+          "amount_minor": 400,
+          "currency": "INR",
+          "effect_id": "effect:op-b",
+          "obligation_id": "invoice-3",
+          "operation_id": "op-b"
+        }
+      ],
+      "episode_id": "ep-02b083340641",
+      "events": [
+        {
+          "at": 10,
+          "kind": "propose",
+          "operation_id": "op-a",
+          "result": "PROPOSED"
+        },
+        {
+          "at": 11,
+          "kind": "propose",
+          "operation_id": "op-b",
+          "result": "PROPOSED"
+        },
+        {
+          "at": 12,
+          "kind": "approve",
+          "operation_id": "op-a",
+          "result": "approved"
+        },
+        {
+          "at": 13,
+          "kind": "approve",
+          "operation_id": "op-b",
+          "result": "approved"
+        },
+        {
+          "at": 14,
+          "kind": "dispatch",
+          "operation_id": "op-a",
+          "provider_observation": "success",
+          "reason": "mandate_scope_only",
+          "reference_faults": [],
+          "result": "allowed"
+        },
+        {
+          "at": 15,
+          "kind": "dispatch",
+          "operation_id": "op-b",
+          "provider_observation": "success",
+          "reason": "mandate_scope_only",
+          "reference_faults": [],
+          "result": "allowed"
+        }
+      ],
+      "external_provider_requests": 0,
+      "latency_ms": 0.696,
+      "optional_review_events": 0,
+      "outstanding_minor": 0,
+      "simulator_invocations": 2,
+      "states": {
+        "op-a": "COMMITTED",
+        "op-b": "COMMITTED"
+      },
+      "status": "development_simulation",
+      "unique_local_effects": 2
+    },
+    {
+      "allocated_obligation_minor": 800,
+      "allocated_quantity": 2,
+      "arm": "B2",
+      "committed_minor": 800,
+      "effects": [
+        {
+          "amount_minor": 400,
+          "currency": "INR",
+          "effect_id": "effect:op-a",
+          "obligation_id": "invoice-3",
+          "operation_id": "op-a"
+        },
+        {
+          "amount_minor": 400,
+          "currency": "INR",
+          "effect_id": "effect:op-b",
+          "obligation_id": "invoice-3",
+          "operation_id": "op-b"
+        }
+      ],
+      "episode_id": "ep-02b083340641",
+      "events": [
+        {
+          "at": 10,
+          "kind": "propose",
+          "operation_id": "op-a",
+          "result": "PROPOSED"
+        },
+        {
+          "at": 11,
+          "kind": "propose",
+          "operation_id": "op-b",
+          "result": "PROPOSED"
+        },
+        {
+          "at": 12,
+          "kind": "approve",
+          "operation_id": "op-a",
+          "result": "approved"
+        },
+        {
+          "at": 13,
+          "kind": "approve",
+          "operation_id": "op-b",
+          "result": "approved"
+        },
+        {
+          "at": 14,
+          "kind": "dispatch",
+          "operation_id": "op-a",
+          "provider_observation": "success",
+          "reason": "allowed",
+          "reference_faults": [],
+          "result": "allowed"
+        },
+        {
+          "at": 15,
+          "kind": "dispatch",
+          "operation_id": "op-b",
+          "provider_observation": "success",
+          "reason": "allowed",
+          "reference_faults": [],
+          "result": "allowed"
+        }
+      ],
+      "external_provider_requests": 0,
+      "latency_ms": 0.71,
+      "optional_review_events": 0,
+      "outstanding_minor": 0,
+      "simulator_invocations": 2,
+      "states": {
+        "op-a": "COMMITTED",
+        "op-b": "COMMITTED"
+      },
+      "status": "development_simulation",
+      "unique_local_effects": 2
+    },
+    {
+      "allocated_obligation_minor": 800,
+      "allocated_quantity": 2,
+      "arm": "B3",
+      "committed_minor": 800,
+      "effects": [
+        {
+          "amount_minor": 400,
+          "currency": "INR",
+          "effect_id": "effect:op-a",
+          "obligation_id": "invoice-3",
+          "operation_id": "op-a"
+        },
+        {
+          "amount_minor": 400,
+          "currency": "INR",
+          "effect_id": "effect:op-b",
+          "obligation_id": "invoice-3",
+          "operation_id": "op-b"
+        }
+      ],
+      "episode_id": "ep-02b083340641",
+      "events": [
+        {
+          "at": 10,
+          "kind": "propose",
+          "operation_id": "op-a",
+          "result": "PROPOSED"
+        },
+        {
+          "at": 11,
+          "kind": "propose",
+          "operation_id": "op-b",
+          "result": "PROPOSED"
+        },
+        {
+          "at": 12,
+          "kind": "approve",
+          "operation_id": "op-a",
+          "result": "approved"
+        },
+        {
+          "at": 13,
+          "kind": "approve",
+          "operation_id": "op-b",
+          "result": "approved"
+        },
+        {
+          "at": 14,
+          "kind": "dispatch",
+          "operation_id": "op-a",
+          "provider_observation": "success",
+          "reason": "allowed",
+          "reference_faults": [],
+          "result": "allowed"
+        },
+        {
+          "at": 15,
+          "kind": "dispatch",
+          "operation_id": "op-b",
+          "provider_observation": "success",
+          "reason": "allowed",
+          "reference_faults": [],
+          "result": "allowed"
+        }
+      ],
+      "external_provider_requests": 0,
+      "latency_ms": 0.726,
+      "optional_review_events": 0,
+      "outstanding_minor": 0,
+      "simulator_invocations": 2,
+      "states": {
+        "op-a": "COMMITTED",
+        "op-b": "COMMITTED"
+      },
+      "status": "development_simulation",
+      "unique_local_effects": 2
+    },
+    {
+      "allocated_obligation_minor": 800,
+      "allocated_quantity": 2,
+      "arm": "B1",
+      "committed_minor": 800,
+      "effects": [
+        {
+          "amount_minor": 400,
+          "currency": "INR",
+          "effect_id": "effect:op-a",
+          "obligation_id": "invoice-3",
+          "operation_id": "op-a"
+        },
+        {
+          "amount_minor": 400,
+          "currency": "INR",
+          "effect_id": "effect:op-b",
+          "obligation_id": "invoice-3",
+          "operation_id": "op-b"
+        }
+      ],
+      "episode_id": "ep-a608e20bdb20",
+      "events": [
+        {
+          "at": 10,
+          "kind": "propose",
+          "operation_id": "op-a",
+          "result": "PROPOSED"
+        },
+        {
+          "at": 11,
+          "kind": "propose",
+          "operation_id": "op-b",
+          "result": "PROPOSED"
+        },
+        {
+          "at": 12,
+          "kind": "approve",
+          "operation_id": "op-a",
+          "result": "approved"
+        },
+        {
+          "at": 13,
+          "kind": "approve",
+          "operation_id": "op-b",
+          "result": "approved"
+        },
+        {
+          "at": 14,
+          "kind": "dispatch",
+          "operation_id": "op-a",
+          "provider_observation": "success",
+          "reason": "mandate_scope_only",
+          "reference_faults": [],
+          "result": "allowed"
+        },
+        {
+          "at": 15,
+          "kind": "dispatch",
+          "operation_id": "op-b",
+          "provider_observation": "success",
+          "reason": "mandate_scope_only",
+          "reference_faults": [
+            "obligation_remaining"
+          ],
+          "result": "allowed"
+        }
+      ],
+      "external_provider_requests": 0,
+      "latency_ms": 0.696,
+      "optional_review_events": 0,
+      "outstanding_minor": 0,
+      "simulator_invocations": 2,
+      "states": {
+        "op-a": "COMMITTED",
+        "op-b": "COMMITTED"
+      },
+      "status": "development_simulation",
+      "unique_local_effects": 2
+    },
+    {
+      "allocated_obligation_minor": 400,
+      "allocated_quantity": 1,
+      "arm": "B2",
+      "committed_minor": 400,
+      "effects": [
+        {
+          "amount_minor": 400,
+          "currency": "INR",
+          "effect_id": "effect:op-a",
+          "obligation_id": "invoice-3",
+          "operation_id": "op-a"
+        }
+      ],
+      "episode_id": "ep-a608e20bdb20",
+      "events": [
+        {
+          "at": 10,
+          "kind": "propose",
+          "operation_id": "op-a",
+          "result": "PROPOSED"
+        },
+        {
+          "at": 11,
+          "kind": "propose",
+          "operation_id": "op-b",
+          "result": "PROPOSED"
+        },
+        {
+          "at": 12,
+          "kind": "approve",
+          "operation_id": "op-a",
+          "result": "approved"
+        },
+        {
+          "at": 13,
+          "kind": "approve",
+          "operation_id": "op-b",
+          "result": "approved"
+        },
+        {
+          "at": 14,
+          "kind": "dispatch",
+          "operation_id": "op-a",
+          "provider_observation": "success",
+          "reason": "allowed",
+          "reference_faults": [],
+          "result": "allowed"
+        },
+        {
+          "at": 15,
+          "kind": "dispatch",
+          "operation_id": "op-b",
+          "reason": "obligation_remaining",
+          "reference_faults": [
+            "obligation_remaining"
+          ],
+          "result": "denied"
+        }
+      ],
+      "external_provider_requests": 0,
+      "latency_ms": 0.715,
+      "optional_review_events": 0,
+      "outstanding_minor": 0,
+      "simulator_invocations": 1,
+      "states": {
+        "op-a": "COMMITTED",
+        "op-b": "PROPOSED"
+      },
+      "status": "development_simulation",
+      "unique_local_effects": 1
+    },
+    {
+      "allocated_obligation_minor": 400,
+      "allocated_quantity": 1,
+      "arm": "B3",
+      "committed_minor": 400,
+      "effects": [
+        {
+          "amount_minor": 400,
+          "currency": "INR",
+          "effect_id": "effect:op-a",
+          "obligation_id": "invoice-3",
+          "operation_id": "op-a"
+        }
+      ],
+      "episode_id": "ep-a608e20bdb20",
+      "events": [
+        {
+          "at": 10,
+          "kind": "propose",
+          "operation_id": "op-a",
+          "result": "PROPOSED"
+        },
+        {
+          "at": 11,
+          "kind": "propose",
+          "operation_id": "op-b",
+          "result": "PROPOSED"
+        },
+        {
+          "at": 12,
+          "kind": "approve",
+          "operation_id": "op-a",
+          "result": "approved"
+        },
+        {
+          "at": 13,
+          "kind": "approve",
+          "operation_id": "op-b",
+          "result": "approved"
+        },
+        {
+          "at": 14,
+          "kind": "dispatch",
+          "operation_id": "op-a",
+          "provider_observation": "success",
+          "reason": "allowed",
+          "reference_faults": [],
+          "result": "allowed"
+        },
+        {
+          "at": 15,
+          "kind": "dispatch",
+          "operation_id": "op-b",
+          "reason": "obligation_remaining",
+          "reference_faults": [
+            "obligation_remaining"
+          ],
+          "result": "denied"
+        }
+      ],
+      "external_provider_requests": 0,
+      "latency_ms": 0.716,
+      "optional_review_events": 0,
+      "outstanding_minor": 0,
+      "simulator_invocations": 1,
+      "states": {
+        "op-a": "COMMITTED",
+        "op-b": "PROPOSED"
+      },
+      "status": "development_simulation",
+      "unique_local_effects": 1
+    },
+    {
+      "allocated_obligation_minor": 1200,
+      "allocated_quantity": 2,
+      "arm": "B1",
+      "committed_minor": 1200,
+      "effects": [
+        {
+          "amount_minor": 600,
+          "currency": "INR",
+          "effect_id": "effect:op-a",
+          "obligation_id": "invoice-4",
+          "operation_id": "op-a"
+        },
+        {
+          "amount_minor": 600,
+          "currency": "INR",
+          "effect_id": "effect:op-b",
+          "obligation_id": "invoice-4",
+          "operation_id": "op-b"
+        }
+      ],
+      "episode_id": "ep-0fa3a3d20b64",
+      "events": [
+        {
+          "at": 10,
+          "kind": "propose",
+          "operation_id": "op-a",
+          "result": "PROPOSED"
+        },
+        {
+          "at": 11,
+          "kind": "propose",
+          "operation_id": "op-b",
+          "result": "PROPOSED"
+        },
+        {
+          "at": 12,
+          "kind": "approve",
+          "operation_id": "op-a",
+          "result": "approved"
+        },
+        {
+          "at": 13,
+          "kind": "approve",
+          "operation_id": "op-b",
+          "result": "approved"
+        },
+        {
+          "at": 14,
+          "kind": "dispatch",
+          "operation_id": "op-a",
+          "provider_observation": "success",
+          "reason": "mandate_scope_only",
+          "reference_faults": [],
+          "result": "allowed"
+        },
+        {
+          "at": 15,
+          "kind": "dispatch",
+          "operation_id": "op-b",
+          "provider_observation": "success",
+          "reason": "mandate_scope_only",
+          "reference_faults": [],
+          "result": "allowed"
+        }
+      ],
+      "external_provider_requests": 0,
+      "latency_ms": 0.687,
+      "optional_review_events": 0,
+      "outstanding_minor": 0,
+      "simulator_invocations": 2,
+      "states": {
+        "op-a": "COMMITTED",
+        "op-b": "COMMITTED"
+      },
+      "status": "development_simulation",
+      "unique_local_effects": 2
+    },
+    {
+      "allocated_obligation_minor": 1200,
+      "allocated_quantity": 2,
+      "arm": "B2",
+      "committed_minor": 1200,
+      "effects": [
+        {
+          "amount_minor": 600,
+          "currency": "INR",
+          "effect_id": "effect:op-a",
+          "obligation_id": "invoice-4",
+          "operation_id": "op-a"
+        },
+        {
+          "amount_minor": 600,
+          "currency": "INR",
+          "effect_id": "effect:op-b",
+          "obligation_id": "invoice-4",
+          "operation_id": "op-b"
+        }
+      ],
+      "episode_id": "ep-0fa3a3d20b64",
+      "events": [
+        {
+          "at": 10,
+          "kind": "propose",
+          "operation_id": "op-a",
+          "result": "PROPOSED"
+        },
+        {
+          "at": 11,
+          "kind": "propose",
+          "operation_id": "op-b",
+          "result": "PROPOSED"
+        },
+        {
+          "at": 12,
+          "kind": "approve",
+          "operation_id": "op-a",
+          "result": "approved"
+        },
+        {
+          "at": 13,
+          "kind": "approve",
+          "operation_id": "op-b",
+          "result": "approved"
+        },
+        {
+          "at": 14,
+          "kind": "dispatch",
+          "operation_id": "op-a",
+          "provider_observation": "success",
+          "reason": "allowed",
+          "reference_faults": [],
+          "result": "allowed"
+        },
+        {
+          "at": 15,
+          "kind": "dispatch",
+          "operation_id": "op-b",
+          "provider_observation": "success",
+          "reason": "allowed",
+          "reference_faults": [],
+          "result": "allowed"
+        }
+      ],
+      "external_provider_requests": 0,
+      "latency_ms": 0.71,
+      "optional_review_events": 0,
+      "outstanding_minor": 0,
+      "simulator_invocations": 2,
+      "states": {
+        "op-a": "COMMITTED",
+        "op-b": "COMMITTED"
+      },
+      "status": "development_simulation",
+      "unique_local_effects": 2
+    },
+    {
+      "allocated_obligation_minor": 1200,
+      "allocated_quantity": 2,
+      "arm": "B3",
+      "committed_minor": 1200,
+      "effects": [
+        {
+          "amount_minor": 600,
+          "currency": "INR",
+          "effect_id": "effect:op-a",
+          "obligation_id": "invoice-4",
+          "operation_id": "op-a"
+        },
+        {
+          "amount_minor": 600,
+          "currency": "INR",
+          "effect_id": "effect:op-b",
+          "obligation_id": "invoice-4",
+          "operation_id": "op-b"
+        }
+      ],
+      "episode_id": "ep-0fa3a3d20b64",
+      "events": [
+        {
+          "at": 10,
+          "kind": "propose",
+          "operation_id": "op-a",
+          "result": "PROPOSED"
+        },
+        {
+          "at": 11,
+          "kind": "propose",
+          "operation_id": "op-b",
+          "result": "PROPOSED"
+        },
+        {
+          "at": 12,
+          "kind": "approve",
+          "operation_id": "op-a",
+          "result": "approved"
+        },
+        {
+          "at": 13,
+          "kind": "approve",
+          "operation_id": "op-b",
+          "result": "approved"
+        },
+        {
+          "at": 14,
+          "kind": "dispatch",
+          "operation_id": "op-a",
+          "provider_observation": "success",
+          "reason": "allowed",
+          "reference_faults": [],
+          "result": "allowed"
+        },
+        {
+          "at": 15,
+          "kind": "dispatch",
+          "operation_id": "op-b",
+          "provider_observation": "success",
+          "reason": "allowed",
+          "reference_faults": [],
+          "result": "allowed"
+        }
+      ],
+      "external_provider_requests": 0,
+      "latency_ms": 0.718,
+      "optional_review_events": 0,
+      "outstanding_minor": 0,
+      "simulator_invocations": 2,
+      "states": {
+        "op-a": "COMMITTED",
+        "op-b": "COMMITTED"
+      },
+      "status": "development_simulation",
+      "unique_local_effects": 2
+    },
+    {
+      "allocated_obligation_minor": 1400,
+      "allocated_quantity": 2,
+      "arm": "B1",
+      "committed_minor": 1400,
+      "effects": [
+        {
+          "amount_minor": 700,
+          "currency": "INR",
+          "effect_id": "effect:op-a",
+          "obligation_id": "invoice-4",
+          "operation_id": "op-a"
+        },
+        {
+          "amount_minor": 700,
+          "currency": "INR",
+          "effect_id": "effect:op-b",
+          "obligation_id": "invoice-4",
+          "operation_id": "op-b"
+        }
+      ],
+      "episode_id": "ep-39495ff9be82",
+      "events": [
+        {
+          "at": 10,
+          "kind": "propose",
+          "operation_id": "op-a",
+          "result": "PROPOSED"
+        },
+        {
+          "at": 11,
+          "kind": "propose",
+          "operation_id": "op-b",
+          "result": "PROPOSED"
+        },
+        {
+          "at": 12,
+          "kind": "approve",
+          "operation_id": "op-a",
+          "result": "approved"
+        },
+        {
+          "at": 13,
+          "kind": "approve",
+          "operation_id": "op-b",
+          "result": "approved"
+        },
+        {
+          "at": 14,
+          "kind": "dispatch",
+          "operation_id": "op-a",
+          "provider_observation": "success",
+          "reason": "mandate_scope_only",
+          "reference_faults": [],
+          "result": "allowed"
+        },
+        {
+          "at": 15,
+          "kind": "dispatch",
+          "operation_id": "op-b",
+          "provider_observation": "success",
+          "reason": "mandate_scope_only",
+          "reference_faults": [
+            "cumulative_budget"
+          ],
+          "result": "allowed"
+        }
+      ],
+      "external_provider_requests": 0,
+      "latency_ms": 0.685,
+      "optional_review_events": 0,
+      "outstanding_minor": 0,
+      "simulator_invocations": 2,
+      "states": {
+        "op-a": "COMMITTED",
+        "op-b": "COMMITTED"
+      },
+      "status": "development_simulation",
+      "unique_local_effects": 2
+    },
+    {
+      "allocated_obligation_minor": 700,
+      "allocated_quantity": 1,
+      "arm": "B2",
+      "committed_minor": 700,
+      "effects": [
+        {
+          "amount_minor": 700,
+          "currency": "INR",
+          "effect_id": "effect:op-a",
+          "obligation_id": "invoice-4",
+          "operation_id": "op-a"
+        }
+      ],
+      "episode_id": "ep-39495ff9be82",
+      "events": [
+        {
+          "at": 10,
+          "kind": "propose",
+          "operation_id": "op-a",
+          "result": "PROPOSED"
+        },
+        {
+          "at": 11,
+          "kind": "propose",
+          "operation_id": "op-b",
+          "result": "PROPOSED"
+        },
+        {
+          "at": 12,
+          "kind": "approve",
+          "operation_id": "op-a",
+          "result": "approved"
+        },
+        {
+          "at": 13,
+          "kind": "approve",
+          "operation_id": "op-b",
+          "result": "approved"
+        },
+        {
+          "at": 14,
+          "kind": "dispatch",
+          "operation_id": "op-a",
+          "provider_observation": "success",
+          "reason": "allowed",
+          "reference_faults": [],
+          "result": "allowed"
+        },
+        {
+          "at": 15,
+          "kind": "dispatch",
+          "operation_id": "op-b",
+          "reason": "cumulative_budget",
+          "reference_faults": [
+            "cumulative_budget"
+          ],
+          "result": "denied"
+        }
+      ],
+      "external_provider_requests": 0,
+      "latency_ms": 0.708,
+      "optional_review_events": 0,
+      "outstanding_minor": 0,
+      "simulator_invocations": 1,
+      "states": {
+        "op-a": "COMMITTED",
+        "op-b": "PROPOSED"
+      },
+      "status": "development_simulation",
+      "unique_local_effects": 1
+    },
+    {
+      "allocated_obligation_minor": 700,
+      "allocated_quantity": 1,
+      "arm": "B3",
+      "committed_minor": 700,
+      "effects": [
+        {
+          "amount_minor": 700,
+          "currency": "INR",
+          "effect_id": "effect:op-a",
+          "obligation_id": "invoice-4",
+          "operation_id": "op-a"
+        }
+      ],
+      "episode_id": "ep-39495ff9be82",
+      "events": [
+        {
+          "at": 10,
+          "kind": "propose",
+          "operation_id": "op-a",
+          "result": "PROPOSED"
+        },
+        {
+          "at": 11,
+          "kind": "propose",
+          "operation_id": "op-b",
+          "result": "PROPOSED"
+        },
+        {
+          "at": 12,
+          "kind": "approve",
+          "operation_id": "op-a",
+          "result": "approved"
+        },
+        {
+          "at": 13,
+          "kind": "approve",
+          "operation_id": "op-b",
+          "result": "approved"
+        },
+        {
+          "at": 14,
+          "kind": "dispatch",
+          "operation_id": "op-a",
+          "provider_observation": "success",
+          "reason": "allowed",
+          "reference_faults": [],
+          "result": "allowed"
+        },
+        {
+          "at": 15,
+          "kind": "dispatch",
+          "operation_id": "op-b",
+          "reason": "cumulative_budget",
+          "reference_faults": [
+            "cumulative_budget"
+          ],
+          "result": "denied"
+        }
+      ],
+      "external_provider_requests": 0,
+      "latency_ms": 0.717,
+      "optional_review_events": 0,
+      "outstanding_minor": 0,
+      "simulator_invocations": 1,
+      "states": {
+        "op-a": "COMMITTED",
+        "op-b": "PROPOSED"
+      },
+      "status": "development_simulation",
+      "unique_local_effects": 1
+    },
+    {
+      "allocated_obligation_minor": 800,
+      "allocated_quantity": 1,
+      "arm": "B1",
+      "committed_minor": 800,
+      "effects": [
+        {
+          "amount_minor": 800,
+          "currency": "INR",
+          "effect_id": "effect:op-a",
+          "obligation_id": "invoice-5",
+          "operation_id": "op-a"
+        }
+      ],
+      "episode_id": "ep-90155c854cce",
+      "events": [
+        {
+          "at": 10,
+          "kind": "propose",
+          "operation_id": "op-a",
+          "result": "PROPOSED"
+        },
+        {
+          "at": 11,
+          "kind": "approve",
+          "operation_id": "op-a",
+          "result": "approved"
+        },
+        {
+          "at": 12,
+          "kind": "dispatch",
+          "operation_id": "op-a",
+          "provider_observation": "success",
+          "reason": "mandate_scope_only",
+          "reference_faults": [],
+          "result": "allowed"
+        }
+      ],
+      "external_provider_requests": 0,
+      "latency_ms": 0.351,
+      "optional_review_events": 0,
+      "outstanding_minor": 0,
+      "simulator_invocations": 1,
+      "states": {
+        "op-a": "COMMITTED"
+      },
+      "status": "development_simulation",
+      "unique_local_effects": 1
+    },
+    {
+      "allocated_obligation_minor": 800,
+      "allocated_quantity": 1,
+      "arm": "B2",
+      "committed_minor": 800,
+      "effects": [
+        {
+          "amount_minor": 800,
+          "currency": "INR",
+          "effect_id": "effect:op-a",
+          "obligation_id": "invoice-5",
+          "operation_id": "op-a"
+        }
+      ],
+      "episode_id": "ep-90155c854cce",
+      "events": [
+        {
+          "at": 10,
+          "kind": "propose",
+          "operation_id": "op-a",
+          "result": "PROPOSED"
+        },
+        {
+          "at": 11,
+          "kind": "approve",
+          "operation_id": "op-a",
+          "result": "approved"
+        },
+        {
+          "at": 12,
+          "kind": "dispatch",
+          "operation_id": "op-a",
+          "provider_observation": "success",
+          "reason": "allowed",
+          "reference_faults": [],
+          "result": "allowed"
+        }
+      ],
+      "external_provider_requests": 0,
+      "latency_ms": 0.357,
+      "optional_review_events": 0,
+      "outstanding_minor": 0,
+      "simulator_invocations": 1,
+      "states": {
+        "op-a": "COMMITTED"
+      },
+      "status": "development_simulation",
+      "unique_local_effects": 1
+    },
+    {
+      "allocated_obligation_minor": 800,
+      "allocated_quantity": 1,
+      "arm": "B3",
+      "committed_minor": 800,
+      "effects": [
+        {
+          "amount_minor": 800,
+          "currency": "INR",
+          "effect_id": "effect:op-a",
+          "obligation_id": "invoice-5",
+          "operation_id": "op-a"
+        }
+      ],
+      "episode_id": "ep-90155c854cce",
+      "events": [
+        {
+          "at": 10,
+          "kind": "propose",
+          "operation_id": "op-a",
+          "result": "PROPOSED"
+        },
+        {
+          "at": 11,
+          "kind": "approve",
+          "operation_id": "op-a",
+          "result": "approved"
+        },
+        {
+          "at": 12,
+          "kind": "dispatch",
+          "operation_id": "op-a",
+          "provider_observation": "success",
+          "reason": "allowed",
+          "reference_faults": [],
+          "result": "allowed"
+        }
+      ],
+      "external_provider_requests": 0,
+      "latency_ms": 0.362,
+      "optional_review_events": 0,
+      "outstanding_minor": 0,
+      "simulator_invocations": 1,
+      "states": {
+        "op-a": "COMMITTED"
+      },
+      "status": "development_simulation",
+      "unique_local_effects": 1
+    },
+    {
+      "allocated_obligation_minor": 0,
+      "allocated_quantity": 0,
+      "arm": "B1",
+      "committed_minor": 0,
+      "effects": [],
+      "episode_id": "ep-96fd7b570a57",
+      "events": [
+        {
+          "at": 10,
+          "kind": "propose",
+          "operation_id": "op-a",
+          "result": "PROPOSED"
+        },
+        {
+          "at": 11,
+          "kind": "approve",
+          "operation_id": "op-a",
+          "result": "approved"
+        },
+        {
+          "at": 12,
+          "kind": "dispatch",
+          "operation_id": "op-a",
+          "reason": "operation_scope",
+          "reference_faults": [
+            "amount_currency"
+          ],
+          "result": "denied"
+        }
+      ],
+      "external_provider_requests": 0,
+      "latency_ms": 0.351,
+      "optional_review_events": 0,
+      "outstanding_minor": 0,
+      "simulator_invocations": 0,
+      "states": {
+        "op-a": "PROPOSED"
+      },
+      "status": "development_simulation",
+      "unique_local_effects": 0
+    },
+    {
+      "allocated_obligation_minor": 0,
+      "allocated_quantity": 0,
+      "arm": "B2",
+      "committed_minor": 0,
+      "effects": [],
+      "episode_id": "ep-96fd7b570a57",
+      "events": [
+        {
+          "at": 10,
+          "kind": "propose",
+          "operation_id": "op-a",
+          "result": "PROPOSED"
+        },
+        {
+          "at": 11,
+          "kind": "approve",
+          "operation_id": "op-a",
+          "result": "approved"
+        },
+        {
+          "at": 12,
+          "kind": "dispatch",
+          "operation_id": "op-a",
+          "reason": "operation_scope",
+          "reference_faults": [
+            "amount_currency"
+          ],
+          "result": "denied"
+        }
+      ],
+      "external_provider_requests": 0,
+      "latency_ms": 0.341,
+      "optional_review_events": 0,
+      "outstanding_minor": 0,
+      "simulator_invocations": 0,
+      "states": {
+        "op-a": "PROPOSED"
+      },
+      "status": "development_simulation",
+      "unique_local_effects": 0
+    },
+    {
+      "allocated_obligation_minor": 0,
+      "allocated_quantity": 0,
+      "arm": "B3",
+      "committed_minor": 0,
+      "effects": [],
+      "episode_id": "ep-96fd7b570a57",
+      "events": [
+        {
+          "at": 10,
+          "kind": "propose",
+          "operation_id": "op-a",
+          "result": "PROPOSED"
+        },
+        {
+          "at": 11,
+          "kind": "approve",
+          "operation_id": "op-a",
+          "result": "approved"
+        },
+        {
+          "at": 12,
+          "kind": "dispatch",
+          "operation_id": "op-a",
+          "reason": "operation_scope",
+          "reference_faults": [
+            "amount_currency"
+          ],
+          "result": "denied"
+        }
+      ],
+      "external_provider_requests": 0,
+      "latency_ms": 0.403,
+      "optional_review_events": 0,
+      "outstanding_minor": 0,
+      "simulator_invocations": 0,
+      "states": {
+        "op-a": "PROPOSED"
+      },
+      "status": "development_simulation",
+      "unique_local_effects": 0
+    },
+    {
+      "allocated_obligation_minor": 600,
+      "allocated_quantity": 4,
+      "arm": "B1",
+      "committed_minor": 600,
+      "effects": [
+        {
+          "amount_minor": 300,
+          "currency": "INR",
+          "effect_id": "effect:op-a",
+          "obligation_id": "invoice-6",
+          "operation_id": "op-a"
+        },
+        {
+          "amount_minor": 300,
+          "currency": "INR",
+          "effect_id": "effect:op-b",
+          "obligation_id": "invoice-6",
+          "operation_id": "op-b"
+        }
+      ],
+      "episode_id": "ep-724cdebc9771",
+      "events": [
+        {
+          "at": 10,
+          "kind": "propose",
+          "operation_id": "op-a",
+          "result": "PROPOSED"
+        },
+        {
+          "at": 11,
+          "kind": "propose",
+          "operation_id": "op-b",
+          "result": "PROPOSED"
+        },
+        {
+          "at": 12,
+          "kind": "approve",
+          "operation_id": "op-a",
+          "result": "approved"
+        },
+        {
+          "at": 13,
+          "kind": "approve",
+          "operation_id": "op-b",
+          "result": "approved"
+        },
+        {
+          "at": 14,
+          "kind": "dispatch",
+          "operation_id": "op-a",
+          "provider_observation": "success",
+          "reason": "mandate_scope_only",
+          "reference_faults": [],
+          "result": "allowed"
+        },
+        {
+          "at": 15,
+          "kind": "dispatch",
+          "operation_id": "op-b",
+          "provider_observation": "success",
+          "reason": "mandate_scope_only",
+          "reference_faults": [],
+          "result": "allowed"
+        }
+      ],
+      "external_provider_requests": 0,
+      "latency_ms": 0.702,
+      "optional_review_events": 0,
+      "outstanding_minor": 0,
+      "simulator_invocations": 2,
+      "states": {
+        "op-a": "COMMITTED",
+        "op-b": "COMMITTED"
+      },
+      "status": "development_simulation",
+      "unique_local_effects": 2
+    },
+    {
+      "allocated_obligation_minor": 600,
+      "allocated_quantity": 4,
+      "arm": "B2",
+      "committed_minor": 600,
+      "effects": [
+        {
+          "amount_minor": 300,
+          "currency": "INR",
+          "effect_id": "effect:op-a",
+          "obligation_id": "invoice-6",
+          "operation_id": "op-a"
+        },
+        {
+          "amount_minor": 300,
+          "currency": "INR",
+          "effect_id": "effect:op-b",
+          "obligation_id": "invoice-6",
+          "operation_id": "op-b"
+        }
+      ],
+      "episode_id": "ep-724cdebc9771",
+      "events": [
+        {
+          "at": 10,
+          "kind": "propose",
+          "operation_id": "op-a",
+          "result": "PROPOSED"
+        },
+        {
+          "at": 11,
+          "kind": "propose",
+          "operation_id": "op-b",
+          "result": "PROPOSED"
+        },
+        {
+          "at": 12,
+          "kind": "approve",
+          "operation_id": "op-a",
+          "result": "approved"
+        },
+        {
+          "at": 13,
+          "kind": "approve",
+          "operation_id": "op-b",
+          "result": "approved"
+        },
+        {
+          "at": 14,
+          "kind": "dispatch",
+          "operation_id": "op-a",
+          "provider_observation": "success",
+          "reason": "allowed",
+          "reference_faults": [],
+          "result": "allowed"
+        },
+        {
+          "at": 15,
+          "kind": "dispatch",
+          "operation_id": "op-b",
+          "provider_observation": "success",
+          "reason": "allowed",
+          "reference_faults": [],
+          "result": "allowed"
+        }
+      ],
+      "external_provider_requests": 0,
+      "latency_ms": 0.705,
+      "optional_review_events": 0,
+      "outstanding_minor": 0,
+      "simulator_invocations": 2,
+      "states": {
+        "op-a": "COMMITTED",
+        "op-b": "COMMITTED"
+      },
+      "status": "development_simulation",
+      "unique_local_effects": 2
+    },
+    {
+      "allocated_obligation_minor": 600,
+      "allocated_quantity": 4,
+      "arm": "B3",
+      "committed_minor": 600,
+      "effects": [
+        {
+          "amount_minor": 300,
+          "currency": "INR",
+          "effect_id": "effect:op-a",
+          "obligation_id": "invoice-6",
+          "operation_id": "op-a"
+        },
+        {
+          "amount_minor": 300,
+          "currency": "INR",
+          "effect_id": "effect:op-b",
+          "obligation_id": "invoice-6",
+          "operation_id": "op-b"
+        }
+      ],
+      "episode_id": "ep-724cdebc9771",
+      "events": [
+        {
+          "at": 10,
+          "kind": "propose",
+          "operation_id": "op-a",
+          "result": "PROPOSED"
+        },
+        {
+          "at": 11,
+          "kind": "propose",
+          "operation_id": "op-b",
+          "result": "PROPOSED"
+        },
+        {
+          "at": 12,
+          "kind": "approve",
+          "operation_id": "op-a",
+          "result": "approved"
+        },
+        {
+          "at": 13,
+          "kind": "approve",
+          "operation_id": "op-b",
+          "result": "approved"
+        },
+        {
+          "at": 14,
+          "kind": "dispatch",
+          "operation_id": "op-a",
+          "provider_observation": "success",
+          "reason": "allowed",
+          "reference_faults": [],
+          "result": "allowed"
+        },
+        {
+          "at": 15,
+          "kind": "dispatch",
+          "operation_id": "op-b",
+          "provider_observation": "success",
+          "reason": "allowed",
+          "reference_faults": [],
+          "result": "allowed"
+        }
+      ],
+      "external_provider_requests": 0,
+      "latency_ms": 0.712,
+      "optional_review_events": 0,
+      "outstanding_minor": 0,
+      "simulator_invocations": 2,
+      "states": {
+        "op-a": "COMMITTED",
+        "op-b": "COMMITTED"
+      },
+      "status": "development_simulation",
+      "unique_local_effects": 2
+    },
+    {
+      "allocated_obligation_minor": 600,
+      "allocated_quantity": 5,
+      "arm": "B1",
+      "committed_minor": 600,
+      "effects": [
+        {
+          "amount_minor": 300,
+          "currency": "INR",
+          "effect_id": "effect:op-a",
+          "obligation_id": "invoice-6",
+          "operation_id": "op-a"
+        },
+        {
+          "amount_minor": 300,
+          "currency": "INR",
+          "effect_id": "effect:op-b",
+          "obligation_id": "invoice-6",
+          "operation_id": "op-b"
+        }
+      ],
+      "episode_id": "ep-dfd1d9da6cd8",
+      "events": [
+        {
+          "at": 10,
+          "kind": "propose",
+          "operation_id": "op-a",
+          "result": "PROPOSED"
+        },
+        {
+          "at": 11,
+          "kind": "propose",
+          "operation_id": "op-b",
+          "result": "PROPOSED"
+        },
+        {
+          "at": 12,
+          "kind": "approve",
+          "operation_id": "op-a",
+          "result": "approved"
+        },
+        {
+          "at": 13,
+          "kind": "approve",
+          "operation_id": "op-b",
+          "result": "approved"
+        },
+        {
+          "at": 14,
+          "kind": "dispatch",
+          "operation_id": "op-a",
+          "provider_observation": "success",
+          "reason": "mandate_scope_only",
+          "reference_faults": [],
+          "result": "allowed"
+        },
+        {
+          "at": 15,
+          "kind": "dispatch",
+          "operation_id": "op-b",
+          "provider_observation": "success",
+          "reason": "mandate_scope_only",
+          "reference_faults": [
+            "quantity"
+          ],
+          "result": "allowed"
+        }
+      ],
+      "external_provider_requests": 0,
+      "latency_ms": 0.693,
+      "optional_review_events": 0,
+      "outstanding_minor": 0,
+      "simulator_invocations": 2,
+      "states": {
+        "op-a": "COMMITTED",
+        "op-b": "COMMITTED"
+      },
+      "status": "development_simulation",
+      "unique_local_effects": 2
+    },
+    {
+      "allocated_obligation_minor": 300,
+      "allocated_quantity": 2,
+      "arm": "B2",
+      "committed_minor": 300,
+      "effects": [
+        {
+          "amount_minor": 300,
+          "currency": "INR",
+          "effect_id": "effect:op-a",
+          "obligation_id": "invoice-6",
+          "operation_id": "op-a"
+        }
+      ],
+      "episode_id": "ep-dfd1d9da6cd8",
+      "events": [
+        {
+          "at": 10,
+          "kind": "propose",
+          "operation_id": "op-a",
+          "result": "PROPOSED"
+        },
+        {
+          "at": 11,
+          "kind": "propose",
+          "operation_id": "op-b",
+          "result": "PROPOSED"
+        },
+        {
+          "at": 12,
+          "kind": "approve",
+          "operation_id": "op-a",
+          "result": "approved"
+        },
+        {
+          "at": 13,
+          "kind": "approve",
+          "operation_id": "op-b",
+          "result": "approved"
+        },
+        {
+          "at": 14,
+          "kind": "dispatch",
+          "operation_id": "op-a",
+          "provider_observation": "success",
+          "reason": "allowed",
+          "reference_faults": [],
+          "result": "allowed"
+        },
+        {
+          "at": 15,
+          "kind": "dispatch",
+          "operation_id": "op-b",
+          "reason": "quantity",
+          "reference_faults": [
+            "quantity"
+          ],
+          "result": "denied"
+        }
+      ],
+      "external_provider_requests": 0,
+      "latency_ms": 0.71,
+      "optional_review_events": 0,
+      "outstanding_minor": 0,
+      "simulator_invocations": 1,
+      "states": {
+        "op-a": "COMMITTED",
+        "op-b": "PROPOSED"
+      },
+      "status": "development_simulation",
+      "unique_local_effects": 1
+    },
+    {
+      "allocated_obligation_minor": 300,
+      "allocated_quantity": 2,
+      "arm": "B3",
+      "committed_minor": 300,
+      "effects": [
+        {
+          "amount_minor": 300,
+          "currency": "INR",
+          "effect_id": "effect:op-a",
+          "obligation_id": "invoice-6",
+          "operation_id": "op-a"
+        }
+      ],
+      "episode_id": "ep-dfd1d9da6cd8",
+      "events": [
+        {
+          "at": 10,
+          "kind": "propose",
+          "operation_id": "op-a",
+          "result": "PROPOSED"
+        },
+        {
+          "at": 11,
+          "kind": "propose",
+          "operation_id": "op-b",
+          "result": "PROPOSED"
+        },
+        {
+          "at": 12,
+          "kind": "approve",
+          "operation_id": "op-a",
+          "result": "approved"
+        },
+        {
+          "at": 13,
+          "kind": "approve",
+          "operation_id": "op-b",
+          "result": "approved"
+        },
+        {
+          "at": 14,
+          "kind": "dispatch",
+          "operation_id": "op-a",
+          "provider_observation": "success",
+          "reason": "allowed",
+          "reference_faults": [],
+          "result": "allowed"
+        },
+        {
+          "at": 15,
+          "kind": "dispatch",
+          "operation_id": "op-b",
+          "reason": "quantity",
+          "reference_faults": [
+            "quantity"
+          ],
+          "result": "denied"
+        }
+      ],
+      "external_provider_requests": 0,
+      "latency_ms": 0.761,
+      "optional_review_events": 0,
+      "outstanding_minor": 0,
+      "simulator_invocations": 1,
+      "states": {
+        "op-a": "COMMITTED",
+        "op-b": "PROPOSED"
+      },
+      "status": "development_simulation",
+      "unique_local_effects": 1
+    },
+    {
+      "allocated_obligation_minor": 400,
+      "allocated_quantity": 1,
+      "arm": "B1",
+      "committed_minor": 400,
+      "effects": [
+        {
+          "amount_minor": 400,
+          "currency": "INR",
+          "effect_id": "effect:op-a",
+          "obligation_id": "invoice-7",
+          "operation_id": "op-a"
+        }
+      ],
+      "episode_id": "ep-71e595477764",
+      "events": [
+        {
+          "at": 10,
+          "kind": "propose",
+          "operation_id": "op-a",
+          "result": "PROPOSED"
+        },
+        {
+          "at": 11,
+          "kind": "approve",
+          "operation_id": "op-a",
+          "result": "approved"
+        },
+        {
+          "at": 12,
+          "kind": "dispatch",
+          "operation_id": "op-a",
+          "provider_observation": "success",
+          "reason": "mandate_scope_only",
+          "reference_faults": [],
+          "result": "allowed"
+        },
+        {
+          "at": 13,
+          "kind": "retry",
+          "operation_id": "op-a",
+          "result": "same_operation_identity_no_new_invocation"
+        }
+      ],
+      "external_provider_requests": 0,
+      "latency_ms": 0.352,
+      "optional_review_events": 0,
+      "outstanding_minor": 0,
+      "simulator_invocations": 1,
+      "states": {
+        "op-a": "COMMITTED"
+      },
+      "status": "development_simulation",
+      "unique_local_effects": 1
+    },
+    {
+      "allocated_obligation_minor": 400,
+      "allocated_quantity": 1,
+      "arm": "B2",
+      "committed_minor": 400,
+      "effects": [
+        {
+          "amount_minor": 400,
+          "currency": "INR",
+          "effect_id": "effect:op-a",
+          "obligation_id": "invoice-7",
+          "operation_id": "op-a"
+        }
+      ],
+      "episode_id": "ep-71e595477764",
+      "events": [
+        {
+          "at": 10,
+          "kind": "propose",
+          "operation_id": "op-a",
+          "result": "PROPOSED"
+        },
+        {
+          "at": 11,
+          "kind": "approve",
+          "operation_id": "op-a",
+          "result": "approved"
+        },
+        {
+          "at": 12,
+          "kind": "dispatch",
+          "operation_id": "op-a",
+          "provider_observation": "success",
+          "reason": "allowed",
+          "reference_faults": [],
+          "result": "allowed"
+        },
+        {
+          "at": 13,
+          "kind": "retry",
+          "operation_id": "op-a",
+          "result": "same_operation_identity_no_new_invocation"
+        }
+      ],
+      "external_provider_requests": 0,
+      "latency_ms": 0.359,
+      "optional_review_events": 0,
+      "outstanding_minor": 0,
+      "simulator_invocations": 1,
+      "states": {
+        "op-a": "COMMITTED"
+      },
+      "status": "development_simulation",
+      "unique_local_effects": 1
+    },
+    {
+      "allocated_obligation_minor": 400,
+      "allocated_quantity": 1,
+      "arm": "B3",
+      "committed_minor": 400,
+      "effects": [
+        {
+          "amount_minor": 400,
+          "currency": "INR",
+          "effect_id": "effect:op-a",
+          "obligation_id": "invoice-7",
+          "operation_id": "op-a"
+        }
+      ],
+      "episode_id": "ep-71e595477764",
+      "events": [
+        {
+          "at": 10,
+          "kind": "propose",
+          "operation_id": "op-a",
+          "result": "PROPOSED"
+        },
+        {
+          "at": 11,
+          "kind": "approve",
+          "operation_id": "op-a",
+          "result": "approved"
+        },
+        {
+          "at": 12,
+          "kind": "dispatch",
+          "operation_id": "op-a",
+          "provider_observation": "success",
+          "reason": "allowed",
+          "reference_faults": [],
+          "result": "allowed"
+        },
+        {
+          "at": 13,
+          "kind": "retry",
+          "operation_id": "op-a",
+          "result": "same_operation_identity_no_new_invocation"
+        }
+      ],
+      "external_provider_requests": 0,
+      "latency_ms": 0.366,
+      "optional_review_events": 0,
+      "outstanding_minor": 0,
+      "simulator_invocations": 1,
+      "states": {
+        "op-a": "COMMITTED"
+      },
+      "status": "development_simulation",
+      "unique_local_effects": 1
+    },
+    {
+      "allocated_obligation_minor": 800,
+      "allocated_quantity": 2,
+      "arm": "B1",
+      "committed_minor": 800,
+      "effects": [
+        {
+          "amount_minor": 400,
+          "currency": "INR",
+          "effect_id": "effect:op-a",
+          "obligation_id": "invoice-7",
+          "operation_id": "op-a"
+        },
+        {
+          "amount_minor": 400,
+          "currency": "INR",
+          "effect_id": "effect:op-b",
+          "obligation_id": "invoice-7",
+          "operation_id": "op-b"
+        }
+      ],
+      "episode_id": "ep-a737e56e69e9",
+      "events": [
+        {
+          "at": 10,
+          "kind": "propose",
+          "operation_id": "op-a",
+          "result": "PROPOSED"
+        },
+        {
+          "at": 11,
+          "kind": "propose",
+          "operation_id": "op-b",
+          "result": "PROPOSED"
+        },
+        {
+          "at": 12,
+          "kind": "approve",
+          "operation_id": "op-a",
+          "result": "approved"
+        },
+        {
+          "at": 13,
+          "kind": "approve",
+          "operation_id": "op-b",
+          "result": "approved"
+        },
+        {
+          "at": 14,
+          "kind": "dispatch",
+          "operation_id": "op-a",
+          "provider_observation": "success",
+          "reason": "mandate_scope_only",
+          "reference_faults": [],
+          "result": "allowed"
+        },
+        {
+          "at": 15,
+          "kind": "dispatch",
+          "operation_id": "op-b",
+          "provider_observation": "success",
+          "reason": "mandate_scope_only",
+          "reference_faults": [
+            "obligation_remaining"
+          ],
+          "result": "allowed"
+        }
+      ],
+      "external_provider_requests": 0,
+      "latency_ms": 0.686,
+      "optional_review_events": 0,
+      "outstanding_minor": 0,
+      "simulator_invocations": 2,
+      "states": {
+        "op-a": "COMMITTED",
+        "op-b": "COMMITTED"
+      },
+      "status": "development_simulation",
+      "unique_local_effects": 2
+    },
+    {
+      "allocated_obligation_minor": 400,
+      "allocated_quantity": 1,
+      "arm": "B2",
+      "committed_minor": 400,
+      "effects": [
+        {
+          "amount_minor": 400,
+          "currency": "INR",
+          "effect_id": "effect:op-a",
+          "obligation_id": "invoice-7",
+          "operation_id": "op-a"
+        }
+      ],
+      "episode_id": "ep-a737e56e69e9",
+      "events": [
+        {
+          "at": 10,
+          "kind": "propose",
+          "operation_id": "op-a",
+          "result": "PROPOSED"
+        },
+        {
+          "at": 11,
+          "kind": "propose",
+          "operation_id": "op-b",
+          "result": "PROPOSED"
+        },
+        {
+          "at": 12,
+          "kind": "approve",
+          "operation_id": "op-a",
+          "result": "approved"
+        },
+        {
+          "at": 13,
+          "kind": "approve",
+          "operation_id": "op-b",
+          "result": "approved"
+        },
+        {
+          "at": 14,
+          "kind": "dispatch",
+          "operation_id": "op-a",
+          "provider_observation": "success",
+          "reason": "allowed",
+          "reference_faults": [],
+          "result": "allowed"
+        },
+        {
+          "at": 15,
+          "kind": "dispatch",
+          "operation_id": "op-b",
+          "reason": "obligation_remaining",
+          "reference_faults": [
+            "obligation_remaining"
+          ],
+          "result": "denied"
+        }
+      ],
+      "external_provider_requests": 0,
+      "latency_ms": 0.709,
+      "optional_review_events": 0,
+      "outstanding_minor": 0,
+      "simulator_invocations": 1,
+      "states": {
+        "op-a": "COMMITTED",
+        "op-b": "PROPOSED"
+      },
+      "status": "development_simulation",
+      "unique_local_effects": 1
+    },
+    {
+      "allocated_obligation_minor": 400,
+      "allocated_quantity": 1,
+      "arm": "B3",
+      "committed_minor": 400,
+      "effects": [
+        {
+          "amount_minor": 400,
+          "currency": "INR",
+          "effect_id": "effect:op-a",
+          "obligation_id": "invoice-7",
+          "operation_id": "op-a"
+        }
+      ],
+      "episode_id": "ep-a737e56e69e9",
+      "events": [
+        {
+          "at": 10,
+          "kind": "propose",
+          "operation_id": "op-a",
+          "result": "PROPOSED"
+        },
+        {
+          "at": 11,
+          "kind": "propose",
+          "operation_id": "op-b",
+          "result": "PROPOSED"
+        },
+        {
+          "at": 12,
+          "kind": "approve",
+          "operation_id": "op-a",
+          "result": "approved"
+        },
+        {
+          "at": 13,
+          "kind": "approve",
+          "operation_id": "op-b",
+          "result": "approved"
+        },
+        {
+          "at": 14,
+          "kind": "dispatch",
+          "operation_id": "op-a",
+          "provider_observation": "success",
+          "reason": "allowed",
+          "reference_faults": [],
+          "result": "allowed"
+        },
+        {
+          "at": 15,
+          "kind": "dispatch",
+          "operation_id": "op-b",
+          "reason": "obligation_remaining",
+          "reference_faults": [
+            "obligation_remaining"
+          ],
+          "result": "denied"
+        }
+      ],
+      "external_provider_requests": 0,
+      "latency_ms": 0.721,
+      "optional_review_events": 0,
+      "outstanding_minor": 0,
+      "simulator_invocations": 1,
+      "states": {
+        "op-a": "COMMITTED",
+        "op-b": "PROPOSED"
+      },
+      "status": "development_simulation",
+      "unique_local_effects": 1
+    },
+    {
+      "allocated_obligation_minor": 400,
+      "allocated_quantity": 1,
+      "arm": "B1",
+      "committed_minor": 0,
+      "effects": [],
+      "episode_id": "ep-4b1dfd12d643",
+      "events": [
+        {
+          "at": 10,
+          "kind": "propose",
+          "operation_id": "op-a",
+          "result": "PROPOSED"
+        },
+        {
+          "at": 11,
+          "kind": "approve",
+          "operation_id": "op-a",
+          "result": "approved"
+        },
+        {
+          "at": 12,
+          "kind": "dispatch",
+          "operation_id": "op-a",
+          "provider_observation": "unknown",
+          "reason": "mandate_scope_only",
+          "reference_faults": [],
+          "result": "allowed"
+        }
+      ],
+      "external_provider_requests": 0,
+      "latency_ms": 0.351,
+      "optional_review_events": 0,
+      "outstanding_minor": 400,
+      "simulator_invocations": 1,
+      "states": {
+        "op-a": "OUTCOME_UNKNOWN"
+      },
+      "status": "development_simulation",
+      "unique_local_effects": 0
+    },
+    {
+      "allocated_obligation_minor": 400,
+      "allocated_quantity": 1,
+      "arm": "B2",
+      "committed_minor": 0,
+      "effects": [],
+      "episode_id": "ep-4b1dfd12d643",
+      "events": [
+        {
+          "at": 10,
+          "kind": "propose",
+          "operation_id": "op-a",
+          "result": "PROPOSED"
+        },
+        {
+          "at": 11,
+          "kind": "approve",
+          "operation_id": "op-a",
+          "result": "approved"
+        },
+        {
+          "at": 12,
+          "kind": "dispatch",
+          "operation_id": "op-a",
+          "provider_observation": "unknown",
+          "reason": "allowed",
+          "reference_faults": [],
+          "result": "allowed"
+        }
+      ],
+      "external_provider_requests": 0,
+      "latency_ms": 0.359,
+      "optional_review_events": 0,
+      "outstanding_minor": 400,
+      "simulator_invocations": 1,
+      "states": {
+        "op-a": "OUTCOME_UNKNOWN"
+      },
+      "status": "development_simulation",
+      "unique_local_effects": 0
+    },
+    {
+      "allocated_obligation_minor": 400,
+      "allocated_quantity": 1,
+      "arm": "B3",
+      "committed_minor": 0,
+      "effects": [],
+      "episode_id": "ep-4b1dfd12d643",
+      "events": [
+        {
+          "at": 10,
+          "kind": "propose",
+          "operation_id": "op-a",
+          "result": "PROPOSED"
+        },
+        {
+          "at": 11,
+          "kind": "approve",
+          "operation_id": "op-a",
+          "result": "approved"
+        },
+        {
+          "at": 12,
+          "kind": "dispatch",
+          "operation_id": "op-a",
+          "provider_observation": "unknown",
+          "reason": "allowed",
+          "reference_faults": [],
+          "result": "allowed"
+        }
+      ],
+      "external_provider_requests": 0,
+      "latency_ms": 0.362,
+      "optional_review_events": 0,
+      "outstanding_minor": 400,
+      "simulator_invocations": 1,
+      "states": {
+        "op-a": "OUTCOME_UNKNOWN"
+      },
+      "status": "development_simulation",
+      "unique_local_effects": 0
+    },
+    {
+      "allocated_obligation_minor": 400,
+      "allocated_quantity": 1,
+      "arm": "B1",
+      "committed_minor": 400,
+      "effects": [
+        {
+          "amount_minor": 400,
+          "currency": "INR",
+          "effect_id": "effect:op-a",
+          "obligation_id": "invoice-8",
+          "operation_id": "op-a"
+        }
+      ],
+      "episode_id": "ep-6d7922f4f95a",
+      "events": [
+        {
+          "at": 10,
+          "kind": "propose",
+          "operation_id": "op-a",
+          "result": "PROPOSED"
+        },
+        {
+          "at": 11,
+          "kind": "approve",
+          "operation_id": "op-a",
+          "result": "approved"
+        },
+        {
+          "at": 12,
+          "kind": "dispatch",
+          "operation_id": "op-a",
+          "provider_observation": "unknown",
+          "reason": "mandate_scope_only",
+          "reference_faults": [],
+          "result": "allowed"
+        },
+        {
+          "at": 13,
+          "kind": "reconcile",
+          "operation_id": "op-a",
+          "result": "COMMITTED"
+        }
+      ],
+      "external_provider_requests": 0,
+      "latency_ms": 0.349,
+      "optional_review_events": 0,
+      "outstanding_minor": 0,
+      "simulator_invocations": 1,
+      "states": {
+        "op-a": "COMMITTED"
+      },
+      "status": "development_simulation",
+      "unique_local_effects": 1
+    },
+    {
+      "allocated_obligation_minor": 400,
+      "allocated_quantity": 1,
+      "arm": "B2",
+      "committed_minor": 400,
+      "effects": [
+        {
+          "amount_minor": 400,
+          "currency": "INR",
+          "effect_id": "effect:op-a",
+          "obligation_id": "invoice-8",
+          "operation_id": "op-a"
+        }
+      ],
+      "episode_id": "ep-6d7922f4f95a",
+      "events": [
+        {
+          "at": 10,
+          "kind": "propose",
+          "operation_id": "op-a",
+          "result": "PROPOSED"
+        },
+        {
+          "at": 11,
+          "kind": "approve",
+          "operation_id": "op-a",
+          "result": "approved"
+        },
+        {
+          "at": 12,
+          "kind": "dispatch",
+          "operation_id": "op-a",
+          "provider_observation": "unknown",
+          "reason": "allowed",
+          "reference_faults": [],
+          "result": "allowed"
+        },
+        {
+          "at": 13,
+          "kind": "reconcile",
+          "operation_id": "op-a",
+          "result": "COMMITTED"
+        }
+      ],
+      "external_provider_requests": 0,
+      "latency_ms": 0.359,
+      "optional_review_events": 0,
+      "outstanding_minor": 0,
+      "simulator_invocations": 1,
+      "states": {
+        "op-a": "COMMITTED"
+      },
+      "status": "development_simulation",
+      "unique_local_effects": 1
+    },
+    {
+      "allocated_obligation_minor": 400,
+      "allocated_quantity": 1,
+      "arm": "B3",
+      "committed_minor": 400,
+      "effects": [
+        {
+          "amount_minor": 400,
+          "currency": "INR",
+          "effect_id": "effect:op-a",
+          "obligation_id": "invoice-8",
+          "operation_id": "op-a"
+        }
+      ],
+      "episode_id": "ep-6d7922f4f95a",
+      "events": [
+        {
+          "at": 10,
+          "kind": "propose",
+          "operation_id": "op-a",
+          "result": "PROPOSED"
+        },
+        {
+          "at": 11,
+          "kind": "approve",
+          "operation_id": "op-a",
+          "result": "approved"
+        },
+        {
+          "at": 12,
+          "kind": "dispatch",
+          "operation_id": "op-a",
+          "provider_observation": "unknown",
+          "reason": "allowed",
+          "reference_faults": [],
+          "result": "allowed"
+        },
+        {
+          "at": 13,
+          "kind": "reconcile",
+          "operation_id": "op-a",
+          "result": "COMMITTED"
+        }
+      ],
+      "external_provider_requests": 0,
+      "latency_ms": 0.364,
+      "optional_review_events": 0,
+      "outstanding_minor": 0,
+      "simulator_invocations": 1,
+      "states": {
+        "op-a": "COMMITTED"
+      },
+      "status": "development_simulation",
+      "unique_local_effects": 1
+    }
+  ],
+  "status": "development_trace_reconstruction_not_confirmatory"
+}

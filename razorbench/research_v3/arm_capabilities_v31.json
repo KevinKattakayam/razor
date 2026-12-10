@@ -1,0 +1,34 @@
+{
+  "version": "research-arm-capabilities-v3.1",
+  "scope": "research_only_no_operational_switch",
+  "primary_comparison": ["B2", "B3"],
+  "sensitivity_comparator": "B2R_source_revision_binding",
+  "shared_B2_B3": [
+    "synthetic_ed25519_authority_and_trusted_key",
+    "contract_head_revision_and_lifecycle",
+    "principal_agent_tenant_scope",
+    "amount_currency_beneficiary_scope",
+    "separate_principal_approval_for_exact_operation",
+    "ordinary_current_source_facts",
+    "invoice_remaining_capacity",
+    "cumulative_monetary_allocation",
+    "aggregate_quantity_allocation",
+    "single_operation_identity_and_retry",
+    "same_provider_outcome_schedule",
+    "same_uncertainty_reconciliation_recovery_runner"
+  ],
+  "B3_increment": [
+    "approval_supplied_current_evidence_digest",
+    "dispatch_current_evidence_digest_matches_review"
+  ],
+  "shared_simplifications": [
+    "synthetic_source_and_issuer_trust",
+    "serial_in_memory_allocation",
+    "no_separate_reservation_or_permit_record",
+    "aggregate_not_per_product_quantity",
+    "no_authenticated_provider_webhook",
+    "no_reversal_transition"
+  ],
+  "unsupported_arms": ["B4", "B5", "B6"],
+  "claim_limit": "mechanism comparison in candidate research simulator; not full operational Razor parity"
+}

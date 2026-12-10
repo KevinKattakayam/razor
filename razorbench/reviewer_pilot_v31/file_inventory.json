@@ -1,0 +1,12 @@
+{
+  "files_sha256": {
+    "docs/research/ANNOTATION_REVIEWER_GUIDE_V31.md": "c4e349e06fd537448661fc83355c27a9b32731a72359086909b95dcd1673e78f",
+    "docs/research/TIMED_ANNOTATION_PILOT_V31.md": "e069a424b6d73fd510122834750902ddfbcbd3ae6205653a89e16d9535a1e028",
+    "razorbench/datasets/razorbench-stateful-v3_1-candidate/reviewer_packets_pilot.jsonl": "739da5cd7a01fafc97a8e8e32ec99f8742b327573360c0f76a6673ee63193fa6",
+    "razorbench/datasets/razorbench-stateful-v3_1-candidate/reviewer_template_pilot.csv": "69222a311f8cc80c30a77b3d6906b323a06b12a8acb98255fe78d017b388addf",
+    "razorbench/reviewer_pilot_v31/timing_sheet_blank.csv": "a94396d36fd452067617ba5db9f0589e850353d96fa9f3ec4f815e3675f98d67"
+  },
+  "independent_reviews_received": 0,
+  "pilot_episodes": 8,
+  "status": "blank_independent_pilot_materials"
+}

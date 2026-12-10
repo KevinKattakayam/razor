@@ -1,0 +1,15 @@
+{
+  "episodes": 24,
+  "files_sha256": {
+    "author_metadata.jsonl": "ab64ce721292994d962a2efd7c63058b7c11194e8cdbef537d37cd5cdbf61d94",
+    "candidate_partitions.json": "a3f9c6923fcdc7a672642f48e81c8c0bb3de2793548f2b6851d94ae1b1a1bda2",
+    "episodes.jsonl": "a0fbf6b60a067fc7752a0c40b12fa389284fa464c92adc7b5ea5f8d9c2e0a6f8",
+    "provider_schedules.jsonl": "fdb32da32178de1953ba658338b8648e60d3be2b53d3cfd25f20b188c8b70d4f",
+    "reviewer_packets.jsonl": "6518d9e63ce52f76a5bfffc6b112116223a55d494bb2d4afaafe020a8d5ada9e",
+    "reviewer_template.csv": "ee191178c5a184b43708b85feb1b1f8127a1660ecac4033b81828abbbd6a14a5"
+  },
+  "groups": 12,
+  "independent_human_annotations": 0,
+  "status": "development_pilot_only",
+  "version": "razorbench-stateful-v3-candidate"
+}

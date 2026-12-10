@@ -1,0 +1,19 @@
+{
+  "episodes": 30,
+  "files_sha256": {
+    "author_metadata.jsonl": "371d7aa392dfcb80bab866ba59dd14a4f9ed0b44451cf674c2518c1fe8c813cd",
+    "candidate_partitions.json": "2ad22ffce9702466c76788ec8558fdfe0979408762ebb9d32e630bb0b1d92d91",
+    "episodes.jsonl": "811d66cd73e3585419f875893d831ae32514db9d622eb6b7f80ff127dcabfe06",
+    "provider_schedules.jsonl": "b85473d8d7d75eb23b54db8d46485b525901be89fd3e5ff54531f1a11b75ef59",
+    "reviewer_packets.jsonl": "067f2397217242e7de8a45bbba82eadb7256909edf8ab266447b41e65c13c586",
+    "reviewer_packets_pilot.jsonl": "739da5cd7a01fafc97a8e8e32ec99f8742b327573360c0f76a6673ee63193fa6",
+    "reviewer_template.csv": "5db377aded09bef0dd2c97dabed1c22ac7a03ac875ac0250b7ff2b6923542c36",
+    "reviewer_template_pilot.csv": "69222a311f8cc80c30a77b3d6906b323a06b12a8acb98255fe78d017b388addf"
+  },
+  "groups": 15,
+  "independent_human_annotations": 0,
+  "parent_manifest_sha256": "1bb8e05b373399f293ae0d5485d0eaebd05ffd5cd1064bf0d4c3a5d116f9cf66",
+  "schema_version": "razorbench-episode-v3-candidate",
+  "status": "development_pilot_only_not_gold",
+  "version": "razorbench-stateful-v3_1-candidate"
+}

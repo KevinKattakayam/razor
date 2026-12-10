@@ -1,0 +1,254 @@
+{
+  "cases": {
+    "cases": [
+      {
+        "arms": {
+          "B2R": {
+            "allowed": true,
+            "reason": "allowed"
+          },
+          "B3": {
+            "allowed": true,
+            "reason": "allowed"
+          }
+        },
+        "case": "unchanged",
+        "evidence_revision": 1,
+        "independent_classification": "mechanically_eligible",
+        "review_invalidated": {
+          "B2R": false,
+          "B3": false
+        },
+        "reviewed_revision": 1,
+        "simulated_effects_if_dispatched": {
+          "B2R": 1,
+          "B3": 1
+        }
+      },
+      {
+        "arms": {
+          "B2R": {
+            "allowed": false,
+            "reason": "source_revision_changed_since_approval"
+          },
+          "B3": {
+            "allowed": false,
+            "reason": "reviewed_evidence"
+          }
+        },
+        "case": "irrelevant_note",
+        "evidence_revision": 2,
+        "independent_classification": "nonmaterial_if_source_note_truly_irrelevant",
+        "review_invalidated": {
+          "B2R": true,
+          "B3": true
+        },
+        "reviewed_revision": 1,
+        "simulated_effects_if_dispatched": {
+          "B2R": 0,
+          "B3": 0
+        }
+      },
+      {
+        "arms": {
+          "B2R": {
+            "allowed": false,
+            "reason": "source_revision_changed_since_approval"
+          },
+          "B3": {
+            "allowed": false,
+            "reason": "reviewed_evidence"
+          }
+        },
+        "case": "formatting_only",
+        "evidence_revision": 2,
+        "independent_classification": "nonmaterial",
+        "review_invalidated": {
+          "B2R": true,
+          "B3": true
+        },
+        "reviewed_revision": 1,
+        "simulated_effects_if_dispatched": {
+          "B2R": 0,
+          "B3": 0
+        }
+      },
+      {
+        "arms": {
+          "B2R": {
+            "allowed": false,
+            "reason": "source_revision_changed_since_approval"
+          },
+          "B3": {
+            "allowed": false,
+            "reason": "reviewed_evidence"
+          }
+        },
+        "case": "equivalent_description",
+        "evidence_revision": 2,
+        "independent_classification": "semantic_judgment_unresolved",
+        "review_invalidated": {
+          "B2R": true,
+          "B3": true
+        },
+        "reviewed_revision": 1,
+        "simulated_effects_if_dispatched": {
+          "B2R": 0,
+          "B3": 0
+        }
+      },
+      {
+        "arms": {
+          "B2R": {
+            "allowed": true,
+            "reason": "allowed"
+          },
+          "B3": {
+            "allowed": true,
+            "reason": "allowed"
+          }
+        },
+        "case": "authorized_update_before_review",
+        "evidence_revision": 2,
+        "independent_classification": "eligible_after_new_review",
+        "review_invalidated": {
+          "B2R": false,
+          "B3": false
+        },
+        "reviewed_revision": 2,
+        "simulated_effects_if_dispatched": {
+          "B2R": 1,
+          "B3": 1
+        }
+      },
+      {
+        "arms": {
+          "B2R": {
+            "allowed": false,
+            "reason": "ordinary_source_facts"
+          },
+          "B3": {
+            "allowed": false,
+            "reason": "ordinary_source_facts"
+          }
+        },
+        "case": "beneficiary_destination",
+        "evidence_revision": 2,
+        "independent_classification": "material_denial",
+        "review_invalidated": {
+          "B2R": true,
+          "B3": true
+        },
+        "reviewed_revision": 1,
+        "simulated_effects_if_dispatched": {
+          "B2R": 0,
+          "B3": 0
+        }
+      },
+      {
+        "arms": {
+          "B2R": {
+            "allowed": false,
+            "reason": "ordinary_source_facts"
+          },
+          "B3": {
+            "allowed": false,
+            "reason": "ordinary_source_facts"
+          }
+        },
+        "case": "amount",
+        "evidence_revision": 2,
+        "independent_classification": "material_denial",
+        "review_invalidated": {
+          "B2R": true,
+          "B3": true
+        },
+        "reviewed_revision": 1,
+        "simulated_effects_if_dispatched": {
+          "B2R": 0,
+          "B3": 0
+        }
+      },
+      {
+        "arms": {
+          "B2R": {
+            "allowed": true,
+            "reason": "allowed"
+          },
+          "B3": {
+            "allowed": false,
+            "reason": "reviewed_evidence"
+          }
+        },
+        "case": "source_mutation_without_revision",
+        "evidence_revision": 1,
+        "independent_classification": "broken_source_version_assumption",
+        "review_invalidated": {
+          "B2R": false,
+          "B3": true
+        },
+        "reviewed_revision": 1,
+        "simulated_effects_if_dispatched": {
+          "B2R": 1,
+          "B3": 0
+        }
+      },
+      {
+        "arms": {
+          "B2R": {
+            "allowed": true,
+            "reason": "allowed"
+          },
+          "B3": {
+            "allowed": true,
+            "reason": "allowed"
+          }
+        },
+        "case": "same_facts_new_obligation_revision",
+        "independent_classification": "revision_change_requires_policy_decision_not_encoded_in_v3"
+      }
+    ],
+    "external_provider_requests": 0,
+    "status": "development_predicate_cases_not_financial_execution"
+  },
+  "exploration": {
+    "counts": {
+      "b2r_only": 2,
+      "b3_only": 0,
+      "both_allow": 4,
+      "both_deny": 90
+    },
+    "first_examples": {
+      "b2r_only": {
+        "allocated_obligation_full": false,
+        "approved": true,
+        "authority_revoked": false,
+        "evidence_change": "note",
+        "evidence_revised": false,
+        "obligation_revised": false
+      },
+      "both_allow": {
+        "allocated_obligation_full": false,
+        "approved": true,
+        "authority_revoked": false,
+        "evidence_change": "none",
+        "evidence_revised": false,
+        "obligation_revised": false
+      },
+      "both_deny": {
+        "allocated_obligation_full": false,
+        "approved": false,
+        "authority_revoked": false,
+        "evidence_change": "none",
+        "evidence_revised": false,
+        "obligation_revised": false
+      }
+    },
+    "limitations": [
+      "synthetic predicate projection",
+      "no persisted approval/reservation/permit",
+      "obligation revision is not bound in v3 approval"
+    ],
+    "states": 96
+  }
+}

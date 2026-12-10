@@ -1,0 +1,18 @@
+{
+  "external_provider_requests": 0,
+  "files_sha256": {
+    "phase14c2a_controlled_schedules.json": "ab3403bd6437affd2efbbd1ac88b808c46f16e3550d3f6e93ba40993374a11d3",
+    "phase14c2a_controlled_schedules_v2.json": "ab3403bd6437affd2efbbd1ac88b808c46f16e3550d3f6e93ba40993374a11d3",
+    "phase14c2a_operational_parity.json": "7053cc3562fc26b2b4d442a0736b647f95b70365431813dd888ea4404e46c148",
+    "phase14c2a_sample_sensitivity.json": "bb69376f0345dcb8fd345768e6c9fd4ba664c8c749341fe8b29a3873c246f9e5",
+    "phase14c2a_v31_b2r_sensitivity.json": "f40509bdd2578c2d0d0dafbc3026f689dcf11e35ce6835a9f5009a5272514e85",
+    "phase14c2a_v31_development_trace.json": "5de1b338be511368f026818037170e6e64527c7c8595ca8568b534c8af164238",
+    "phase14c2a_v31_leakage.json": "d59ddb7a7b9ffadcb48d1178264c16c01fad90810c06966fea19652a0db90ec9",
+    "phase14c2a_v3_b2r_sensitivity.json": "6bea7dad7f99d7af531c50e83c27358ccbeefe0db4dab3d0936f5589a53b6e8b",
+    "phase14c2a_v3_development_trace.json": "ad7d25aef85f5c74dd14c8e27976915d72e7d0ccfdd494190d187cf2cd4f9144",
+    "razorbench/datasets/razorbench-stateful-v3-candidate/manifest.json": "1bb8e05b373399f293ae0d5485d0eaebd05ffd5cd1064bf0d4c3a5d116f9cf66",
+    "razorbench/datasets/razorbench-stateful-v3_1-candidate/manifest.json": "4a7f195c03bd817f69b9bd47efa21a6d94251bb2cb469a987d8787c65d1f75e2"
+  },
+  "source_head": "e27180b663a06a0d29175e80ffe24fbda2df4c4b",
+  "status": "development_only_not_confirmatory"
+}
